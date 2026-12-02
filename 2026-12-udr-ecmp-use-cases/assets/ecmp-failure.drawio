@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="ECMP membership does not prove forwarding health" id="ecmp-failure">
+    <mxGraphModel dx="1400" dy="690" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1400" pageHeight="690" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="ECMP membership does not prove forwarding health" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=30;fontColor=#172B4D;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="26" width="1320" height="46" />
+        </mxCell>
+        <mxCell id="3" value="Without health-driven withdrawal, a failed appliance can remain a selected next hop." style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#172B4D;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="82" width="1320" height="56" />
+        </mxCell>
+        <mxCell id="4" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=none;strokeColor=#0078D4;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="170" width="260" height="340" />
+        </mxCell>
+        <mxCell id="5" value="SOURCE SUBNET" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#172B4D;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="185" width="220" height="40" />
+        </mxCell>
+        <mxCell id="6" value="Workload&#10;10.10.1.4" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EFF6FF;strokeColor=#0078D4;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="70" y="280" width="200" height="100" />
+        </mxCell>
+        <mxCell id="7" value="UDR: destination prefix&#10;Next hops: A and B" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#F3EDF8;strokeColor=#5C2D91;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="370" y="280" width="270" height="100" />
+        </mxCell>
+        <mxCell id="8" value="NVA A&#10;Forwarding healthy" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EFF8EE;strokeColor=#107C10;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="730" y="190" width="250" height="100" />
+        </mxCell>
+        <mxCell id="9" value="NVA B&#10;Forwarding failed" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFF1F0;strokeColor=#C42B1C;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="730" y="410" width="250" height="100" />
+        </mxCell>
+        <mxCell id="10" value="Destination&#10;10.20.1.4" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EFF8EE;strokeColor=#107C10;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1120" y="190" width="230" height="100" />
+        </mxCell>
+        <mxCell id="11" value="Traffic assigned to B&#10;is dropped" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#FFF1F0;strokeColor=#C42B1C;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1120" y="410" width="230" height="100" />
+        </mxCell>
+        <mxCell id="12" edge="1" parent="1" style="endArrow=block;endFill=1;startArrow=none;strokeColor=#0078D4;strokeWidth=2.5;dashed=0;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="270" y="330" />
+            <mxPoint as="targetPoint" x="370" y="330" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="13" edge="1" parent="1" style="endArrow=block;endFill=1;startArrow=none;strokeColor=#107C10;strokeWidth=2.5;dashed=0;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="640" y="310" />
+            <mxPoint as="targetPoint" x="730" y="240" />
+            <Array as="points">
+              <mxPoint x="685" y="310" />
+              <mxPoint x="685" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="14" edge="1" parent="1" style="endArrow=block;endFill=1;startArrow=none;strokeColor=#107C10;strokeWidth=2.5;dashed=0;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="980" y="240" />
+            <mxPoint as="targetPoint" x="1120" y="240" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="15" edge="1" parent="1" style="endArrow=block;endFill=1;startArrow=none;strokeColor=#C42B1C;strokeWidth=2.5;dashed=0;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="640" y="350" />
+            <mxPoint as="targetPoint" x="730" y="460" />
+            <Array as="points">
+              <mxPoint x="685" y="350" />
+              <mxPoint x="685" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="16" edge="1" parent="1" style="endArrow=block;endFill=1;startArrow=none;strokeColor=#C42B1C;strokeWidth=2.5;dashed=1;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="980" y="460" />
+            <mxPoint as="targetPoint" x="1120" y="460" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="17" value="A responsive SSH listener does not&#10;establish transit-path health." style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#172B4D;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="730" y="315" width="310" height="60" />
+        </mxCell>
+        <mxCell id="18" value="The UDR still lists A and B. ECMP supplies neither automatic health checks nor session-state synchronization." style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#F5F7FA;strokeColor=#64748B;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=19;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="560" width="1310" height="85" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

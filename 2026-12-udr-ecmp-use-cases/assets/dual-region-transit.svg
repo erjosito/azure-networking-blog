@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1190" viewBox="0 0 1560 1190" role="img" aria-labelledby="title desc">
+<title id="title">Local NVA availability and regional path eligibility are separate</title>
+<desc id="desc">Proposed active-active topology. ECMP to regional ALB frontends requires support confirmation and testing.</desc>
+<rect width="1560" height="1190" fill="#ffffff"/>
+<defs>
+<marker id="arrow0078D4" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 5 L 0 10 Z" fill="#0078D4"/></marker>
+<marker id="arrow107C10" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 5 L 0 10 Z" fill="#107C10"/></marker>
+<marker id="arrowC42B1C" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 5 L 0 10 Z" fill="#C42B1C"/></marker>
+<marker id="arrow5C2D91" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 5 L 0 10 Z" fill="#5C2D91"/></marker>
+<marker id="arrow64748B" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 5 L 0 10 Z" fill="#64748B"/></marker>
+</defs>
+<text x="45" y="58.0" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start">
+<tspan x="45" dy="0">Local NVA availability and regional path eligibility are separate</tspan>
+</text>
+<text x="45" y="115.4" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">
+<tspan x="45" dy="0">Proposed active-active topology. ECMP to regional ALB frontends requires support confirmation and testing.</tspan>
+</text>
+<rect x="40" y="170" width="290" height="650" rx="12" fill="none" stroke="#0078D4" stroke-width="2"/>
+<text x="65" y="208.5" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start">
+<tspan x="65" dy="0">SPOKE VNET</tspan>
+</text>
+<rect x="70" y="265" width="230" height="100" rx="12" fill="#EFF6FF" stroke="#0078D4" stroke-width="2"/>
+<text x="185.0" y="307.8" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="185.0" dy="0">Workload subnet</tspan>
+<tspan x="185.0" dy="25.2">10.10.1.0/24</tspan>
+</text>
+<rect x="70" y="450" width="230" height="140" rx="12" fill="#F3EDF8" stroke="#5C2D91" stroke-width="2"/>
+<text x="185.0" y="500.2" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="185.0" dy="0">Destination UDR</tspan>
+<tspan x="185.0" dy="25.2">Eligible ALB IPs:</tspan>
+<tspan x="185.0" dy="25.2">10.1.1.10, 10.2.1.10</tspan>
+</text>
+<polyline points="185,365 185,450" fill="none" stroke="#0078D4" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow0078D4)"/>
+<text x="70" y="681.3" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">
+<tspan x="70" dy="0">Direct peering to each hub</tspan>
+<tspan x="70" dy="23.799999999999997">Regional or global</tspan>
+<tspan x="70" dy="23.799999999999997">as required</tspan>
+</text>
+<rect x="420" y="170" width="770" height="290" rx="12" fill="none" stroke="#0078D4" stroke-width="2"/>
+<text x="445" y="208.5" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start">
+<tspan x="445" dy="0">HUB A VNET  |  REGION A  |  10.1.0.0/16</tspan>
+</text>
+<rect x="445" y="270" width="190" height="100" rx="12" fill="#EFF6FF" stroke="#0078D4" stroke-width="2"/>
+<text x="540.0" y="301.3" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle">
+<tspan x="540.0" dy="0">Standard internal ALB</tspan>
+<tspan x="540.0" dy="23.799999999999997">HA ports</tspan>
+<tspan x="540.0" dy="23.799999999999997">10.1.1.10</tspan>
+</text>
+<rect x="700" y="235" width="180" height="70" rx="12" fill="#EFF8EE" stroke="#107C10" stroke-width="2"/>
+<text x="790.0" y="275.4" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="790.0" dy="0">NVA A1</tspan>
+</text>
+<rect x="700" y="345" width="180" height="70" rx="12" fill="#EFF8EE" stroke="#107C10" stroke-width="2"/>
+<text x="790.0" y="385.4" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="790.0" dy="0">NVA A2</tspan>
+</text>
+<rect x="980" y="270" width="185" height="100" rx="12" fill="#EFF6FF" stroke="#0078D4" stroke-width="2"/>
+<text x="1072.5" y="301.3" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle">
+<tspan x="1072.5" dy="0">GatewaySubnet</tspan>
+<tspan x="1072.5" dy="23.799999999999997">ER or BGP VPN</tspan>
+<tspan x="1072.5" dy="23.799999999999997">gateway</tspan>
+</text>
+<polyline points="635,300 665,300 665,270 700,270" fill="none" stroke="#0078D4" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow0078D4)"/>
+<polyline points="635,340 665,340 665,380 700,380" fill="none" stroke="#0078D4" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow0078D4)"/>
+<polyline points="880,270 925,270 925,300 980,300" fill="none" stroke="#0078D4" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow0078D4)"/>
+<polyline points="880,380 925,380 925,340 980,340" fill="none" stroke="#0078D4" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow0078D4)"/>
+<text x="450" y="437.6" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">
+<tspan x="450" dy="0">ALB probes select local members; the controller selects usable hub paths.</tspan>
+</text>
+<rect x="420" y="530" width="770" height="290" rx="12" fill="none" stroke="#0078D4" stroke-width="2"/>
+<text x="445" y="568.5" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" text-anchor="start">
+<tspan x="445" dy="0">HUB B VNET  |  REGION B  |  10.2.0.0/16</tspan>
+</text>
+<rect x="445" y="630" width="190" height="100" rx="12" fill="#EFF6FF" stroke="#0078D4" stroke-width="2"/>
+<text x="540.0" y="661.3" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle">
+<tspan x="540.0" dy="0">Standard internal ALB</tspan>
+<tspan x="540.0" dy="23.799999999999997">HA ports</tspan>
+<tspan x="540.0" dy="23.799999999999997">10.2.1.10</tspan>
+</text>
+<rect x="700" y="595" width="180" height="70" rx="12" fill="#EFF8EE" stroke="#107C10" stroke-width="2"/>
+<text x="790.0" y="635.4" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="790.0" dy="0">NVA B1</tspan>
+</text>
+<rect x="700" y="705" width="180" height="70" rx="12" fill="#EFF8EE" stroke="#107C10" stroke-width="2"/>
+<text x="790.0" y="745.4" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="790.0" dy="0">NVA B2</tspan>
+</text>
+<rect x="980" y="630" width="185" height="100" rx="12" fill="#EFF6FF" stroke="#0078D4" stroke-width="2"/>
+<text x="1072.5" y="661.3" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="middle">
+<tspan x="1072.5" dy="0">GatewaySubnet</tspan>
+<tspan x="1072.5" dy="23.799999999999997">ER or BGP VPN</tspan>
+<tspan x="1072.5" dy="23.799999999999997">gateway</tspan>
+</text>
+<polyline points="635,660 665,660 665,630 700,630" fill="none" stroke="#0078D4" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow0078D4)"/>
+<polyline points="635,700 665,700 665,740 700,740" fill="none" stroke="#0078D4" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow0078D4)"/>
+<polyline points="880,630 925,630 925,660 980,660" fill="none" stroke="#0078D4" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow0078D4)"/>
+<polyline points="880,740 925,740 925,700 980,700" fill="none" stroke="#0078D4" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow0078D4)"/>
+<text x="450" y="797.6" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">
+<tspan x="450" dy="0">ALB probes select local members; the controller selects usable hub paths.</tspan>
+</text>
+<polyline points="300,490 365,490 365,320 445,320" fill="none" stroke="#0078D4" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow0078D4)"/>
+<polyline points="300,550 365,550 365,680 445,680" fill="none" stroke="#0078D4" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow0078D4)"/>
+<rect x="1290" y="410" width="230" height="160" rx="12" fill="#EFF8EE" stroke="#107C10" stroke-width="2"/>
+<text x="1405.0" y="445.0" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="1405.0" dy="0">On-premises</tspan>
+<tspan x="1405.0" dy="25.2">Destinations</tspan>
+<tspan x="1405.0" dy="25.2"></tspan>
+<tspan x="1405.0" dy="25.2">Routes to the spoke</tspan>
+<tspan x="1405.0" dy="25.2">via eligible hubs</tspan>
+</text>
+<polyline points="1165,320 1235,320 1235,450 1290,450" fill="none" stroke="#0078D4" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow0078D4)"/>
+<polyline points="1165,680 1235,680 1235,530 1290,530" fill="none" stroke="#0078D4" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow0078D4)"/>
+<text x="1225" y="235.7" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">
+<tspan x="1225" dy="0">Both hubs need working</tspan>
+<tspan x="1225" dy="23.799999999999997">hybrid connectivity.</tspan>
+</text>
+<rect x="40" y="895" width="390" height="105" rx="12" fill="#F3EDF8" stroke="#5C2D91" stroke-width="2"/>
+<text x="235.0" y="940.3" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="235.0" dy="0">External path-health controller</tspan>
+<tspan x="235.0" dy="25.2">Survives either hub&#x27;s failure</tspan>
+</text>
+<polyline points="185,895 185,870 310,870 310,610 185,610 185,590" fill="none" stroke="#5C2D91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow5C2D91)" stroke-dasharray="8 6"/>
+<text x="450" y="854.8" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">
+<tspan x="450" dy="0">Dashed control path: reconcile spoke next hops</tspan>
+</text>
+<rect x="490" y="895" width="1030" height="105" rx="12" fill="#F3EDF8" stroke="#5C2D91" stroke-width="2"/>
+<text x="1005.0" y="927.7" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="1005.0" dy="0">Return-path control: each hub advertises spoke coverage through summarizedGatewayPrefixes.</tspan>
+<tspan x="1005.0" dy="25.2">GatewaySubnet UDRs steer arriving traffic through local inspection.</tspan>
+<tspan x="1005.0" dy="25.2">Spoke next-hop withdrawal alone does not withdraw either hub&#x27;s BGP advertisement.</tspan>
+</text>
+<polyline points="430,950 490,950" fill="none" stroke="#5C2D91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow5C2D91)" stroke-dasharray="8 6"/>
+<rect x="40" y="1040" width="1480" height="105" rx="12" fill="#F5F7FA" stroke="#64748B" stroke-width="2"/>
+<text x="780.0" y="1072.7" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="780.0" dy="0">Solid blue: proposed outbound paths, not a symmetry guarantee. Dashed purple: management/control responsibilities.</tspan>
+<tspan x="780.0" dy="25.2">Validate the exact ECMP + global peering + Standard ALB combination. Coordinate return routes and stateful inspection.</tspan>
+<tspan x="780.0" dy="25.2">For local-primary/remote-backup, conventional single-next-hop UDRs can be switched automatically or manually.</tspan>
+</text>
+</svg>

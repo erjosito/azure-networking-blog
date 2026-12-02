@@ -1,0 +1,149 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="External checks need an independently pinned path" id="external-health-control">
+    <mxGraphModel dx="1440" dy="1000" grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1440" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="External checks need an independently pinned path" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=30;fontColor=#172B4D;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="26" width="1360" height="46" />
+        </mxCell>
+        <mxCell id="3" value="Probe each appliance through a fixed route; reconcile production membership from the results." style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#172B4D;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="82" width="1360" height="56" />
+        </mxCell>
+        <mxCell id="4" value="" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=none;strokeColor=#64748B;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="160" width="1350" height="370" />
+        </mxCell>
+        <mxCell id="5" value="SYNTHETIC TRANSIT TESTS  |  routes remain fixed when production membership changes" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=18;fontColor=#172B4D;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="172" width="1270" height="40" />
+        </mxCell>
+        <mxCell id="6" value="Probe subnet A&#10;Test agent" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EFF6FF;strokeColor=#0078D4;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="70" y="245" width="230" height="85" />
+        </mxCell>
+        <mxCell id="7" value="Pinned UDR&#10;Destination via A only" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#F3EDF8;strokeColor=#5C2D91;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="370" y="245" width="260" height="85" />
+        </mxCell>
+        <mxCell id="8" value="NVA A" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EFF8EE;strokeColor=#107C10;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="710" y="245" width="200" height="85" />
+        </mxCell>
+        <mxCell id="9" value="Probe subnet B&#10;Test agent" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EFF6FF;strokeColor=#0078D4;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="70" y="405" width="230" height="85" />
+        </mxCell>
+        <mxCell id="10" value="Pinned UDR&#10;Destination via B only" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#F3EDF8;strokeColor=#5C2D91;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="370" y="405" width="260" height="85" />
+        </mxCell>
+        <mxCell id="11" value="NVA B" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EFF8EE;strokeColor=#107C10;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="710" y="405" width="200" height="85" />
+        </mxCell>
+        <mxCell id="12" value="Responder in the&#10;required destination network" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EFF8EE;strokeColor=#107C10;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1060" y="320" width="290" height="110" />
+        </mxCell>
+        <mxCell id="13" edge="1" parent="1" style="endArrow=block;endFill=1;startArrow=none;strokeColor=#107C10;strokeWidth=2.5;dashed=0;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="300" y="287" />
+            <mxPoint as="targetPoint" x="370" y="287" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="14" edge="1" parent="1" style="endArrow=block;endFill=1;startArrow=none;strokeColor=#107C10;strokeWidth=2.5;dashed=0;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="630" y="287" />
+            <mxPoint as="targetPoint" x="710" y="287" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="15" edge="1" parent="1" style="endArrow=block;endFill=1;startArrow=none;strokeColor=#107C10;strokeWidth=2.5;dashed=0;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="300" y="447" />
+            <mxPoint as="targetPoint" x="370" y="447" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="16" edge="1" parent="1" style="endArrow=block;endFill=1;startArrow=none;strokeColor=#107C10;strokeWidth=2.5;dashed=0;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="630" y="447" />
+            <mxPoint as="targetPoint" x="710" y="447" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="17" edge="1" parent="1" style="endArrow=block;endFill=1;startArrow=none;strokeColor=#107C10;strokeWidth=2.5;dashed=0;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="910" y="287" />
+            <mxPoint as="targetPoint" x="1060" y="350" />
+            <Array as="points">
+              <mxPoint x="985" y="287" />
+              <mxPoint x="985" y="350" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="18" edge="1" parent="1" style="endArrow=block;endFill=1;startArrow=none;strokeColor=#107C10;strokeWidth=2.5;dashed=0;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="910" y="447" />
+            <mxPoint as="targetPoint" x="1060" y="400" />
+            <Array as="points">
+              <mxPoint x="985" y="447" />
+              <mxPoint x="985" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="19" value="Controller: path and destination eligibility&#10;Corroboration, hysteresis, one writer" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#F3EDF8;strokeColor=#5C2D91;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="460" y="610" width="480" height="100" />
+        </mxCell>
+        <mxCell id="20" edge="1" parent="1" style="endArrow=block;endFill=1;startArrow=none;strokeColor=#5C2D91;strokeWidth=2.5;dashed=1;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="70" y="287" />
+            <mxPoint as="targetPoint" x="560" y="610" />
+            <Array as="points">
+              <mxPoint x="50" y="287" />
+              <mxPoint x="50" y="550" />
+              <mxPoint x="560" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="21" edge="1" parent="1" style="endArrow=block;endFill=1;startArrow=none;strokeColor=#5C2D91;strokeWidth=2.5;dashed=1;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="185" y="490" />
+            <mxPoint as="targetPoint" x="460" y="650" />
+            <Array as="points">
+              <mxPoint x="185" y="570" />
+              <mxPoint x="430" y="570" />
+              <mxPoint x="430" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="22" value="Probe results, not appliance heartbeats" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#172B4D;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="50" y="575" width="340" height="40" />
+        </mxCell>
+        <mxCell id="23" value="Production workload&#10;Source subnet" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EFF6FF;strokeColor=#0078D4;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="70" y="780" width="260" height="100" />
+        </mxCell>
+        <mxCell id="24" value="Production route for this destination&#10;2+ eligible: ECMP  |  1: single next hop" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#F3EDF8;strokeColor=#5C2D91;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="460" y="780" width="480" height="100" />
+        </mxCell>
+        <mxCell id="25" value="Eligible NVA paths&#10;Actual workload traffic" style="rounded=1;arcSize=12;whiteSpace=wrap;html=0;fillColor=#EFF8EE;strokeColor=#107C10;strokeWidth=2;dashed=0;fontColor=#172B4D;fontFamily=Arial;fontSize=18;align=center;verticalAlign=middle;spacing=10;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1080" y="780" width="270" height="100" />
+        </mxCell>
+        <mxCell id="26" edge="1" parent="1" style="endArrow=block;endFill=1;startArrow=none;strokeColor=#0078D4;strokeWidth=2.5;dashed=0;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="330" y="830" />
+            <mxPoint as="targetPoint" x="460" y="830" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="27" edge="1" parent="1" style="endArrow=block;endFill=1;startArrow=none;strokeColor=#0078D4;strokeWidth=2.5;dashed=0;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="940" y="830" />
+            <mxPoint as="targetPoint" x="1080" y="830" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="28" edge="1" parent="1" style="endArrow=block;endFill=1;startArrow=none;strokeColor=#5C2D91;strokeWidth=2.5;dashed=1;rounded=0;">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="700" y="710" />
+            <mxPoint as="targetPoint" x="700" y="780" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="29" value="ARM update on membership change" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=16;fontColor=#172B4D;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="715" y="720" width="340" height="45" />
+        </mxCell>
+        <mxCell id="30" value="Solid lines: outbound traffic. Dashed purple: control. Test return paths explicitly; zero eligible paths need a defined failure policy." style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#172B4D;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="60" y="917" width="1310" height="55" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

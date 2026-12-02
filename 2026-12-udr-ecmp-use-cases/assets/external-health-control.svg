@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000" role="img" aria-labelledby="title desc">
+<title id="title">External checks need an independently pinned path</title>
+<desc id="desc">Probe each appliance through a fixed route; reconcile production membership from the results.</desc>
+<rect width="1440" height="1000" fill="#ffffff"/>
+<defs>
+<marker id="arrow0078D4" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 5 L 0 10 Z" fill="#0078D4"/></marker>
+<marker id="arrow107C10" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 5 L 0 10 Z" fill="#107C10"/></marker>
+<marker id="arrowC42B1C" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 5 L 0 10 Z" fill="#C42B1C"/></marker>
+<marker id="arrow5C2D91" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 5 L 0 10 Z" fill="#5C2D91"/></marker>
+<marker id="arrow64748B" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 5 L 0 10 Z" fill="#64748B"/></marker>
+</defs>
+<text x="45" y="58.0" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start">
+<tspan x="45" dy="0">External checks need an independently pinned path</tspan>
+</text>
+<text x="45" y="115.4" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">
+<tspan x="45" dy="0">Probe each appliance through a fixed route; reconcile production membership from the results.</tspan>
+</text>
+<rect x="40" y="160" width="1350" height="370" rx="12" fill="none" stroke="#64748B" stroke-width="2"/>
+<text x="65" y="197.4" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">
+<tspan x="65" dy="0">SYNTHETIC TRANSIT TESTS  |  routes remain fixed when production membership changes</tspan>
+</text>
+<rect x="70" y="245" width="230" height="85" rx="12" fill="#EFF6FF" stroke="#0078D4" stroke-width="2"/>
+<text x="185.0" y="280.3" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="185.0" dy="0">Probe subnet A</tspan>
+<tspan x="185.0" dy="25.2">Test agent</tspan>
+</text>
+<rect x="370" y="245" width="260" height="85" rx="12" fill="#F3EDF8" stroke="#5C2D91" stroke-width="2"/>
+<text x="500.0" y="280.3" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="500.0" dy="0">Pinned UDR</tspan>
+<tspan x="500.0" dy="25.2">Destination via A only</tspan>
+</text>
+<rect x="710" y="245" width="200" height="85" rx="12" fill="#EFF8EE" stroke="#107C10" stroke-width="2"/>
+<text x="810.0" y="292.9" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="810.0" dy="0">NVA A</tspan>
+</text>
+<rect x="70" y="405" width="230" height="85" rx="12" fill="#EFF6FF" stroke="#0078D4" stroke-width="2"/>
+<text x="185.0" y="440.3" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="185.0" dy="0">Probe subnet B</tspan>
+<tspan x="185.0" dy="25.2">Test agent</tspan>
+</text>
+<rect x="370" y="405" width="260" height="85" rx="12" fill="#F3EDF8" stroke="#5C2D91" stroke-width="2"/>
+<text x="500.0" y="440.3" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="500.0" dy="0">Pinned UDR</tspan>
+<tspan x="500.0" dy="25.2">Destination via B only</tspan>
+</text>
+<rect x="710" y="405" width="200" height="85" rx="12" fill="#EFF8EE" stroke="#107C10" stroke-width="2"/>
+<text x="810.0" y="452.9" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="810.0" dy="0">NVA B</tspan>
+</text>
+<rect x="1060" y="320" width="290" height="110" rx="12" fill="#EFF8EE" stroke="#107C10" stroke-width="2"/>
+<text x="1205.0" y="367.8" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="1205.0" dy="0">Responder in the</tspan>
+<tspan x="1205.0" dy="25.2">required destination network</tspan>
+</text>
+<polyline points="300,287 370,287" fill="none" stroke="#107C10" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow107C10)"/>
+<polyline points="630,287 710,287" fill="none" stroke="#107C10" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow107C10)"/>
+<polyline points="300,447 370,447" fill="none" stroke="#107C10" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow107C10)"/>
+<polyline points="630,447 710,447" fill="none" stroke="#107C10" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow107C10)"/>
+<polyline points="910,287 985,287 985,350 1060,350" fill="none" stroke="#107C10" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow107C10)"/>
+<polyline points="910,447 985,447 985,400 1060,400" fill="none" stroke="#107C10" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow107C10)"/>
+<rect x="460" y="610" width="480" height="100" rx="12" fill="#F3EDF8" stroke="#5C2D91" stroke-width="2"/>
+<text x="700.0" y="652.8" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="700.0" dy="0">Controller: path and destination eligibility</tspan>
+<tspan x="700.0" dy="25.2">Corroboration, hysteresis, one writer</tspan>
+</text>
+<polyline points="70,287 50,287 50,550 560,550 560,610" fill="none" stroke="#5C2D91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow5C2D91)" stroke-dasharray="8 6"/>
+<polyline points="185,490 185,570 430,570 430,650 460,650" fill="none" stroke="#5C2D91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow5C2D91)" stroke-dasharray="8 6"/>
+<text x="55" y="599.8" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">
+<tspan x="55" dy="0">Probe results, not appliance heartbeats</tspan>
+</text>
+<rect x="70" y="780" width="260" height="100" rx="12" fill="#EFF6FF" stroke="#0078D4" stroke-width="2"/>
+<text x="200.0" y="822.8" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="200.0" dy="0">Production workload</tspan>
+<tspan x="200.0" dy="25.2">Source subnet</tspan>
+</text>
+<rect x="460" y="780" width="480" height="100" rx="12" fill="#F3EDF8" stroke="#5C2D91" stroke-width="2"/>
+<text x="700.0" y="822.8" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="700.0" dy="0">Production route for this destination</tspan>
+<tspan x="700.0" dy="25.2">2+ eligible: ECMP  |  1: single next hop</tspan>
+</text>
+<rect x="1080" y="780" width="270" height="100" rx="12" fill="#EFF8EE" stroke="#107C10" stroke-width="2"/>
+<text x="1215.0" y="822.8" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="1215.0" dy="0">Eligible NVA paths</tspan>
+<tspan x="1215.0" dy="25.2">Actual workload traffic</tspan>
+</text>
+<polyline points="330,830 460,830" fill="none" stroke="#0078D4" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow0078D4)"/>
+<polyline points="940,830 1080,830" fill="none" stroke="#0078D4" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow0078D4)"/>
+<polyline points="700,710 700,780" fill="none" stroke="#5C2D91" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow5C2D91)" stroke-dasharray="8 6"/>
+<text x="720" y="747.3" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" text-anchor="start">
+<tspan x="720" dy="0">ARM update on membership change</tspan>
+</text>
+<text x="65" y="949.6" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">
+<tspan x="65" dy="0">Solid lines: outbound traffic. Dashed purple: control. Test return paths explicitly; zero eligible paths need a defined failure policy.</tspan>
+</text>
+</svg>
