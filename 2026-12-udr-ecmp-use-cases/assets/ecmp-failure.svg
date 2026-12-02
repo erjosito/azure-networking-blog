@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="690" viewBox="0 0 1400 690" role="img" aria-labelledby="title desc">
+<title id="title">ECMP membership does not prove forwarding health</title>
+<desc id="desc">Without health-driven withdrawal, a failed appliance can remain a selected next hop.</desc>
+<rect width="1400" height="690" fill="#ffffff"/>
+<defs>
+<marker id="arrow0078D4" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 5 L 0 10 Z" fill="#0078D4"/></marker>
+<marker id="arrow107C10" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 5 L 0 10 Z" fill="#107C10"/></marker>
+<marker id="arrowC42B1C" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 5 L 0 10 Z" fill="#C42B1C"/></marker>
+<marker id="arrow5C2D91" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 5 L 0 10 Z" fill="#5C2D91"/></marker>
+<marker id="arrow64748B" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M 0 0 L 9 5 L 0 10 Z" fill="#64748B"/></marker>
+</defs>
+<text x="45" y="58.0" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" text-anchor="start">
+<tspan x="45" dy="0">ECMP membership does not prove forwarding health</tspan>
+</text>
+<text x="45" y="115.4" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="start">
+<tspan x="45" dy="0">Without health-driven withdrawal, a failed appliance can remain a selected next hop.</tspan>
+</text>
+<rect x="40" y="170" width="260" height="340" rx="12" fill="none" stroke="#0078D4" stroke-width="2"/>
+<text x="65" y="210.4" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">
+<tspan x="65" dy="0">SOURCE SUBNET</tspan>
+</text>
+<rect x="70" y="280" width="200" height="100" rx="12" fill="#EFF6FF" stroke="#0078D4" stroke-width="2"/>
+<text x="170.0" y="322.8" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="170.0" dy="0">Workload</tspan>
+<tspan x="170.0" dy="25.2">10.10.1.4</tspan>
+</text>
+<rect x="370" y="280" width="270" height="100" rx="12" fill="#F3EDF8" stroke="#5C2D91" stroke-width="2"/>
+<text x="505.0" y="322.8" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="505.0" dy="0">UDR: destination prefix</tspan>
+<tspan x="505.0" dy="25.2">Next hops: A and B</tspan>
+</text>
+<rect x="730" y="190" width="250" height="100" rx="12" fill="#EFF8EE" stroke="#107C10" stroke-width="2"/>
+<text x="855.0" y="232.8" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="855.0" dy="0">NVA A</tspan>
+<tspan x="855.0" dy="25.2">Forwarding healthy</tspan>
+</text>
+<rect x="730" y="410" width="250" height="100" rx="12" fill="#FFF1F0" stroke="#C42B1C" stroke-width="2"/>
+<text x="855.0" y="452.8" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="855.0" dy="0">NVA B</tspan>
+<tspan x="855.0" dy="25.2">Forwarding failed</tspan>
+</text>
+<rect x="1120" y="190" width="230" height="100" rx="12" fill="#EFF8EE" stroke="#107C10" stroke-width="2"/>
+<text x="1235.0" y="232.8" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="1235.0" dy="0">Destination</tspan>
+<tspan x="1235.0" dy="25.2">10.20.1.4</tspan>
+</text>
+<rect x="1120" y="410" width="230" height="100" rx="12" fill="#FFF1F0" stroke="#C42B1C" stroke-width="2"/>
+<text x="1235.0" y="452.8" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" text-anchor="middle">
+<tspan x="1235.0" dy="0">Traffic assigned to B</tspan>
+<tspan x="1235.0" dy="25.2">is dropped</tspan>
+</text>
+<polyline points="270,330 370,330" fill="none" stroke="#0078D4" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow0078D4)"/>
+<polyline points="640,310 685,310 685,240 730,240" fill="none" stroke="#107C10" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow107C10)"/>
+<polyline points="980,240 1120,240" fill="none" stroke="#107C10" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow107C10)"/>
+<polyline points="640,350 685,350 685,460 730,460" fill="none" stroke="#C42B1C" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrowC42B1C)"/>
+<polyline points="980,460 1120,460" fill="none" stroke="#C42B1C" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrowC42B1C)" stroke-dasharray="8 6"/>
+<text x="735" y="338.2" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" text-anchor="start">
+<tspan x="735" dy="0">A responsive SSH listener does not</tspan>
+<tspan x="735" dy="23.799999999999997">establish transit-path health.</tspan>
+</text>
+<rect x="40" y="560" width="1310" height="85" rx="12" fill="#F5F7FA" stroke="#64748B" stroke-width="2"/>
+<text x="695.0" y="608.2" fill="#172B4D" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" text-anchor="middle">
+<tspan x="695.0" dy="0">The UDR still lists A and B. ECMP supplies neither automatic health checks nor session-state synchronization.</tspan>
+</text>
+</svg>
