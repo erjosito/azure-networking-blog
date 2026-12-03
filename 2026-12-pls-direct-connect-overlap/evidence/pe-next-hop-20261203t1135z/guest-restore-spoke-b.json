@@ -1,0 +1,335 @@
+{
+  "mode": "restore",
+  "host": "vm-plsov-spoke-b",
+  "startedUtc": "2026-12-03T11:43:52.520931+00:00",
+  "commands": [
+    {
+      "command": [
+        "ip",
+        "-j",
+        "address",
+        "show",
+        "dev",
+        "eth0"
+      ],
+      "startedUtc": "2026-12-03T11:43:52.520952+00:00",
+      "completedUtc": "2026-12-03T11:43:52.527087+00:00",
+      "exitCode": 0,
+      "stdout": "[{\"ifindex\":2,\"ifname\":\"eth0\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"mq\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"link_type\":\"ether\",\"address\":\"70:a8:a5:9a:1c:75\",\"broadcast\":\"ff:ff:ff:ff:ff:ff\",\"addr_info\":[{\"family\":\"inet\",\"local\":\"10.1.1.4\",\"prefixlen\":24,\"metric\":100,\"broadcast\":\"10.1.1.255\",\"scope\":\"global\",\"label\":\"eth0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295},{\"family\":\"inet6\",\"local\":\"fe80::72a8:a5ff:fe9a:1c75\",\"prefixlen\":64,\"scope\":\"link\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]}]\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "ip",
+        "route",
+        "get",
+        "10.0.2.4"
+      ],
+      "startedUtc": "2026-12-03T11:43:52.527100+00:00",
+      "completedUtc": "2026-12-03T11:43:52.529104+00:00",
+      "exitCode": 0,
+      "stdout": "10.0.2.4 via 10.1.1.1 dev eth0 src 10.1.1.4 uid 0 \n    cache \n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "ip",
+        "route",
+        "get",
+        "10.0.2.5"
+      ],
+      "startedUtc": "2026-12-03T11:43:52.529117+00:00",
+      "completedUtc": "2026-12-03T11:43:52.531112+00:00",
+      "exitCode": 0,
+      "stdout": "10.0.2.5 via 10.1.1.1 dev eth0 src 10.1.1.4 uid 0 \n    cache \n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "ip",
+        "route",
+        "get",
+        "10.1.2.4"
+      ],
+      "startedUtc": "2026-12-03T11:43:52.531125+00:00",
+      "completedUtc": "2026-12-03T11:43:52.534898+00:00",
+      "exitCode": 0,
+      "stdout": "10.1.2.4 via 10.1.1.1 dev eth0 src 10.1.1.4 uid 0 \n    cache \n",
+      "stderr": ""
+    }
+  ],
+  "requests": [
+    {
+      "address": "10.1.2.4",
+      "port": 8080,
+      "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/8080/0",
+      "startedUtc": "2026-12-03T11:43:52.534918+00:00",
+      "clientSocket": [
+        "10.1.1.4",
+        34030
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          4077
+        ],
+        "local": [
+          "10.0.2.4",
+          8080
+        ],
+        "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/8080/0",
+        "utc": "2026-12-03T11:43:52.541478+00:00"
+      },
+      "passed": true,
+      "completedUtc": "2026-12-03T11:43:52.542191+00:00"
+    },
+    {
+      "address": "10.1.2.4",
+      "port": 8080,
+      "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/8080/1",
+      "startedUtc": "2026-12-03T11:43:52.542207+00:00",
+      "clientSocket": [
+        "10.1.1.4",
+        34044
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          3815
+        ],
+        "local": [
+          "10.0.2.4",
+          8080
+        ],
+        "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/8080/1",
+        "utc": "2026-12-03T11:43:52.544965+00:00"
+      },
+      "passed": true,
+      "completedUtc": "2026-12-03T11:43:52.545314+00:00"
+    },
+    {
+      "address": "10.1.2.4",
+      "port": 8080,
+      "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/8080/2",
+      "startedUtc": "2026-12-03T11:43:52.545329+00:00",
+      "clientSocket": [
+        "10.1.1.4",
+        34052
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          1517
+        ],
+        "local": [
+          "10.0.2.4",
+          8080
+        ],
+        "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/8080/2",
+        "utc": "2026-12-03T11:43:52.547465+00:00"
+      },
+      "passed": true,
+      "completedUtc": "2026-12-03T11:43:52.548323+00:00"
+    },
+    {
+      "address": "10.1.2.4",
+      "port": 8080,
+      "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/8080/3",
+      "startedUtc": "2026-12-03T11:43:52.548362+00:00",
+      "clientSocket": [
+        "10.1.1.4",
+        34054
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          2278
+        ],
+        "local": [
+          "10.0.2.4",
+          8080
+        ],
+        "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/8080/3",
+        "utc": "2026-12-03T11:43:52.550770+00:00"
+      },
+      "passed": true,
+      "completedUtc": "2026-12-03T11:43:52.551592+00:00"
+    },
+    {
+      "address": "10.1.2.4",
+      "port": 8080,
+      "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/8080/4",
+      "startedUtc": "2026-12-03T11:43:52.551710+00:00",
+      "clientSocket": [
+        "10.1.1.4",
+        34070
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          3310
+        ],
+        "local": [
+          "10.0.2.4",
+          8080
+        ],
+        "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/8080/4",
+        "utc": "2026-12-03T11:43:52.553689+00:00"
+      },
+      "passed": true,
+      "completedUtc": "2026-12-03T11:43:52.554331+00:00"
+    },
+    {
+      "address": "10.1.2.4",
+      "port": 9090,
+      "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/9090/0",
+      "startedUtc": "2026-12-03T11:43:52.554372+00:00",
+      "clientSocket": [
+        "10.1.1.4",
+        41048
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          3309
+        ],
+        "local": [
+          "10.0.2.4",
+          9090
+        ],
+        "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/9090/0",
+        "utc": "2026-12-03T11:43:52.556870+00:00"
+      },
+      "passed": true,
+      "completedUtc": "2026-12-03T11:43:52.557871+00:00"
+    },
+    {
+      "address": "10.1.2.4",
+      "port": 9090,
+      "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/9090/1",
+      "startedUtc": "2026-12-03T11:43:52.557917+00:00",
+      "clientSocket": [
+        "10.1.1.4",
+        41058
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          2277
+        ],
+        "local": [
+          "10.0.2.4",
+          9090
+        ],
+        "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/9090/1",
+        "utc": "2026-12-03T11:43:52.559934+00:00"
+      },
+      "passed": true,
+      "completedUtc": "2026-12-03T11:43:52.560240+00:00"
+    },
+    {
+      "address": "10.1.2.4",
+      "port": 9090,
+      "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/9090/2",
+      "startedUtc": "2026-12-03T11:43:52.560251+00:00",
+      "clientSocket": [
+        "10.1.1.4",
+        41074
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          1516
+        ],
+        "local": [
+          "10.0.2.4",
+          9090
+        ],
+        "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/9090/2",
+        "utc": "2026-12-03T11:43:52.562081+00:00"
+      },
+      "passed": true,
+      "completedUtc": "2026-12-03T11:43:52.562539+00:00"
+    },
+    {
+      "address": "10.1.2.4",
+      "port": 9090,
+      "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/9090/3",
+      "startedUtc": "2026-12-03T11:43:52.562550+00:00",
+      "clientSocket": [
+        "10.1.1.4",
+        41082
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          3814
+        ],
+        "local": [
+          "10.0.2.4",
+          9090
+        ],
+        "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/9090/3",
+        "utc": "2026-12-03T11:43:52.564352+00:00"
+      },
+      "passed": true,
+      "completedUtc": "2026-12-03T11:43:52.564673+00:00"
+    },
+    {
+      "address": "10.1.2.4",
+      "port": 9090,
+      "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/9090/4",
+      "startedUtc": "2026-12-03T11:43:52.564685+00:00",
+      "clientSocket": [
+        "10.1.1.4",
+        41090
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          2789
+        ],
+        "local": [
+          "10.0.2.4",
+          9090
+        ],
+        "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-control/10.1.2.4/9090/4",
+        "utc": "2026-12-03T11:43:52.566868+00:00"
+      },
+      "passed": true,
+      "completedUtc": "2026-12-03T11:43:52.567421+00:00"
+    }
+  ],
+  "negativeControl": {
+    "address": "10.0.2.4",
+    "port": 8080,
+    "request": "/pe-next-hop-20261203t1135z/vm-plsov-spoke-b/restored-negative/10.0.2.4/8080/0",
+    "startedUtc": "2026-12-03T11:43:52.567432+00:00",
+    "passed": false,
+    "errorType": "TimeoutError",
+    "error": "timed out",
+    "completedUtc": "2026-12-03T11:43:55.570599+00:00"
+  },
+  "completed": true,
+  "completedUtc": "2026-12-03T11:43:55.570660+00:00"
+}

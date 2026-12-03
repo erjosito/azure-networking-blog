@@ -1,0 +1,12 @@
+{
+  "addressPrefix": "10.0.0.0/16",
+  "etag": "W/\"<RESOURCE_GUID>\"",
+  "hasBgpOverride": false,
+  "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-spoke-a/routes/d3-hub-via-pe",
+  "name": "d3-hub-via-pe",
+  "nextHopIpAddress": "10.1.2.4",
+  "nextHopType": "VirtualAppliance",
+  "provisioningState": "Succeeded",
+  "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+  "type": "Microsoft.Network/routeTables/routes"
+}

@@ -1,6 +1,6 @@
 # Evidence and references
 
-Status: unpublished draft, 2026-12-03. No PE-next-hop or VPN result is implied.
+Status: unpublished draft, 2026-12-03. D3 explicit-prefix PE-next-hop forwarding passed 80/80 TCP 8080 requests with distinct real destinations. VPN, cross-NIC backends, default-only routing and the peering performance baseline remain untested.
 
 ## Evidence provenance
 
@@ -8,6 +8,14 @@ The source is the dedicated `pls-direct-connect-overlap` lab in the local `erjos
 
 | Evidence | What it establishes |
 |---|---|
+| [D3 result and hashes](evidence/pe-next-hop-20261203t1135z/summary.json) | 80/80 routed requests, exact scope/limitations, 29 Azure executions and sanitized artifact hashes |
+| [D3 command ledger](evidence/pe-next-hop-20261203t1135z/command-ledger.json) | Before/during/after command arguments, timestamps, exit codes and decoded-report references |
+| [D3 PLS before](evidence/pe-next-hop-20261203t1135z/pls-before.json), [after](evidence/pe-next-hop-20261203t1135z/pls-after.json) | `destinationIPAddress=10.0.2.4`, unchanged PLS configuration |
+| [Secondary NIC assignment](evidence/pe-next-hop-20261203t1135z/nic-add-secondary.json), [restored NIC](evidence/pe-next-hop-20261203t1135z/nic-after.json) | Genuine Azure `.5` IP configuration on the existing hub NIC; removed afterward |
+| [D3 A active routes](evidence/pe-next-hop-20261203t1135z/routes-active-spoke-a-0.json), [B](evidence/pe-next-hop-20261203t1135z/routes-active-spoke-b-0.json) | Active user `/16` route selects `VirtualAppliance:10.1.2.4` for both real hub targets |
+| [D3 guest A](evidence/pe-next-hop-20261203t1135z/guest-spoke-a.json), [B](evidence/pe-next-hop-20261203t1135z/guest-spoke-b.json) | 20 requests per real IP per client, echoed IDs/local destinations, target-specific SYN samples and all six TCP mtr reports |
+| [D3 provider start](evidence/pe-next-hop-20261203t1135z/guest-hub-start.json), [finish](evidence/pe-next-hop-20261203t1135z/guest-hub-finish.json) | Local `.4`/`.5` controls, representative destination-preserving SYNs, SNAT source, unchanged app hash, removed guest alias and stopped capture |
+| [D3 restore A](evidence/pe-next-hop-20261203t1135z/guest-restore-spoke-a.json), [B](evidence/pe-next-hop-20261203t1135z/guest-restore-spoke-b.json), [closure](evidence/pe-next-hop-20261203t1135z/closure.json) | Twenty fresh PE controls after restore, raw hub `.4` unreachable again, restored state and core retained |
 | [Initial readiness summary](evidence/core-20261203T1008Z/summary.json) | Earlier 80/80 addressed-PE requests; not concurrent identical tuples |
 | [Initial spoke A](evidence/core-20261203T1008Z/ready-spoke-a.json), [spoke B](evidence/core-20261203T1008Z/ready-spoke-b.json) | Original application results and client packet samples |
 | [Diagnostic summary](evidence/diagnostics/summary.json) | Twenty additional requests, assertions, limitations and byte-level public artifact hashes |
@@ -24,11 +32,24 @@ The source is the dedicated `pls-direct-connect-overlap` lab in the local `erjos
 | [Metric definitions](evidence/diagnostics/pls-metric-definitions.json) | Available metric names, not observed metric values |
 | [Transport-limit response](evidence/diagnostics/guest-output-limit.json) | Why Azure provisioning status alone did not establish complete guest evidence |
 
-The control-plane snapshot preceded the guest probes. A's diagnostic traffic ran around 10:49 UTC; B's around 11:07-11:08 UTC, after the approved collection recovery. Final guest verification completed at 11:10 UTC. No routes, approvals or PLS destination changed between these phases.
+The earlier baseline control-plane snapshot preceded its guest probes. A's baseline traffic ran around 10:49 UTC; B's around 11:07-11:08 UTC, after the approved collection recovery. Baseline verification completed at 11:10 UTC. No routes, approvals or PLS destination changed during that earlier collection.
 
-The provider capture is bounded packet-header/application-request sampling, not a complete PCAP archive. It includes duplicate observations from Linux `any` capture. B's provider evidence is its application journal, not a second provider packet capture. Private guest reports were reassembled with a verified length and SHA-256 before sanitization. The diagnostic summary hashes identify the sanitized file bytes, not the original private reports.
+D3 is a distinct later run: A's requests/traces ran around 11:39 UTC and B's around 11:40 UTC. The routed verdict was recorded at 11:41 UTC, with restore verified at 11:44 UTC. Only this run installed the explicit client UDRs and temporary secondary IP. The PLS destination, app and PE policies were not changed.
+
+The earlier provider packet sample used Linux `any`, including duplicate interface observations. D3 instead used `eth0`, capped at 64 inbound provider SYNs (A, including some mtr probes), and 16 client SYNs per real destination. Neither is a complete PCAP archive; B's D3 destination proof comes from its complete server-generated socket responses and client SYNs, not an uncaptured B provider stream.
+
+The two large D3 client reports were recovered through the normal bounded two-part transport and verified by complete length and SHA-256. Public summary hashes identify actual sanitized file bytes, not original private reports or compressed transport.
 
 Raw Azure stdout/stderr and original resource/connection identities remain in the lab's ignored control directory. Public copies replace subscription/resource GUIDs, assigned public IPs and local home paths. Generic Azure route prefixes are retained because they are part of the routing evidence.
+
+## Diagram sources
+
+| Figure | Rendered | Editable |
+|---|---|---|
+| Measured topology | [PNG](diagrams/pls-overlap-topology.png), [SVG](diagrams/pls-overlap-topology.svg) | [draw.io](diagrams/pls-overlap-topology.drawio), [Excalidraw](diagrams/pls-overlap-topology.excalidraw) |
+| Address transformations | [PNG](diagrams/pls-packet-transformations.png), [SVG](diagrams/pls-packet-transformations.svg) | [draw.io](diagrams/pls-packet-transformations.drawio), [Excalidraw](diagrams/pls-packet-transformations.excalidraw) |
+
+The topology represents the temporary D3 state and explicitly shows one NIC with two IP configurations, not two backend machines. The packet figure takes source/NAT ports from A's actual recorded responses. Icons are Microsoft's Azure architecture assets distributed in the [draw.io Azure library](https://github.com/jgraph/drawio/tree/dev/src/main/webapp/img/lib/azure2); exact source URLs are preserved in [icon sources](diagrams/icons/sources.json). Every icon fits the same 64-pixel footprint without changing its native aspect ratio.
 
 ## Official documentation
 
@@ -43,6 +64,6 @@ Checked 2026-12-03:
 
 ## Editorial gates before publication
 
-Either finish the missing experiments or retain the initial-findings framing. In particular, do not turn the PE-next-hop hypothesis into a success/unsupported verdict, label mtr timing as a peering benchmark, treat empty hop output as zero loss, or present the planning allowance as the actual bill.
+Keep the measured boundary: explicit `/16`, one region, two IPs on one NIC, sequential overlapping clients and TCP 8080. Do not extrapolate D3 into cross-NIC/VPN/default-only/UDP support, label five-cycle mtr timing as a peering benchmark, treat earlier empty hop output as zero loss, or present the planning allowance as the actual bill. A positive preview observation is not a product support/SLA statement.
 
 Publication remains a separate user decision. Resources remain live by explicit instruction; this draft does not authorize teardown.

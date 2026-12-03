@@ -1,0 +1,75 @@
+{
+  "verdict": "PASS",
+  "scope": "Explicit hub-prefix PE-next-hop destination preservation",
+  "decisiveUtc": "2026-12-03T11:41:29.548463+00:00",
+  "results": {
+    "spoke-a": {
+      "10.0.2.4": 20,
+      "10.0.2.5": 20
+    },
+    "spoke-b": {
+      "10.0.2.4": 20,
+      "10.0.2.5": 20
+    }
+  },
+  "restoreState": "Verified restored; all core resources retained",
+  "restoredUtc": "2026-12-03T11:44:28.460194+00:00",
+  "preparedUtc": "2026-12-03T11:48:50.060027+00:00",
+  "azureCommandCount": 29,
+  "mutatingCommandCount": 14,
+  "routedApplicationRequests": 80,
+  "peControlRequestsWhileUDRActive": 20,
+  "restoredPEControlRequests": 20,
+  "destinationIPAddressBeforeAndAfter": "10.0.2.4",
+  "providerPacketDestinations": [
+    "10.0.2.4",
+    "10.0.2.5"
+  ],
+  "providerObservedSources": [
+    "10.0.1.5"
+  ],
+  "limitations": [
+    "Two genuine IP configurations on one hub NIC/VM, not two independent backend hosts",
+    "Explicit 10.0.0.0/16 route; no default-only routing experiment",
+    "Routed application acceptance covers TCP 8080 only",
+    "Spoke runs sequential, not concurrent identical-five-tuple tests",
+    "Provider capture capped at 64 inbound SYN packets and covers spoke A, including mtr probes",
+    "Each client capture capped at 16 SYN packets per real hub target; not a full PCAP",
+    "Five-cycle TCP mtr reports are diagnostic samples, not peering or PMTU benchmarks",
+    "No new guest application probe to .5 before its NIC assignment/UDR; before-route evidence covers both targets",
+    "No VPN, reverse publication, cross-NIC target, UDP, resilience or scale qualification",
+    "An observed preview configuration is not a Microsoft support statement"
+  ],
+  "sanitization": "Subscription/resource GUIDs, assigned public IPs and local home paths replaced; original identities/transport private",
+  "sha256": {
+    "nic-before.json": "4de030d3ceea81c49f86a0f15ff9bf712112761870afb07f1730f59d90288d52",
+    "pls-before.json": "bae9719fa0258218162ebdba79d78085637883e99e002c95e1fa677ab7194a52",
+    "vnets-before.json": "8fd7b3b5104509d8bbff89f5c60d01e3f5305e00936adce05abe77d3e132906a",
+    "nsgs-before.json": "38cf6a28a3060f90155838065387c8ab2a1b1eae451d94b55efa78301ea7b179",
+    "pes-before.json": "d34ddcebc6512252953b5655d6943235d48d8ecb835d7fc4f4096bcb253cef0e",
+    "route-table-before-spoke-a.json": "ebae12185899f48a92d11810932614b9e491b59513ddb27555582170e81856f9",
+    "routes-before-spoke-a-0.json": "ce5483e84b41a86368a271631a0523879673e3048478fa9ebf5e17736350d616",
+    "route-table-before-spoke-b.json": "c5b6ade73aeea9fa9843b43bb516391c48333120275b29d1b0ecaffab9adc338",
+    "routes-before-spoke-b-0.json": "ce5483e84b41a86368a271631a0523879673e3048478fa9ebf5e17736350d616",
+    "nic-add-secondary.json": "f19949ad1cd35c01c8d0515d349b95b8ce128432ab998f83c3204671c055db77",
+    "route-create-spoke-a.json": "1ce229e2832903067df136d33660b3df94a198d27f78e198168978fb83aa8cbb",
+    "route-create-spoke-b.json": "1f135ab0a24c65f5cc5cc18f1d5b3ea5d0daba934e5f147f64a31169ab51b7bf",
+    "routes-active-spoke-a-0.json": "9d3249f23a1ab8389e74612ec5866d3cd70f0a7c0df402fa822f05769c17d1bd",
+    "routes-active-spoke-b-0.json": "9d3249f23a1ab8389e74612ec5866d3cd70f0a7c0df402fa822f05769c17d1bd",
+    "route-delete-spoke-b.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "route-delete-spoke-a.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "nic-delete-secondary.stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "routes-restored-spoke-a-0.json": "ce5483e84b41a86368a271631a0523879673e3048478fa9ebf5e17736350d616",
+    "routes-restored-spoke-b-0.json": "ce5483e84b41a86368a271631a0523879673e3048478fa9ebf5e17736350d616",
+    "nic-after.json": "4de030d3ceea81c49f86a0f15ff9bf712112761870afb07f1730f59d90288d52",
+    "pls-after.json": "bae9719fa0258218162ebdba79d78085637883e99e002c95e1fa677ab7194a52",
+    "guest-hub-start.json": "b9e504c543ca99bef159d00104e3dcb795a591cfe231147e9873f087be034a13",
+    "guest-spoke-a.json": "947c4d4eea3e0d584d324aeb001127a802468826953843eb60604f896c6292c8",
+    "guest-spoke-b.json": "ef688016e7864bfb2f4d05c82c55b5cd6df656593f34371f84f38a65dc48cb44",
+    "guest-hub-finish.json": "4f216312349da6fcaf1e7a2fc10406146a773526951d31c5ba9a3dd07c8496f5",
+    "guest-restore-spoke-a.json": "a95ecd6ac921366ce5ff932fb95aaa292d395e74bd55b778db7590419f1da441",
+    "guest-restore-spoke-b.json": "457663971fd04592ecfe0f07b23e7a18ce14b370d7d047296c20cb33c711ac2e",
+    "command-ledger.json": "175ca08a1361b32eb94e05caa6e8522f36ba067179c858c0bd3a810a1f4dd917",
+    "closure.json": "aac9534aeacb559aee9d1faa38f1eab15e046833aa7455c94d7f2e697cb0a73a"
+  }
+}

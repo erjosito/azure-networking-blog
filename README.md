@@ -6,8 +6,8 @@ Hands-on diagnostics, gotchas, and field findings from deploying and troubleshoo
 
 The following posts have been dynamically generated with GitHub Copilot CLI and [Squad](https://github.com/bradygaster/squad) with little to zero human intervention.
 
-- **[2026-12] Private Link Direct Connect: overlapping spokes, but is it peering?**: Initial packet, effective-route and mtr evidence validates fixed-destination publication from identical spokes; PE-next-hop transit and VPN remain untested
-  - [Read draft](./2026-12-pls-direct-connect-overlap/) _(unpublished draft; partial lab findings)_
+- **[2026-12] Private Link as a next hop: overlapping spokes without peering**: 80/80 real-hub-IP requests preserve destinations through PE UDR next hops; actual mtr traces and network/packet diagrams, with source NAT and remaining peering gaps
+  - [Read draft](./2026-12-pls-direct-connect-overlap/) _(unpublished draft; measured explicit-prefix result, VPN/performance still open)_
 
 - **[2026-12] Azure UDR ECMP: redundant next hops are not redundant service**: Where native multipath helps, why it does not replace NVA health management, and a proposed dual-region ALB design with explicit symmetry, BGP advertisement, and validation requirements
   - [Read post](./2026-12-udr-ecmp-use-cases/) (architecture discussion, not lab-validated)

@@ -1,30 +1,31 @@
-# Private Link Direct Connect: overlapping spokes, but is it peering?
+# Private Link as a next hop: overlapping spokes without peering
 
-**Draft - not published.** Initial findings from a Spain Central lab on **3 December 2026**. Fixed-destination TCP publication is validated. PE-as-UDR-next-hop forwarding, VPN, reverse publications and the peering performance comparison are **not yet tested**.
+**Draft - not published.** Measured in Spain Central on **3 December 2026**: **80/80 TCP requests to real hub IPs succeeded through private endpoints used as UDR next hops, preserving the original destinations.** VPN, reverse publication and a matched peering performance comparison remain untested.
 
-Can two spokes use exactly the same address space, including the same client and private endpoint addresses, and still consume a hub application without peering? Yes: that control works in this lab.
+Can two spokes use exactly the same address space, including identical client and private endpoint IPs, and reach real hub addresses without peering? **Yes, for the explicit-prefix configuration tested here.** The clients addressed `10.0.2.4` and `10.0.2.5`, not the private endpoint. Both destinations worked.
 
-The more interesting question is whether a route pointing at the private endpoint could replace the peering itself. That question remains open. A successful connection **to** a private endpoint is not a successful connection **through** it to an arbitrary original destination.
+This changes the conclusion of the initial draft, which had only validated connections **to** the endpoint. The decisive result is a connection **through** a PE next hop to a second real IP while the PLS configured destination stays fixed at the first one.
 
-Here is what the packets and routes establish so far, and what they do not.
+That is more than fixed-service publication, but not proof of feature parity with peering. Source NAT remains, both tested destinations were on **one NIC/VM**, and the route was an explicit hub prefix rather than a default-only route.
 
 ## What that feature flag actually enables
 
 `Microsoft.Network/AllowPrivateLinkserviceUDR` enables **Private Link service Direct Connect**, currently in public preview. Unlike conventional Private Link service (PLS), which references a Standard Load Balancer frontend, Direct Connect publishes a **static privately routable destination IP** without that load balancer.
 
-The [Direct Connect documentation](https://learn.microsoft.com/en-us/azure/private-link/configure-private-link-service-direct-connect) describes UDR-related scenarios and on-premises publication. Neither the feature's name nor the phrase "direct IP-based routing" establishes that a private endpoint accepts arbitrary destination addresses as a virtual-appliance next hop.
+The [Direct Connect documentation](https://learn.microsoft.com/en-us/azure/private-link/configure-private-link-service-direct-connect) describes UDR-related scenarios and on-premises publication. Rather than infer the consumer-next-hop behavior from the feature's name, this lab tests it with real destinations and packet/socket evidence. An observed preview configuration is not, by itself, a Microsoft support statement.
 
 Keep the two configurations separate:
 
 ```text
-Validated control:
+Addressed-PE control:
   client sends to 10.1.2.4:8080
   PE -> PLS -> configured destination 10.0.2.4:8080
 
-Untested transit hypothesis:
+Measured routed experiment:
   client sends to 10.0.2.5:8080
   UDR selects PE 10.1.2.4
-  does the original destination survive?
+  PLS -> actual destination 10.0.2.5:8080
+  original destination survives; source is translated
 ```
 
 In the second case, the UDR itself does not change the packet's destination.
@@ -36,12 +37,16 @@ Everything deployed for this first stage is in Spain Central, one of the preview
 | Component | Hub | Spoke A | Spoke B |
 |---|---|---|---|
 | VNet | `10.0.0.0/16` | `10.1.0.0/16` | `10.1.0.0/16` |
-| Application/client VM | `10.0.2.4` | `10.1.1.4` | `10.1.1.4` |
+| Application/client VM | `10.0.2.4`, temporary secondary `10.0.2.5` | `10.1.1.4` | `10.1.1.4` |
 | Private endpoint | None in this stage | `10.1.2.4` | `10.1.2.4` |
 | PLS NAT addresses | `10.0.1.4`, `10.0.1.5` | None | None |
 | Private DNS answer | Not used by hub | `hub.lab.internal -> 10.1.2.4` | `hub.lab.internal -> 10.1.2.4` |
 
-Both PEs reference the same hub PLS, whose `destinationIPAddress` remains `10.0.2.4`. There are **no peerings, load balancers, VPN gateways or application proxies** in this deployed topology. All three route tables are empty; the hub table is associated with the PLS subnet and the spoke tables with the client subnets.
+Both PEs reference the same hub PLS, whose `destinationIPAddress` remains `10.0.2.4`. There are **no peerings, load balancers, VPN gateways, NVAs or application proxies** in this topology. The hub route table is associated with the PLS subnet and the spoke tables with the client subnets. All were empty before the experiment; only the two client tables received the temporary hub-prefix UDR.
+
+![Measured topology: two fully overlapping spokes route real hub destinations through their local PEs](diagrams/pls-overlap-topology.png)
+
+The diagram shows the experiment phase, not the retained post-test state. The secondary IP and temporary UDRs have since been removed. The two hub IPs are **two genuine Azure IP configurations on the same NIC**, not two independent backend hosts.
 
 The hub runs a synthetic HTTP echo on TCP 8080 and 9090. Replies contain the hostname, request ID, socket peer and local socket destination. The clients disable HTTP proxy use and open fresh connections.
 
@@ -51,9 +56,68 @@ Each VM has a Standard public IP for explicit bootstrap/management egress. Workl
 
 [VNet and subnet configuration](evidence/diagnostics/vnets.json), [NICs](evidence/diagnostics/nics.json), [NSGs](evidence/diagnostics/nsgs.json), [PLS](evidence/diagnostics/private-link-service.json) and [PE connections](evidence/diagnostics/private-endpoints.json) preserve the actual configuration.
 
-## The control works, with a precise scope
+## The decisive experiment: address the real hub IP, not the endpoint
 
-The first readiness run completed **80/80 requests**: 20 per port from each spoke. The diagnostic pass later completed another **20/20**, five per port from each spoke. Every diagnostic response matched the hub hostname, request ID and requested backend port. Direct requests to `10.0.2.4:8080` timed out from both spokes.
+The test kept the PLS destination fixed and left the echo application unchanged:
+
+1. Assign `10.0.2.5` as a genuine secondary IP on the hub NIC and configure it in Linux. Local requests to `.4` and `.5` on the same TCP port must report distinct actual socket addresses.
+2. Add `10.0.0.0/16 -> VirtualAppliance:10.1.2.4` to each **client subnet's** route table. Leave PE subnets separate and their network policies disabled.
+3. Verify that both VM NIC effective route tables actually select that user route. An accepted ARM route object alone is not the gate.
+4. From each client at `10.1.1.4`, open 20 fresh TCP 8080 connections to `.4` and 20 to `.5`, with unique echoed request IDs. Bracket them with addressed-PE controls, and capture client/provider SYNs and TCP `mtr`.
+5. Remove the exact temporary routes and secondary Azure/guest address, stop captures, and verify the original configuration and addressed-PE controls again.
+
+The route command for A was the following, repeated for B's route table:
+
+```bash
+az network route-table route create \
+  --resource-group "$RG" --route-table-name rt-plsov-spoke-a \
+  --name d3-hub-via-pe --address-prefix 10.0.0.0/16 \
+  --next-hop-type VirtualAppliance --next-hop-ip-address 10.1.2.4
+```
+
+The result was **PASS**, not just "route accepted":
+
+| Client | Requested real destination | Correct replies | Server's actual local destination |
+|---|---|---|---|
+| Spoke A, `10.1.1.4` | `10.0.2.4:8080` | 20/20 | `10.0.2.4:8080` |
+| Spoke A, `10.1.1.4` | `10.0.2.5:8080` | 20/20 | `10.0.2.5:8080` |
+| Spoke B, `10.1.1.4` | `10.0.2.4:8080` | 20/20 | `10.0.2.4:8080` |
+| Spoke B, `10.1.1.4` | `10.0.2.5:8080` | 20/20 | `10.0.2.5:8080` |
+
+These are **80 routed requests**, separate from 20 addressed-PE controls while the UDRs were active and another 20 after restore. The spoke runs were sequential; this does not establish simultaneous identical-five-tuple behavior.
+
+Here are selected client-report and server-response fields from two actual A requests, on the **same TCP port**:
+
+```json
+{"requested":"10.0.2.4:8080","clientSocket":["10.1.1.4",60764],
+ "peer":["10.0.1.5",3318],"local":["10.0.2.4",8080],"status":200}
+{"requested":"10.0.2.5:8080","clientSocket":["10.1.1.4",53746],
+ "peer":["10.0.1.5",3316],"local":["10.0.2.5",8080],"status":200}
+```
+
+The echo's `local` field comes from the accepted socket's `getsockname()`, not from a label supplied by the client. The app file hash matched before/after; there was no application rewrite, proxy, tunnel or guest DNAT rule. Each response also matched its exact request ID and hub hostname.
+
+The provider capture independently shows the second address:
+
+```text
+2026-12-03 11:39:00.056177 IP 10.0.1.5.3316 > 10.0.2.5.8080:
+  Flags [S], seq 2366269845, win 64240,
+  options [mss 1398,sackOK,TS val 3836274599 ecr 0,nop,wscale 7], length 0
+```
+
+The translated peer port `3316` ties this SYN to the `.5` socket response above. The capture proves a forward packet arrived at `.5`; the completed HTTP response and matching ID prove the reply reached the originating client. Neither is inferred solely from routing configuration.
+
+![Actual addressed-PE and real-destination packet tuples, including completed replies](diagrams/pls-packet-transformations.png)
+
+The distinction matters: when the client addresses the PE, publication delivers to configured `.4`. When it addresses real `.5` through the PE next hop, the packet retains `.5`. The observed source is still translated to `10.0.1.5`, which also avoids an ambiguous route back to either overlapping client prefix.
+
+Scope of the capture: the provider sample is capped at 64 inbound SYN packets and covers A, including some mtr probes. Both clients have complete HTTP assertions and separate bounded SYN samples for each real destination. This is not a complete bidirectional PCAP archive.
+
+[D3 summary and hashes](evidence/pe-next-hop-20261203t1135z/summary.json), [active A routes](evidence/pe-next-hop-20261203t1135z/routes-active-spoke-a-0.json), [B routes](evidence/pe-next-hop-20261203t1135z/routes-active-spoke-b-0.json), [A requests/packets/traces](evidence/pe-next-hop-20261203t1135z/guest-spoke-a.json), [B](evidence/pe-next-hop-20261203t1135z/guest-spoke-b.json), [provider packets](evidence/pe-next-hop-20261203t1135z/guest-hub-finish.json).
+
+## The earlier addressed-PE control, kept separate
+
+Before D3, the first readiness run completed **80/80 addressed-PE requests**: 20 per port from each spoke. The baseline diagnostic pass completed another **20/20**, five per port from each spoke. Every diagnostic response matched the hub hostname, request ID and requested backend port. Direct requests to `10.0.2.4:8080` timed out from both spokes before the UDR was installed.
 
 Those are sequential spoke runs. They do **not** establish simultaneous identical-five-tuple behavior, connection scale or failure isolation.
 
@@ -90,7 +154,7 @@ $ ip route get 10.0.2.4
 
 That says where the guest hands the packet to Azure. It does not describe the fabric's final routing decision.
 
-The Azure VM NIC effective route tables add the missing distinction. These selected rows are identical in both spokes:
+The Azure VM NIC effective route tables add the missing distinction. These selected **baseline** rows are identical in both spokes:
 
 | Prefix | Source | State | Next hop |
 |---|---|---|---|
@@ -101,40 +165,64 @@ The Azure VM NIC effective route tables add the missing distinction. These selec
 
 The local PE has its host route. The real hub address instead matches the RFC1918 discard route. This is consistent with the successful PE connections and failed raw hub-IP control.
 
-It also explains a trap in the proposed default-route design: adding only `0.0.0.0/0 -> PE` would not beat the more-specific `10.0.0.0/8 -> None` route for this hub. An explicit hub-prefix route is the right first experiment. Whether packets selected by that route can traverse the PE is a **separate, still-unmeasured property**.
+During D3 both NICs additionally showed the decisive row:
+
+| Prefix | Source | State | Next hop | Next-hop IP |
+|---|---|---|---|---|
+| `10.0.0.0/16` | User | Active | `VirtualAppliance` | `10.1.2.4` |
+
+That route wins for both real hub destinations, and the application result proves forwarding through the selected next hop.
+
+It also explains a trap in the original default-route proposal: adding only `0.0.0.0/0 -> PE` would not beat the more-specific `10.0.0.0/8 -> None` route for this hub. **This experiment validates the explicit prefix, not a default-only configuration.** Local VNet routes and more-specific routes still matter for other destinations.
 
 The hub VM's effective routes include `10.0.0.0/16 -> VnetLocal`, covering the observed `10.0.1.5` reply destination. Do not mistake the hub **VM's** route table for visibility into the managed PLS NIC.
 
 [Full spoke A routes](evidence/diagnostics/effective-routes-spoke-a.json), [spoke B routes](evidence/diagnostics/effective-routes-spoke-b.json), [hub routes](evidence/diagnostics/effective-routes-hub.json) and [route-table associations](evidence/diagnostics/route-tables.json) are included.
 
-## Mtr sees the endpoint, not the service topology
+## Mtr sees the addressed destination, including the real hub IPs
 
-TCP `mtr` to the PE on both tested ports returned a single responding hop. These are the actual port-8080 results, from separate runs:
+D3 captured six TCP mtr reports: PE, real `.4` and real `.5`, from **each** spoke. Below are the actual destination rows, grouped by the target passed to mtr:
 
 ```text
-# Spoke A, 10:49:21 UTC
+# Spoke A -> PE 10.1.2.4, 11:39:00 UTC
 HOST: vm-plsov-spoke-a Loss%   Snt   Last   Avg  Best  Wrst StDev
-  1.|-- 10.1.2.4          0.0%     5    1.6   3.2   1.5   8.4   3.0
+  1.|-- 10.1.2.4          0.0%     5    1.6   2.5   1.4   5.6   1.8
 
-# Spoke B, 11:07:54 UTC
+# Spoke A -> real hub 10.0.2.4, 11:39:06 UTC
+HOST: vm-plsov-spoke-a Loss%   Snt   Last   Avg  Best  Wrst StDev
+  1.|-- 10.0.2.4          0.0%     5    1.7   1.8   1.7   2.0   0.1
+
+# Spoke A -> real hub 10.0.2.5, 11:39:12 UTC
+HOST: vm-plsov-spoke-a Loss%   Snt   Last   Avg  Best  Wrst StDev
+  1.|-- 10.0.2.5          0.0%     5    2.3   3.1   1.6   8.0   2.7
+
+# Spoke B -> PE 10.1.2.4, 11:40:20 UTC
 HOST: vm-plsov-spoke-b Loss%   Snt   Last   Avg  Best  Wrst StDev
-  1.|-- 10.1.2.4          0.0%     5    2.1   2.0   1.7   2.4   0.2
+  1.|-- 10.1.2.4          0.0%     5    2.1   1.9   1.7   2.1   0.2
+
+# Spoke B -> real hub 10.0.2.4, 11:40:27 UTC
+HOST: vm-plsov-spoke-b Loss%   Snt   Last   Avg  Best  Wrst StDev
+  1.|-- 10.0.2.4          0.0%     5    1.9   2.1   1.8   2.7   0.3
+
+# Spoke B -> real hub 10.0.2.5, 11:40:33 UTC
+HOST: vm-plsov-spoke-b Loss%   Snt   Last   Avg  Best  Wrst StDev
+  1.|-- 10.0.2.5          0.0%     5    2.0   1.8   1.7   2.0   0.1
 ```
 
 The probe command was:
 
 ```bash
 timeout 20 mtr -r -n -w -c 5 -i 0.2 --max-ttl 8 \
-  --tcp --port 8080 10.1.2.4
+  --tcp --port 8080 "$TARGET"
 ```
 
-The PLS NAT addresses and backend do not appear as additional responding hops. A one-hop trace does not mean there is no translation, prove a physical hop count or establish a direct peering path. The endpoint trace needs the backend packet/socket evidence alongside it.
+The reported hop is the **addressed destination**: PE for the control, real hub IP for the routed test. The PLS NAT address is not exposed as an extra responding router. One responding hop does not mean no translation, a single physical hop or the same path/semantics as peering. Interpret the trace alongside the backend socket and packet evidence.
 
-ICMP `mtr`, UDP `mtr` to port 5201, and TCP `mtr` to the raw hub IP emitted report headers **without hop rows**, despite process exit code zero. Preserve that literal result: it is neither a successful reachability assertion nor a quantified 100% application-packet-loss measurement. UDP traceroute is not a substitute for a UDP echo or iperf acceptance test.
+In the **earlier no-UDR baseline**, TCP mtr to the raw hub IP emitted only a header, without hop rows. The new successful hub-IP traces above must not be confused with that baseline. Earlier ICMP and UDP-5201 traces also had no hop rows despite exit code zero; those do not establish UDP/ICMP application support. UDP traceroute is not a UDP echo or iperf acceptance test.
 
 These are five-cycle diagnostic samples with TTL capped at eight. Their RTT figures are **not a latency comparison with peering**, and the guest MTU of 1500 is not an end-to-end PMTU measurement.
 
-Both guests' reports include command arguments, UTC timestamps, exit status, stdout and stderr: [spoke A](evidence/diagnostics/guest-spoke-a.json), [spoke B](evidence/diagnostics/guest-spoke-b.json).
+Both D3 reports include the full commands, UTC timestamps, exit status, stdout and stderr: [spoke A](evidence/pe-next-hop-20261203t1135z/guest-spoke-a.json), [spoke B](evidence/pe-next-hop-20261203t1135z/guest-spoke-b.json). The separate [earlier A](evidence/diagnostics/guest-spoke-a.json) and [B](evidence/diagnostics/guest-spoke-b.json) reports retain the baseline traces.
 
 ## Some diagnostic surfaces simply are not available
 
@@ -160,11 +248,11 @@ This is an initial architectural comparison, **not** a completed head-to-head be
 
 | Dimension | Direct VNet peering baseline | Direct Connect evidence / remaining question |
 |---|---|---|
-| Connectivity model | Routed connectivity between selected networks, subject to security and routing | Two TCP ports published through one fixed destination work |
+| Connectivity model | Routed connectivity between selected networks, subject to security and routing | Explicit-prefix PE next hop retained two real destinations on one NIC, TCP 8080; addressed-PE controls also work |
 | Address overlap | Ordinary full-VNet peering is not an overlap-resolution mechanism | Identically addressed, unpeered consumers work for the published service |
 | Independent initiation | Either side can initiate when routes/security allow | Replies work; hub-initiated access needs a separate design |
 | Provider-visible source | Direct path normally retains the workload source IP | Sampled server sources are PLS NAT addresses/ports |
-| Routing and gateway transit | Documented peering/service-chaining/gateway-transit mechanisms | PE-next-hop destination preservation and VPN remain untested |
+| Routing and gateway transit | Documented peering/service-chaining/gateway-transit mechanisms | Explicit hub-prefix forwarding passed; no automatic prefix exchange observed/configured; default-only and VPN not tested |
 | DNS | Connectivity does not configure application DNS for you | Separate VNet links resolve the same name to the same locally scoped PE address |
 | Security controls | Apply routing and NSGs to the peered workloads | Connection approval plus workload controls; PE network-policy enabling unsupported in this preview |
 | Availability | Requires healthy application and any path dependencies | No fault, approval-revocation, NAT-pressure or failover test yet |
@@ -185,22 +273,30 @@ The approved functional core planning allowance was **US$0.75-0.85/hour plus tra
 
 For a real decision, model spoke count, published-service count, both initiation directions, per-hop traffic charging, and the NAT/proxy/renumbering alternative. Low-traffic fleets can be especially sensitive to fixed PLS resource-hours.
 
-## What must happen before the title gets a definitive answer
+## What this proves, and where the boundary still is
 
-The next decisive test leaves `destinationIPAddress=10.0.2.4`, creates a second genuine hub target at `10.0.2.5`, and uses **the same TCP port with destination-specific responses**. Each client then addresses both real hub IPs while an explicit `10.0.0.0/16` UDR selects its local PE.
+The user's central hypothesis passed: **a PE can be the selected virtual-appliance next hop for real hub destinations in this tested configuration.** All traffic did not collapse to the configured PLS destination. Calling this merely a fixed-service alias would contradict the observed `.5` packets and socket.
 
-Passing requires the correct target response and destination-preserving packet/socket evidence for both addresses, plus independently verified replies. A route accepted by ARM, all requests collapsing onto `.4`, or a proxy workaround would not pass. This is a proposed experiment, not a claim that Azure supports that next-hop arrangement.
+The narrow result matters as much as the positive one: both addresses were on one NIC/VM in one region, application acceptance was TCP 8080, the clients ran sequentially, and the route was `10.0.0.0/16`, not `0.0.0.0/0`. There was no pre-UDR guest application probe to `.5` because it did not yet exist; its baseline effective route was the same discard as `.4`. No cross-NIC/backend-network reachability is claimed.
 
-Other open gates are concurrent matching source tuples, provider-subnet UDR discard/recovery, per-consumer approval isolation, reverse publication, UDP/PMTU/idle-session tests, and a matched peering benchmark.
+Cross-NIC destinations, a carefully controlled default-route test, concurrent matching source tuples, provider-subnet UDR discard/recovery, per-consumer approval isolation, reverse publication, UDP/PMTU/idle sessions and a matched peering benchmark remain open. Local/overlapping **destination** prefixes also still need unambiguous routing; solving overlapping client sources does not identify which of two identically addressed remote targets an application intends.
 
 For on-premises, separate two questions: can the PLS publish a **fixed** service reached over a hub VPN, and can clients retain multiple original on-premises destinations through a PE next hop? A success in the first must not be relabeled as success in the second.
 
 The current preview constraints also matter: limited regions; same-region client/PE/PLS; static destination; two, four, six or eight NAT IP configurations; documented 10-PLS-per-region-per-subscription and up-to-10-Gbps limits; no PE as the configured destination; and no supported enabled PE network policies. These are documentation statements, not limits stress-tested in this lab.
 
-**For now: overlapping consumers and fixed-destination publication pass. Replacing hub peering remains an experimental hypothesis.**
+This is promising for estates that can reuse spoke/client IPv4 space while keeping shared destination prefixes distinct and accepting SNAT. It does not supply peering's route exchange, source-address transparency, arbitrary protocol support or independent hub/on-premises initiation into either identical spoke.
+
+## Restore and retained state
+
+The decisive result was recorded at **11:41 UTC**; restore completed at **11:44 UTC**. Both temporary client routes and the secondary Azure/guest address were removed, the capture was stopped, original hub NIC and PLS configuration snapshots matched, and the original RFC1918 discard again selected the raw hub address. Both clients then passed another 10/10 addressed-PE requests, and direct `.4` requests again timed out.
+
+The six guest reports, configuration before/during/after and [restore assertions](evidence/pe-next-hop-20261203t1135z/closure.json) are retained. The test did not require a new VM, a second PLS, a proxy or a change to the PLS destination. **All core resources remain running**, as requested.
 
 ## Evidence and draft status
 
-The accompanying [evidence index and references](references.md) distinguish configuration, application assertions, packet samples, API failures and documentation. The diagnostic bundle contains 34 files covering 31 Azure CLI executions and the decoded guest reports. Public artifact hashes are in its [summary](evidence/diagnostics/summary.json); original identifiers and raw transport records remain private.
+The accompanying [evidence index and references](references.md) distinguish configuration, application assertions, packet samples, API failures and documentation. The new D3 bundle contains **30 files covering 29 Azure executions**, with six decoded guest reports and byte-level hashes in its [summary](evidence/pe-next-hop-20261203t1135z/summary.json). The earlier 34-file diagnostic and 12-file readiness bundles remain separate, not retrospectively relabeled as routed results. Original identifiers and raw transport records remain private.
+
+Both figures have self-contained PNG/SVG versions and editable draw.io/Excalidraw sources in [diagrams](diagrams/). Azure icon proportions are preserved; the packet diagram uses actual sampled tuples, not hypothetical ports.
 
 The resources are intentionally retained on the lab owner's instruction. No expiry tag triggers deletion. This article is a local draft; it has not been posted to the blog or pushed to the repository's published branch.

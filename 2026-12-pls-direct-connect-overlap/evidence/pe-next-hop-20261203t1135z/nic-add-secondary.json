@@ -1,0 +1,16 @@
+{
+  "etag": "W/\"<RESOURCE_GUID>\"",
+  "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkInterfaces/nic-plsov-hub/ipConfigurations/d3-secondary",
+  "name": "d3-secondary",
+  "primary": false,
+  "privateIPAddress": "10.0.2.5",
+  "privateIPAddressVersion": "IPv4",
+  "privateIPAllocationMethod": "Static",
+  "provisioningState": "Succeeded",
+  "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+  "subnet": {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-hub/subnets/snet-app",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+  },
+  "type": "Microsoft.Network/networkInterfaces/ipConfigurations"
+}
