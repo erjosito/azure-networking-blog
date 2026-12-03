@@ -1,0 +1,46 @@
+[
+  {
+    "etag": "\"<RESOURCE_GUID>\"",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateDnsZones/lab.internal/virtualNetworkLinks/spoke-a",
+    "location": "global",
+    "name": "spoke-a",
+    "provisioningState": "Succeeded",
+    "registrationEnabled": false,
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/privateDnsZones/virtualNetworkLinks",
+    "virtualNetwork": {
+      "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-spoke-a",
+      "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+    },
+    "virtualNetworkLinkState": "Completed"
+  },
+  {
+    "etag": "\"<RESOURCE_GUID>\"",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateDnsZones/lab.internal/virtualNetworkLinks/spoke-b",
+    "location": "global",
+    "name": "spoke-b",
+    "provisioningState": "Succeeded",
+    "registrationEnabled": false,
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/privateDnsZones/virtualNetworkLinks",
+    "virtualNetwork": {
+      "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-spoke-b",
+      "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+    },
+    "virtualNetworkLinkState": "Completed"
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "disableBgpRoutePropagation": false,
+    "disablePeeringRoute": "None",
+    "etag": "W/\"<RESOURCE_GUID>\"",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-gateway",
+    "location": "spaincentral",
+    "name": "rt-plsov-gateway",
+    "provisioningState": "Succeeded",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+    "resourceGuid": "<RESOURCE_GUID>",
+    "routes": [
+      {
+        "addressPrefix": "10.0.1.0/27",
+        "etag": "W/\"<RESOURCE_GUID>\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-gateway/routes/pls-nat-via-ha",
+        "name": "pls-nat-via-ha",
+        "nextHopIpAddress": "10.0.3.10",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "type": "Microsoft.Network/routeTables/routes"
+      }
+    ],
+    "subnets": [
+      {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-hub/subnets/GatewaySubnet",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+      }
+    ],
+    "tags": {
+      "correlation_id": "plsov-ha-hybrid-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "retained-by-user",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/routeTables"
+  },
+  {
+    "disableBgpRoutePropagation": false,
+    "disablePeeringRoute": "None",
+    "etag": "W/\"<RESOURCE_GUID>\"",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-hub",
+    "location": "spaincentral",
+    "name": "rt-plsov-hub",
+    "provisioningState": "Succeeded",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+    "resourceGuid": "<RESOURCE_GUID>",
+    "routes": [
+      {
+        "addressPrefix": "10.0.2.0/24",
+        "etag": "W/\"<RESOURCE_GUID>\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-hub/routes/ha-hub-app",
+        "name": "ha-hub-app",
+        "nextHopIpAddress": "10.0.3.10",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "type": "Microsoft.Network/routeTables/routes"
+      },
+      {
+        "addressPrefix": "172.20.1.0/24",
+        "etag": "W/\"<RESOURCE_GUID>\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-hub/routes/ha-site-app",
+        "name": "ha-site-app",
+        "nextHopIpAddress": "10.0.3.10",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "type": "Microsoft.Network/routeTables/routes"
+      }
+    ],
+    "subnets": [
+      {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-hub/subnets/snet-pls",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+      }
+    ],
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/routeTables"
+  },
+  {
+    "disableBgpRoutePropagation": false,
+    "disablePeeringRoute": "None",
+    "etag": "W/\"<RESOURCE_GUID>\"",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-hub-app",
+    "location": "spaincentral",
+    "name": "rt-plsov-hub-app",
+    "provisioningState": "Succeeded",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+    "resourceGuid": "<RESOURCE_GUID>",
+    "routes": [
+      {
+        "addressPrefix": "10.0.1.0/27",
+        "etag": "W/\"<RESOURCE_GUID>\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-hub-app/routes/pls-nat-via-ha",
+        "name": "pls-nat-via-ha",
+        "nextHopIpAddress": "10.0.3.10",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "type": "Microsoft.Network/routeTables/routes"
+      }
+    ],
+    "subnets": [
+      {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-hub/subnets/snet-app",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+      }
+    ],
+    "tags": {
+      "correlation_id": "plsov-ha-hybrid-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "retained-by-user",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/routeTables"
+  },
+  {
+    "disableBgpRoutePropagation": false,
+    "disablePeeringRoute": "None",
+    "etag": "W/\"<RESOURCE_GUID>\"",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-site-app",
+    "location": "spaincentral",
+    "name": "rt-plsov-site-app",
+    "provisioningState": "Succeeded",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+    "resourceGuid": "<RESOURCE_GUID>",
+    "routes": [
+      {
+        "addressPrefix": "10.0.0.0/16",
+        "etag": "W/\"<RESOURCE_GUID>\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-site-app/routes/hub-via-site-router",
+        "name": "hub-via-site-router",
+        "nextHopIpAddress": "172.20.0.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "type": "Microsoft.Network/routeTables/routes"
+      }
+    ],
+    "subnets": [
+      {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-site/subnets/snet-app",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+      }
+    ],
+    "tags": {
+      "correlation_id": "plsov-ha-hybrid-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "retained-by-user",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/routeTables"
+  },
+  {
+    "disableBgpRoutePropagation": false,
+    "disablePeeringRoute": "None",
+    "etag": "W/\"<RESOURCE_GUID>\"",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-spoke-a",
+    "location": "spaincentral",
+    "name": "rt-plsov-spoke-a",
+    "provisioningState": "Succeeded",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+    "resourceGuid": "<RESOURCE_GUID>",
+    "routes": [
+      {
+        "addressPrefix": "10.0.0.0/16",
+        "etag": "W/\"<RESOURCE_GUID>\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-spoke-a/routes/ha-hub-via-pe",
+        "name": "ha-hub-via-pe",
+        "nextHopIpAddress": "10.1.2.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "type": "Microsoft.Network/routeTables/routes"
+      },
+      {
+        "addressPrefix": "172.20.1.0/24",
+        "etag": "W/\"<RESOURCE_GUID>\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-spoke-a/routes/ha-site-via-pe",
+        "name": "ha-site-via-pe",
+        "nextHopIpAddress": "10.1.2.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "type": "Microsoft.Network/routeTables/routes"
+      }
+    ],
+    "subnets": [
+      {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-spoke-a/subnets/snet-app",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+      }
+    ],
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/routeTables"
+  },
+  {
+    "disableBgpRoutePropagation": false,
+    "disablePeeringRoute": "None",
+    "etag": "W/\"<RESOURCE_GUID>\"",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-spoke-b",
+    "location": "spaincentral",
+    "name": "rt-plsov-spoke-b",
+    "provisioningState": "Succeeded",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+    "resourceGuid": "<RESOURCE_GUID>",
+    "routes": [
+      {
+        "addressPrefix": "10.0.0.0/16",
+        "etag": "W/\"<RESOURCE_GUID>\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-spoke-b/routes/ha-hub-via-pe",
+        "name": "ha-hub-via-pe",
+        "nextHopIpAddress": "10.1.2.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "type": "Microsoft.Network/routeTables/routes"
+      },
+      {
+        "addressPrefix": "172.20.1.0/24",
+        "etag": "W/\"<RESOURCE_GUID>\"",
+        "hasBgpOverride": false,
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-spoke-b/routes/ha-site-via-pe",
+        "name": "ha-site-via-pe",
+        "nextHopIpAddress": "10.1.2.4",
+        "nextHopType": "VirtualAppliance",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "type": "Microsoft.Network/routeTables/routes"
+      }
+    ],
+    "subnets": [
+      {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-spoke-b/subnets/snet-app",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+      }
+    ],
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/routeTables"
+  }
+]

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="780" viewBox="0 0 1600 780" role="img" aria-labelledby="title description">
+<title id="title">A destination address is not the same thing as a next hop</title><desc id="description">One PLS configuration in both cases: destinationIPAddress = 10.0.2.4</desc>
+<defs>
+<marker id="a0078D4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#0078D4"/></marker>
+<marker id="a107C10" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#107C10"/></marker>
+<marker id="a5C2D91" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#5C2D91"/></marker>
+<marker id="a64748B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#64748B"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="40" y="52" font-family="Segoe UI,Arial,sans-serif" font-size="32" font-weight="600" text-anchor="start" fill="#000000">
+<tspan x="40" dy="0">A destination address is not the same thing as a next hop</tspan>
+</text>
+<text x="40" y="88" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#000000">
+<tspan x="40" dy="0">One PLS configuration in both cases: destinationIPAddress = 10.0.2.4</tspan>
+</text>
+<rect x="40" y="140" width="1520" height="235" rx="14" fill="none" stroke="#0078D4" stroke-width="2" />
+<text x="60" y="176" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#000000">
+<tspan x="60" dy="0">Address the private endpoint: service publication</tspan>
+</text>
+<rect x="65" y="205" width="365" height="150" rx="14" fill="#F8FAFC" stroke="#0078D4" stroke-width="2" />
+<image x="81.0" y="221.82666666666665" width="48.0" height="44.346666666666664" preserveAspectRatio="xMidYMid meet" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOCIgaGVpZ2h0PSIxNi42MyIgdmlld0JveD0iMCAwIDE4IDE2LjYzIj4KCTxkZWZzPgoJCTxsaW5lYXJHcmFkaWVudCBpZD0iZDA1dWcxIiB4MT0iOC44OCIgeTE9IjEyLjIxIiB4Mj0iOC44OCIgeTI9Ii4yMSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgoJCQk8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwMDc4ZDQiLz4KCQkJPHN0b3Agb2Zmc2V0PSIuODIiIHN0b3AtY29sb3I9IiM1ZWEwZWYiLz4KCQk8L2xpbmVhckdyYWRpZW50PgoJCTxsaW5lYXJHcmFkaWVudCBpZD0iZDA1dWcyIiB4MT0iOC44OCIgeTE9IjE2Ljg0IiB4Mj0iOC44OCIgeTI9IjEyLjIxIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CgkJCTxzdG9wIG9mZnNldD0iLjE1IiBzdG9wLWNvbG9yPSIjY2NjIi8+CgkJCTxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzcwNzA3MCIvPgoJCTwvbGluZWFyR3JhZGllbnQ+Cgk8L2RlZnM+Cgk8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iMTgiIGhlaWdodD0iMTIiIHJ4PSIuNiIgZmlsbD0idXJsKCNkMDV1ZzEpIi8+Cgk8cG9seWdvbiBwb2ludHM9IjkgOS41IDkgNiAxMiA0LjI1IDEyIDcuNzQiIGZpbGw9IiM1MGU2ZmYiLz4KCTxwb2x5Z29uIHBvaW50cz0iNiA0LjI1IDkgMi41IDEyIDQuMjUgOSA2LjAxIiBmaWxsPSIjYzNmMWZmIi8+Cgk8cG9seWdvbiBwb2ludHM9IjYgNy43NCA2IDQuMjUgOSA2LjAxIDkgOS41IiBmaWxsPSIjOWNlYmZmIi8+Cgk8cG9seWdvbiBwb2ludHM9IjkgOS41IDYgNy43NCA5IDYiIGZpbGw9IiNjM2YxZmYiLz4KCTxwb2x5Z29uIHBvaW50cz0iOSA5LjUgMTIgNy43NCA5IDYiIGZpbGw9IiM5Y2ViZmYiLz4KCTxwYXRoIGQ9Ik0xMi42MSAxNS42M0MxMC44MyAxNS4zNSAxMC43NiAxNC4wNyAxMC43NiAxMkg3LjIzYzAgMi4wNy0uMDYgMy4zNS0xLjg0IDMuNjNhMSAxIDAgMCAwLS44OSAxaDlhMSAxIDAgMCAwLS44OS0xeiIgZmlsbD0idXJsKCNkMDV1ZzIpIi8+Cjwvc3ZnPgo="/>
+<text x="143" y="241" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#000000">
+<tspan x="143" dy="0">Client</tspan>
+</text>
+<text x="83" y="293" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#000000">
+<tspan x="83" dy="0">Destination in packet:</tspan>
+<tspan x="83" dy="26.599999999999998">10.1.2.4:8080</tspan>
+</text>
+<rect x="600" y="205" width="365" height="150" rx="14" fill="#F8FAFC" stroke="#0078D4" stroke-width="2" />
+<image x="616.0" y="221.90075030456674" width="48.0" height="44.198499390866516" preserveAspectRatio="xMidYMid meet" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1My43OTg1NTNtbSIgaGVpZ2h0PSI0OS41Mzc4MTltbSIgdmlld0JveD0iMCAwIDUzLjc5ODU1MyA0OS41Mzc4MTkiPgoJPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTc3Ljg0Mzg0NSAtNjguNDY2MTQpIj4KCQk8cGF0aCBmaWxsPSIjN2I3YjdiIiBkPSJtMTAyLjk0MzM2IDc1LjYyMzA0N3YyNC4zMjAzMTJoMy40MDAzOVY3NS42MjMwNDdaIi8+CgkJPGNpcmNsZSBmaWxsPSIjMzY5ZGM2IiBjeD0iMTA0Ljc0NjY1IiBjeT0iNzMuMzA4OTYiIHI9IjQuODQyODE5NyIvPgoJCTxjaXJjbGUgZmlsbD0iIzg0YjkyNiIgY3g9IjEwNC43OTM5IiBjeT0iMTAzLjA0NjM1IiByPSI1LjkyOTUwMTEiLz4KCQk8cGF0aCBmaWxsPSIjMzY5ZGM2IiBkPSJtMTE2LjYxMTMzIDg4LjA4MjAzMWExLjcwMDE3IDEuNzAwMTcgMCAwIDAtMS4xNjAxNiAyLjkyOTY4OGwxMi4wNzQyMiAxMS44NzMwNTEtMTIuMjQ4MDUgMTIuMjAzMTJhMS43MDAxNyAxLjcwMDE3IDAgMSAwIDIuMzk4NDQgMi40MTAxNmwxMy40NjY4LTEzLjQxNzk3YTEuNzAwMTcgMS43MDAxNyAwIDAgMC0uMDA4LTIuNDE2MDJMMTE3LjgzNTk0IDg4LjU4Nzg5MWExLjcwMDE3IDEuNzAwMTcgMCAwIDAtMS4yMjQ2MS0uNTA1ODZ6bS0yMy43ODcxMTEuMDAyYTEuNzAwMTcgMS43MDAxNyAwIDAgMC0xLjE3MzgyOC41MDM5MDdMNzguMzUxNTYyIDEwMS42NjQwNmExLjcwMDE3IDEuNzAwMTcgMCAwIDAtLjAwNzggMi40MTYwMmwxMy40NjY3OTcgMTMuNDE3OTdhMS43MDAxNyAxLjcwMDE3IDAgMSAwIDIuMzk4NDM3LTIuNDEwMTZMODEuOTYwOTM4IDEwMi44ODQ3NyA5NC4wMzUxNTYgOTEuMDExNzE5YTEuNzAwMTcgMS43MDAxNyAwIDAgMC0xLjIxMDkzNy0yLjkyNzczNXoiLz4KCTwvZz4KPC9zdmc+Cg=="/>
+<text x="678" y="241" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#000000">
+<tspan x="678" dy="0">Forwarding choice</tspan>
+</text>
+<text x="618" y="293" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#000000">
+<tspan x="618" dy="0">Private Link</tspan>
+<tspan x="618" dy="26.599999999999998">PE -&gt; PLS</tspan>
+</text>
+<rect x="1140" y="205" width="390" height="150" rx="14" fill="#F8FAFC" stroke="#0078D4" stroke-width="2" />
+<image x="1156.0" y="221.82666666666665" width="48.0" height="44.346666666666664" preserveAspectRatio="xMidYMid meet" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOCIgaGVpZ2h0PSIxNi42MyIgdmlld0JveD0iMCAwIDE4IDE2LjYzIj4KCTxkZWZzPgoJCTxsaW5lYXJHcmFkaWVudCBpZD0iZDA1dWcxIiB4MT0iOC44OCIgeTE9IjEyLjIxIiB4Mj0iOC44OCIgeTI9Ii4yMSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgoJCQk8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwMDc4ZDQiLz4KCQkJPHN0b3Agb2Zmc2V0PSIuODIiIHN0b3AtY29sb3I9IiM1ZWEwZWYiLz4KCQk8L2xpbmVhckdyYWRpZW50PgoJCTxsaW5lYXJHcmFkaWVudCBpZD0iZDA1dWcyIiB4MT0iOC44OCIgeTE9IjE2Ljg0IiB4Mj0iOC44OCIgeTI9IjEyLjIxIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CgkJCTxzdG9wIG9mZnNldD0iLjE1IiBzdG9wLWNvbG9yPSIjY2NjIi8+CgkJCTxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzcwNzA3MCIvPgoJCTwvbGluZWFyR3JhZGllbnQ+Cgk8L2RlZnM+Cgk8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iMTgiIGhlaWdodD0iMTIiIHJ4PSIuNiIgZmlsbD0idXJsKCNkMDV1ZzEpIi8+Cgk8cG9seWdvbiBwb2ludHM9IjkgOS41IDkgNiAxMiA0LjI1IDEyIDcuNzQiIGZpbGw9IiM1MGU2ZmYiLz4KCTxwb2x5Z29uIHBvaW50cz0iNiA0LjI1IDkgMi41IDEyIDQuMjUgOSA2LjAxIiBmaWxsPSIjYzNmMWZmIi8+Cgk8cG9seWdvbiBwb2ludHM9IjYgNy43NCA2IDQuMjUgOSA2LjAxIDkgOS41IiBmaWxsPSIjOWNlYmZmIi8+Cgk8cG9seWdvbiBwb2ludHM9IjkgOS41IDYgNy43NCA5IDYiIGZpbGw9IiNjM2YxZmYiLz4KCTxwb2x5Z29uIHBvaW50cz0iOSA5LjUgMTIgNy43NCA5IDYiIGZpbGw9IiM5Y2ViZmYiLz4KCTxwYXRoIGQ9Ik0xMi42MSAxNS42M0MxMC44MyAxNS4zNSAxMC43NiAxNC4wNyAxMC43NiAxMkg3LjIzYzAgMi4wNy0uMDYgMy4zNS0xLjg0IDMuNjNhMSAxIDAgMCAwLS44OSAxaDlhMSAxIDAgMCAwLS44OS0xeiIgZmlsbD0idXJsKCNkMDV1ZzIpIi8+Cjwvc3ZnPgo="/>
+<text x="1218" y="241" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#000000">
+<tspan x="1218" dy="0">Application</tspan>
+</text>
+<text x="1158" y="293" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#000000">
+<tspan x="1158" dy="0">Server destination:</tspan>
+<tspan x="1158" dy="26.599999999999998">10.0.2.4:8080</tspan>
+</text>
+<polyline points="430,278 600,278" fill="none" stroke="#0078D4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a0078D4)"/>
+<polyline points="965,278 1140,278" fill="none" stroke="#0078D4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a0078D4)"/>
+<text x="515" y="257" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#000000">
+<tspan x="515" dy="0">Packet</tspan>
+</text>
+<text x="1052" y="257" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#000000">
+<tspan x="1052" dy="0">Packet</tspan>
+</text>
+<rect x="40" y="410" width="1520" height="235" rx="14" fill="none" stroke="#107C10" stroke-width="2" />
+<text x="60" y="446" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#000000">
+<tspan x="60" dy="0">Address the real server: routed access</tspan>
+</text>
+<rect x="65" y="475" width="365" height="150" rx="14" fill="#F8FAFC" stroke="#107C10" stroke-width="2" />
+<image x="81.0" y="491.82666666666665" width="48.0" height="44.346666666666664" preserveAspectRatio="xMidYMid meet" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOCIgaGVpZ2h0PSIxNi42MyIgdmlld0JveD0iMCAwIDE4IDE2LjYzIj4KCTxkZWZzPgoJCTxsaW5lYXJHcmFkaWVudCBpZD0iZDA1dWcxIiB4MT0iOC44OCIgeTE9IjEyLjIxIiB4Mj0iOC44OCIgeTI9Ii4yMSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgoJCQk8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwMDc4ZDQiLz4KCQkJPHN0b3Agb2Zmc2V0PSIuODIiIHN0b3AtY29sb3I9IiM1ZWEwZWYiLz4KCQk8L2xpbmVhckdyYWRpZW50PgoJCTxsaW5lYXJHcmFkaWVudCBpZD0iZDA1dWcyIiB4MT0iOC44OCIgeTE9IjE2Ljg0IiB4Mj0iOC44OCIgeTI9IjEyLjIxIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CgkJCTxzdG9wIG9mZnNldD0iLjE1IiBzdG9wLWNvbG9yPSIjY2NjIi8+CgkJCTxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzcwNzA3MCIvPgoJCTwvbGluZWFyR3JhZGllbnQ+Cgk8L2RlZnM+Cgk8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iMTgiIGhlaWdodD0iMTIiIHJ4PSIuNiIgZmlsbD0idXJsKCNkMDV1ZzEpIi8+Cgk8cG9seWdvbiBwb2ludHM9IjkgOS41IDkgNiAxMiA0LjI1IDEyIDcuNzQiIGZpbGw9IiM1MGU2ZmYiLz4KCTxwb2x5Z29uIHBvaW50cz0iNiA0LjI1IDkgMi41IDEyIDQuMjUgOSA2LjAxIiBmaWxsPSIjYzNmMWZmIi8+Cgk8cG9seWdvbiBwb2ludHM9IjYgNy43NCA2IDQuMjUgOSA2LjAxIDkgOS41IiBmaWxsPSIjOWNlYmZmIi8+Cgk8cG9seWdvbiBwb2ludHM9IjkgOS41IDYgNy43NCA5IDYiIGZpbGw9IiNjM2YxZmYiLz4KCTxwb2x5Z29uIHBvaW50cz0iOSA5LjUgMTIgNy43NCA5IDYiIGZpbGw9IiM5Y2ViZmYiLz4KCTxwYXRoIGQ9Ik0xMi42MSAxNS42M0MxMC44MyAxNS4zNSAxMC43NiAxNC4wNyAxMC43NiAxMkg3LjIzYzAgMi4wNy0uMDYgMy4zNS0xLjg0IDMuNjNhMSAxIDAgMCAwLS44OSAxaDlhMSAxIDAgMCAwLS44OS0xeiIgZmlsbD0idXJsKCNkMDV1ZzIpIi8+Cjwvc3ZnPgo="/>
+<text x="143" y="511" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#000000">
+<tspan x="143" dy="0">Client</tspan>
+</text>
+<text x="83" y="563" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#000000">
+<tspan x="83" dy="0">Destination in packet:</tspan>
+<tspan x="83" dy="26.599999999999998">172.20.1.4:8080</tspan>
+</text>
+<rect x="600" y="475" width="365" height="150" rx="14" fill="#F8FAFC" stroke="#107C10" stroke-width="2" />
+<image x="616.0" y="491.9007503045667" width="48.0" height="44.198499390866516" preserveAspectRatio="xMidYMid meet" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1My43OTg1NTNtbSIgaGVpZ2h0PSI0OS41Mzc4MTltbSIgdmlld0JveD0iMCAwIDUzLjc5ODU1MyA0OS41Mzc4MTkiPgoJPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTc3Ljg0Mzg0NSAtNjguNDY2MTQpIj4KCQk8cGF0aCBmaWxsPSIjN2I3YjdiIiBkPSJtMTAyLjk0MzM2IDc1LjYyMzA0N3YyNC4zMjAzMTJoMy40MDAzOVY3NS42MjMwNDdaIi8+CgkJPGNpcmNsZSBmaWxsPSIjMzY5ZGM2IiBjeD0iMTA0Ljc0NjY1IiBjeT0iNzMuMzA4OTYiIHI9IjQuODQyODE5NyIvPgoJCTxjaXJjbGUgZmlsbD0iIzg0YjkyNiIgY3g9IjEwNC43OTM5IiBjeT0iMTAzLjA0NjM1IiByPSI1LjkyOTUwMTEiLz4KCQk8cGF0aCBmaWxsPSIjMzY5ZGM2IiBkPSJtMTE2LjYxMTMzIDg4LjA4MjAzMWExLjcwMDE3IDEuNzAwMTcgMCAwIDAtMS4xNjAxNiAyLjkyOTY4OGwxMi4wNzQyMiAxMS44NzMwNTEtMTIuMjQ4MDUgMTIuMjAzMTJhMS43MDAxNyAxLjcwMDE3IDAgMSAwIDIuMzk4NDQgMi40MTAxNmwxMy40NjY4LTEzLjQxNzk3YTEuNzAwMTcgMS43MDAxNyAwIDAgMC0uMDA4LTIuNDE2MDJMMTE3LjgzNTk0IDg4LjU4Nzg5MWExLjcwMDE3IDEuNzAwMTcgMCAwIDAtMS4yMjQ2MS0uNTA1ODZ6bS0yMy43ODcxMTEuMDAyYTEuNzAwMTcgMS43MDAxNyAwIDAgMC0xLjE3MzgyOC41MDM5MDdMNzguMzUxNTYyIDEwMS42NjQwNmExLjcwMDE3IDEuNzAwMTcgMCAwIDAtLjAwNzggMi40MTYwMmwxMy40NjY3OTcgMTMuNDE3OTdhMS43MDAxNyAxLjcwMDE3IDAgMSAwIDIuMzk4NDM3LTIuNDEwMTZMODEuOTYwOTM4IDEwMi44ODQ3NyA5NC4wMzUxNTYgOTEuMDExNzE5YTEuNzAwMTcgMS43MDAxNyAwIDAgMC0xLjIxMDkzNy0yLjkyNzczNXoiLz4KCTwvZz4KPC9zdmc+Cg=="/>
+<text x="678" y="511" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#000000">
+<tspan x="678" dy="0">Forwarding choice</tspan>
+</text>
+<text x="618" y="563" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#000000">
+<tspan x="618" dy="0">UDR next hop:</tspan>
+<tspan x="618" dy="26.599999999999998">PE 10.1.2.4</tspan>
+</text>
+<rect x="1140" y="475" width="390" height="150" rx="14" fill="#F8FAFC" stroke="#107C10" stroke-width="2" />
+<image x="1156.0" y="491.82666666666665" width="48.0" height="44.346666666666664" preserveAspectRatio="xMidYMid meet" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxOCIgaGVpZ2h0PSIxNi42MyIgdmlld0JveD0iMCAwIDE4IDE2LjYzIj4KCTxkZWZzPgoJCTxsaW5lYXJHcmFkaWVudCBpZD0iZDA1dWcxIiB4MT0iOC44OCIgeTE9IjEyLjIxIiB4Mj0iOC44OCIgeTI9Ii4yMSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgoJCQk8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwMDc4ZDQiLz4KCQkJPHN0b3Agb2Zmc2V0PSIuODIiIHN0b3AtY29sb3I9IiM1ZWEwZWYiLz4KCQk8L2xpbmVhckdyYWRpZW50PgoJCTxsaW5lYXJHcmFkaWVudCBpZD0iZDA1dWcyIiB4MT0iOC44OCIgeTE9IjE2Ljg0IiB4Mj0iOC44OCIgeTI9IjEyLjIxIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CgkJCTxzdG9wIG9mZnNldD0iLjE1IiBzdG9wLWNvbG9yPSIjY2NjIi8+CgkJCTxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzcwNzA3MCIvPgoJCTwvbGluZWFyR3JhZGllbnQ+Cgk8L2RlZnM+Cgk8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iMTgiIGhlaWdodD0iMTIiIHJ4PSIuNiIgZmlsbD0idXJsKCNkMDV1ZzEpIi8+Cgk8cG9seWdvbiBwb2ludHM9IjkgOS41IDkgNiAxMiA0LjI1IDEyIDcuNzQiIGZpbGw9IiM1MGU2ZmYiLz4KCTxwb2x5Z29uIHBvaW50cz0iNiA0LjI1IDkgMi41IDEyIDQuMjUgOSA2LjAxIiBmaWxsPSIjYzNmMWZmIi8+Cgk8cG9seWdvbiBwb2ludHM9IjYgNy43NCA2IDQuMjUgOSA2LjAxIDkgOS41IiBmaWxsPSIjOWNlYmZmIi8+Cgk8cG9seWdvbiBwb2ludHM9IjkgOS41IDYgNy43NCA5IDYiIGZpbGw9IiNjM2YxZmYiLz4KCTxwb2x5Z29uIHBvaW50cz0iOSA5LjUgMTIgNy43NCA5IDYiIGZpbGw9IiM5Y2ViZmYiLz4KCTxwYXRoIGQ9Ik0xMi42MSAxNS42M0MxMC44MyAxNS4zNSAxMC43NiAxNC4wNyAxMC43NiAxMkg3LjIzYzAgMi4wNy0uMDYgMy4zNS0xLjg0IDMuNjNhMSAxIDAgMCAwLS44OSAxaDlhMSAxIDAgMCAwLS44OS0xeiIgZmlsbD0idXJsKCNkMDV1ZzIpIi8+Cjwvc3ZnPgo="/>
+<text x="1218" y="511" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#000000">
+<tspan x="1218" dy="0">Application</tspan>
+</text>
+<text x="1158" y="563" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="400" text-anchor="start" fill="#000000">
+<tspan x="1158" dy="0">Server destination:</tspan>
+<tspan x="1158" dy="26.599999999999998">172.20.1.4:8080</tspan>
+</text>
+<polyline points="430,548 600,548" fill="none" stroke="#107C10" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a107C10)"/>
+<polyline points="965,548 1140,548" fill="none" stroke="#107C10" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#a107C10)"/>
+<text x="515" y="527" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#000000">
+<tspan x="515" dy="0">Packet</tspan>
+</text>
+<text x="1052" y="527" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#000000">
+<tspan x="1052" dy="0">Packet</tspan>
+</text>
+<rect x="40" y="685" width="1520" height="60" rx="14" fill="#F0F9EF" stroke="#107C10" stroke-width="2" />
+<text x="60" y="724" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#000000">
+<tspan x="60" dy="0">Routed access preserved the real destination. In both cases PLS still translated the client source.</tspan>
+</text>
+</svg>

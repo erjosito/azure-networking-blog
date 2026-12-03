@@ -1,0 +1,110 @@
+{
+  "alias": "pls-plsov-hub.<RESOURCE_GUID>.spaincentral.azure.privatelinkservice",
+  "autoApproval": {
+    "subscriptions": [
+      "<SUBSCRIPTION_ID>"
+    ]
+  },
+  "destinationIPAddress": "10.0.2.4",
+  "enableProxyProtocol": false,
+  "etag": "W/\"<RESOURCE_GUID>\"",
+  "fqdns": [],
+  "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateLinkServices/pls-plsov-hub",
+  "ipConfigurations": [
+    {
+      "etag": "W/\"<RESOURCE_GUID>\"",
+      "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateLinkServices/pls-plsov-hub/ipConfigurations/nat1",
+      "name": "nat1",
+      "primary": true,
+      "privateIPAddress": "10.0.1.4",
+      "privateIPAddressVersion": "IPv4",
+      "privateIPAllocationMethod": "Static",
+      "provisioningState": "Succeeded",
+      "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+      "subnet": {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-hub/subnets/snet-pls",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+      },
+      "type": "Microsoft.Network/privateLinkServices/ipConfigurations"
+    },
+    {
+      "etag": "W/\"<RESOURCE_GUID>\"",
+      "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateLinkServices/pls-plsov-hub/ipConfigurations/nat2",
+      "name": "nat2",
+      "primary": false,
+      "privateIPAddress": "10.0.1.5",
+      "privateIPAddressVersion": "IPv4",
+      "privateIPAllocationMethod": "Static",
+      "provisioningState": "Succeeded",
+      "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+      "subnet": {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-hub/subnets/snet-pls",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+      },
+      "type": "Microsoft.Network/privateLinkServices/ipConfigurations"
+    }
+  ],
+  "location": "spaincentral",
+  "name": "pls-plsov-hub",
+  "networkInterfaces": [
+    {
+      "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkInterfaces/pls-plsov-hub.nic.<RESOURCE_GUID>",
+      "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+    }
+  ],
+  "privateEndpointConnections": [
+    {
+      "etag": "W/\"<RESOURCE_GUID>\"",
+      "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateLinkServices/pls-plsov-hub/privateEndpointConnections/pe-plsov-spoke-a.<RESOURCE_GUID>",
+      "linkIdentifier": "1476409635",
+      "name": "pe-plsov-spoke-a.<RESOURCE_GUID>",
+      "privateEndpoint": {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateEndpoints/pe-plsov-spoke-a",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+      },
+      "privateEndpointLocation": "spaincentral",
+      "privateLinkServiceConnectionState": {
+        "actionsRequired": "None",
+        "description": "Approved",
+        "status": "Approved"
+      },
+      "provisioningState": "Succeeded",
+      "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+      "type": "Microsoft.Network/privateLinkServices"
+    },
+    {
+      "etag": "W/\"<RESOURCE_GUID>\"",
+      "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateLinkServices/pls-plsov-hub/privateEndpointConnections/pe-plsov-spoke-b.<RESOURCE_GUID>",
+      "linkIdentifier": "1476396640",
+      "name": "pe-plsov-spoke-b.<RESOURCE_GUID>",
+      "privateEndpoint": {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateEndpoints/pe-plsov-spoke-b",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+      },
+      "privateEndpointLocation": "spaincentral",
+      "privateLinkServiceConnectionState": {
+        "actionsRequired": "None",
+        "description": "Approved",
+        "status": "Approved"
+      },
+      "provisioningState": "Succeeded",
+      "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+      "type": "Microsoft.Network/privateLinkServices"
+    }
+  ],
+  "provisioningState": "Succeeded",
+  "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+  "tags": {
+    "correlation_id": "plsov-core-20261203",
+    "created_by": "copilot-lab",
+    "expires_at": "2026-12-03T15:03:13.836799+01:00",
+    "lab": "true",
+    "session": "15bbec51"
+  },
+  "type": "Microsoft.Network/privateLinkServices",
+  "visibility": {
+    "subscriptions": [
+      "<SUBSCRIPTION_ID>"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "vnet": "https://raw.githubusercontent.com/jgraph/drawio/dev/src/main/webapp/img/lib/azure2/networking/Virtual_Networks.svg",
+  "vm": "https://raw.githubusercontent.com/jgraph/drawio/dev/src/main/webapp/img/lib/azure2/compute/Virtual_Machine.svg",
+  "pe": "https://raw.githubusercontent.com/jgraph/drawio/dev/src/main/webapp/img/lib/azure2/networking/Private_Endpoint.svg",
+  "pls": "https://raw.githubusercontent.com/jgraph/drawio/dev/src/main/webapp/img/lib/azure2/networking/Private_Link_Service.svg"
+}

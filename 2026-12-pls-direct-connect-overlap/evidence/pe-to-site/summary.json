@@ -1,0 +1,71 @@
+{
+  "verdict": "PASS",
+  "correlation": "ha-hybrid-pe-site-20261203t1349z",
+  "errors": [],
+  "restoreErrors": [],
+  "restored": true,
+  "resources": "retained",
+  "siteDestination": "172.20.1.4:8080",
+  "clientIpInBothSpokes": "10.1.1.4",
+  "peNextHopInBothSpokes": "10.1.2.4",
+  "scope": "TCP8080 via existing PLS, HA-ports NVA path and native S2S VPN; no HA fault",
+  "requestCounts": {
+    "spoke-a": 40,
+    "spoke-b": 40
+  },
+  "completedUtc": "2026-12-03T14:00:10.664895+00:00",
+  "siteRequestsBySpoke": {
+    "spoke-a": 20,
+    "spoke-b": 20
+  },
+  "onpremObservedSources": {
+    "spoke-a": [
+      "10.0.1.5"
+    ],
+    "spoke-b": [
+      "10.0.1.5"
+    ]
+  },
+  "sampleSockets": {
+    "spoke-a": {
+      "client": [
+        "10.1.1.4",
+        40178
+      ],
+      "onpremPeer": [
+        "10.0.1.5",
+        1240
+      ],
+      "onpremLocal": [
+        "172.20.1.4",
+        8080
+      ],
+      "utc": "2026-12-03T13:56:17.447808+00:00"
+    },
+    "spoke-b": {
+      "client": [
+        "10.1.1.4",
+        32808
+      ],
+      "onpremPeer": [
+        "10.0.1.5",
+        1234
+      ],
+      "onpremLocal": [
+        "172.20.1.4",
+        8080
+      ],
+      "utc": "2026-12-03T13:57:01.380154+00:00"
+    }
+  },
+  "limitations": [
+    "TCP8080 and explicit prefixes only; no default-only route test",
+    "Spoke probes sequential, not concurrent identical-five-tuple tests",
+    "NVA HA-ports configuration used, but no NVA failover or per-NVA packet capture",
+    "80-packet bounded onprem SYN/SYN-ACK sample; not an exhaustive capture of all probes",
+    "Mtr missing intermediate responses does not identify every physical forwarding hop"
+  ],
+  "siteRequestsTotal": 40,
+  "hubRequestsTotal": 40,
+  "restorePeRequestsTotal": 20
+}

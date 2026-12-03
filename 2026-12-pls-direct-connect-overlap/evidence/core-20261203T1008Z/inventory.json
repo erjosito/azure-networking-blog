@@ -1,0 +1,392 @@
+[
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateDnsZones/lab.internal",
+    "location": "global",
+    "name": "lab.internal",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/privateDnsZones"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/publicIPAddresses/pip-plsov-spoke-a",
+    "location": "spaincentral",
+    "name": "pip-plsov-spoke-a",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/publicIPAddresses"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkSecurityGroups/nsg-plsov-hub",
+    "location": "spaincentral",
+    "name": "nsg-plsov-hub",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/networkSecurityGroups"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-spoke-b",
+    "location": "spaincentral",
+    "name": "rt-plsov-spoke-b",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/routeTables"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkSecurityGroups/nsg-plsov-spoke-b",
+    "location": "spaincentral",
+    "name": "nsg-plsov-spoke-b",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/networkSecurityGroups"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/publicIPAddresses/pip-plsov-spoke-b",
+    "location": "spaincentral",
+    "name": "pip-plsov-spoke-b",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/publicIPAddresses"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-spoke-a",
+    "location": "spaincentral",
+    "name": "rt-plsov-spoke-a",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/routeTables"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkSecurityGroups/nsg-plsov-spoke-a",
+    "location": "spaincentral",
+    "name": "nsg-plsov-spoke-a",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/networkSecurityGroups"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-hub",
+    "location": "spaincentral",
+    "name": "rt-plsov-hub",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/routeTables"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/publicIPAddresses/pip-plsov-hub",
+    "location": "spaincentral",
+    "name": "pip-plsov-hub",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/publicIPAddresses"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-hub",
+    "location": "spaincentral",
+    "name": "vnet-plsov-hub",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/virtualNetworks"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-spoke-b",
+    "location": "spaincentral",
+    "name": "vnet-plsov-spoke-b",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/virtualNetworks"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-spoke-a",
+    "location": "spaincentral",
+    "name": "vnet-plsov-spoke-a",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/virtualNetworks"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkInterfaces/nic-plsov-hub",
+    "location": "spaincentral",
+    "name": "nic-plsov-hub",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/networkInterfaces"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkInterfaces/nic-plsov-spoke-a",
+    "location": "spaincentral",
+    "name": "nic-plsov-spoke-a",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/networkInterfaces"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Compute/virtualMachines/vm-plsov-hub",
+    "location": "spaincentral",
+    "name": "vm-plsov-hub",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Compute/virtualMachines"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Compute/virtualMachines/vm-plsov-spoke-a",
+    "location": "spaincentral",
+    "name": "vm-plsov-spoke-a",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Compute/virtualMachines"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/RG-PLS-OVERLAP-20261203-15BBEC51/providers/Microsoft.Compute/disks/osdisk-plsov-hub",
+    "location": "spaincentral",
+    "name": "osdisk-plsov-hub",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Compute/disks"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/RG-PLS-OVERLAP-20261203-15BBEC51/providers/Microsoft.Compute/disks/osdisk-plsov-spoke-a",
+    "location": "spaincentral",
+    "name": "osdisk-plsov-spoke-a",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Compute/disks"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkInterfaces/nic-plsov-spoke-b",
+    "location": "spaincentral",
+    "name": "nic-plsov-spoke-b",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/networkInterfaces"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Compute/virtualMachines/vm-plsov-spoke-b",
+    "location": "spaincentral",
+    "name": "vm-plsov-spoke-b",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Compute/virtualMachines"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/RG-PLS-OVERLAP-20261203-15BBEC51/providers/Microsoft.Compute/disks/osdisk-plsov-spoke-b",
+    "location": "spaincentral",
+    "name": "osdisk-plsov-spoke-b",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Compute/disks"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateLinkServices/pls-plsov-hub",
+    "location": "spaincentral",
+    "name": "pls-plsov-hub",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/privateLinkServices"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkInterfaces/pls-plsov-hub.nic.1eac44fb-45b5-48c0-9df6-fff2caee65ac",
+    "location": "spaincentral",
+    "name": "pls-plsov-hub.nic.1eac44fb-45b5-48c0-9df6-fff2caee65ac",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/networkInterfaces"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateDnsZones/lab.internal/virtualNetworkLinks/spoke-a",
+    "location": "global",
+    "name": "lab.internal/spoke-a",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/privateDnsZones/virtualNetworkLinks"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateEndpoints/pe-plsov-spoke-a",
+    "location": "spaincentral",
+    "name": "pe-plsov-spoke-a",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/privateEndpoints"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateEndpoints/pe-plsov-spoke-b",
+    "location": "spaincentral",
+    "name": "pe-plsov-spoke-b",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/privateEndpoints"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateDnsZones/lab.internal/virtualNetworkLinks/spoke-b",
+    "location": "global",
+    "name": "lab.internal/spoke-b",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/privateDnsZones/virtualNetworkLinks"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkInterfaces/pe-plsov-spoke-a.nic.eda3bee2-6772-406a-b9e5-99abb7f3deb2",
+    "location": "spaincentral",
+    "name": "pe-plsov-spoke-a.nic.eda3bee2-6772-406a-b9e5-99abb7f3deb2",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/networkInterfaces"
+  },
+  {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkInterfaces/pe-plsov-spoke-b.nic.000b63f6-a118-4a2d-a573-fcbf6cd22a8e",
+    "location": "spaincentral",
+    "name": "pe-plsov-spoke-b.nic.000b63f6-a118-4a2d-a573-fcbf6cd22a8e",
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/networkInterfaces"
+  }
+]

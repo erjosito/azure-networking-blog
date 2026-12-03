@@ -1,0 +1,26 @@
+{
+  "disableBgpRoutePropagation": false,
+  "disablePeeringRoute": "None",
+  "etag": "W/\"<RESOURCE_GUID>\"",
+  "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-spoke-b",
+  "location": "spaincentral",
+  "name": "rt-plsov-spoke-b",
+  "provisioningState": "Succeeded",
+  "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+  "resourceGuid": "<RESOURCE_GUID>",
+  "routes": [],
+  "subnets": [
+    {
+      "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-spoke-b/subnets/snet-app",
+      "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+    }
+  ],
+  "tags": {
+    "correlation_id": "plsov-core-20261203",
+    "created_by": "copilot-lab",
+    "expires_at": "2026-12-03T15:03:13.836799+01:00",
+    "lab": "true",
+    "session": "15bbec51"
+  },
+  "type": "Microsoft.Network/routeTables"
+}

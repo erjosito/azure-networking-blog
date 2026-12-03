@@ -1,0 +1,8 @@
+{
+  "id": "/subscriptions/<SUBSCRIPTION_ID>/providers/Microsoft.Features/providers/Microsoft.Network/features/AllowPrivateLinkserviceUDR",
+  "name": "Microsoft.Network/AllowPrivateLinkserviceUDR",
+  "properties": {
+    "state": "Registered"
+  },
+  "type": "Microsoft.Features/providers/features"
+}

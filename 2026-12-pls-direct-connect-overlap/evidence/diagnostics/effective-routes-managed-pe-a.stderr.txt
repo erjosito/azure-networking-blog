@@ -1,0 +1,3 @@
+ERROR: (NicMustBeAttachedToRunningVmToGetEffectiveRoutes) A network interface must be attached to a running virtual machine to get effective routes. The network interface /subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkInterfaces/pe-plsov-spoke-a.nic.<RESOURCE_GUID> is not attached to a running virtual machine.
+Code: NicMustBeAttachedToRunningVmToGetEffectiveRoutes
+Message: A network interface must be attached to a running virtual machine to get effective routes. The network interface /subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkInterfaces/pe-plsov-spoke-a.nic.<RESOURCE_GUID> is not attached to a running virtual machine.

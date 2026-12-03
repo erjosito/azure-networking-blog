@@ -1,0 +1,42 @@
+[
+  {
+    "connections": [
+      {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateEndpoints/pe-plsov-spoke-a/privateLinkServiceConnections/hub",
+        "pls": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateLinkServices/pls-plsov-hub",
+        "state": "Approved"
+      }
+    ],
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateEndpoints/pe-plsov-spoke-a",
+    "ipConfigurations": [
+      {
+        "etag": "W/\"27fe730b-753c-40c6-a8d3-62d831f2702b\"",
+        "name": "ipconfig1",
+        "privateIPAddress": "10.1.2.4",
+        "type": "Microsoft.Network/privateEndpoints/ipConfigurations"
+      }
+    ],
+    "name": "pe-plsov-spoke-a",
+    "state": "Succeeded"
+  },
+  {
+    "connections": [
+      {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateEndpoints/pe-plsov-spoke-b/privateLinkServiceConnections/hub",
+        "pls": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateLinkServices/pls-plsov-hub",
+        "state": "Approved"
+      }
+    ],
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateEndpoints/pe-plsov-spoke-b",
+    "ipConfigurations": [
+      {
+        "etag": "W/\"9d2eb66b-4cc1-4626-bd0a-4b7b52ed3d2b\"",
+        "name": "ipconfig1",
+        "privateIPAddress": "10.1.2.4",
+        "type": "Microsoft.Network/privateEndpoints/ipConfigurations"
+      }
+    ],
+    "name": "pe-plsov-spoke-b",
+    "state": "Succeeded"
+  }
+]

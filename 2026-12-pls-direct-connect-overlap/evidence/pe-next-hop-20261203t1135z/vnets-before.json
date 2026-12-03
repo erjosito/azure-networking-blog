@@ -1,0 +1,316 @@
+[
+  {
+    "addressSpace": {
+      "addressPrefixes": [
+        "10.0.0.0/16"
+      ]
+    },
+    "dhcpOptions": {
+      "dnsServers": []
+    },
+    "enableDdosProtection": false,
+    "etag": "W/\"<RESOURCE_GUID>\"",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-hub",
+    "location": "spaincentral",
+    "name": "vnet-plsov-hub",
+    "privateEndpointVNetPolicies": "Disabled",
+    "provisioningState": "Succeeded",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+    "resourceGuid": "<RESOURCE_GUID>",
+    "subnets": [
+      {
+        "addressPrefix": "10.0.2.0/24",
+        "defaultOutboundAccess": false,
+        "delegations": [],
+        "etag": "W/\"<RESOURCE_GUID>\"",
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-hub/subnets/snet-app",
+        "ipConfigurations": [
+          {
+            "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/RG-PLS-OVERLAP-20261203-15BBEC51/providers/Microsoft.Network/networkInterfaces/NIC-PLSOV-HUB/ipConfigurations/IPCONFIG1",
+            "resourceGroup": "RG-PLS-OVERLAP-20261203-15BBEC51"
+          }
+        ],
+        "name": "snet-app",
+        "networkSecurityGroup": {
+          "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkSecurityGroups/nsg-plsov-hub",
+          "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+        },
+        "privateEndpointNetworkPolicies": "Disabled",
+        "privateLinkServiceNetworkPolicies": "Enabled",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "serviceEndpoints": [],
+        "type": "Microsoft.Network/virtualNetworks/subnets"
+      },
+      {
+        "addressPrefix": "10.0.4.0/27",
+        "defaultOutboundAccess": false,
+        "delegations": [],
+        "etag": "W/\"<RESOURCE_GUID>\"",
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-hub/subnets/snet-pe",
+        "name": "snet-pe",
+        "networkSecurityGroup": {
+          "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkSecurityGroups/vnet-plsov-hub-snet-pe-nsg-spaincentral",
+          "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+        },
+        "privateEndpointNetworkPolicies": "Disabled",
+        "privateLinkServiceNetworkPolicies": "Enabled",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "serviceEndpoints": [],
+        "type": "Microsoft.Network/virtualNetworks/subnets"
+      },
+      {
+        "addressPrefix": "10.0.1.0/27",
+        "defaultOutboundAccess": false,
+        "delegations": [],
+        "etag": "W/\"<RESOURCE_GUID>\"",
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-hub/subnets/snet-pls",
+        "ipConfigurations": [
+          {
+            "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/RG-PLS-OVERLAP-20261203-15BBEC51/providers/Microsoft.Network/networkInterfaces/PLS-PLSOV-HUB.NIC.<RESOURCE_GUID>/ipConfigurations/NAT1",
+            "resourceGroup": "RG-PLS-OVERLAP-20261203-15BBEC51"
+          },
+          {
+            "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/RG-PLS-OVERLAP-20261203-15BBEC51/providers/Microsoft.Network/networkInterfaces/PLS-PLSOV-HUB.NIC.<RESOURCE_GUID>/ipConfigurations/NAT2",
+            "resourceGroup": "RG-PLS-OVERLAP-20261203-15BBEC51"
+          },
+          {
+            "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/RG-PLS-OVERLAP-20261203-15BBEC51/providers/Microsoft.Network/privateLinkServices/PLS-PLSOV-HUB/ipConfigurations/NAT1",
+            "resourceGroup": "RG-PLS-OVERLAP-20261203-15BBEC51"
+          },
+          {
+            "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/RG-PLS-OVERLAP-20261203-15BBEC51/providers/Microsoft.Network/privateLinkServices/PLS-PLSOV-HUB/ipConfigurations/NAT2",
+            "resourceGroup": "RG-PLS-OVERLAP-20261203-15BBEC51"
+          }
+        ],
+        "name": "snet-pls",
+        "privateEndpointNetworkPolicies": "Disabled",
+        "privateLinkServiceNetworkPolicies": "Disabled",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "routeTable": {
+          "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-hub",
+          "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+        },
+        "serviceEndpoints": [],
+        "type": "Microsoft.Network/virtualNetworks/subnets"
+      }
+    ],
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "12/03/2026 14:03:13",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/virtualNetworks",
+    "virtualNetworkPeerings": []
+  },
+  {
+    "addressSpace": {
+      "addressPrefixes": [
+        "10.1.0.0/16"
+      ]
+    },
+    "dhcpOptions": {
+      "dnsServers": []
+    },
+    "enableDdosProtection": false,
+    "etag": "W/\"<RESOURCE_GUID>\"",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-spoke-a",
+    "location": "spaincentral",
+    "name": "vnet-plsov-spoke-a",
+    "privateEndpointVNetPolicies": "Disabled",
+    "provisioningState": "Succeeded",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+    "resourceGuid": "<RESOURCE_GUID>",
+    "subnets": [
+      {
+        "addressPrefix": "10.1.1.0/24",
+        "defaultOutboundAccess": false,
+        "delegations": [],
+        "etag": "W/\"<RESOURCE_GUID>\"",
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-spoke-a/subnets/snet-app",
+        "ipConfigurations": [
+          {
+            "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/RG-PLS-OVERLAP-20261203-15BBEC51/providers/Microsoft.Network/networkInterfaces/NIC-PLSOV-SPOKE-A/ipConfigurations/IPCONFIG1",
+            "resourceGroup": "RG-PLS-OVERLAP-20261203-15BBEC51"
+          }
+        ],
+        "name": "snet-app",
+        "networkSecurityGroup": {
+          "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkSecurityGroups/nsg-plsov-spoke-a",
+          "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+        },
+        "privateEndpointNetworkPolicies": "Disabled",
+        "privateLinkServiceNetworkPolicies": "Enabled",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "routeTable": {
+          "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-spoke-a",
+          "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+        },
+        "serviceEndpoints": [],
+        "type": "Microsoft.Network/virtualNetworks/subnets"
+      },
+      {
+        "addressPrefix": "10.1.2.0/27",
+        "defaultOutboundAccess": false,
+        "delegations": [],
+        "etag": "W/\"<RESOURCE_GUID>\"",
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-spoke-a/subnets/snet-pe",
+        "ipConfigurations": [
+          {
+            "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/RG-PLS-OVERLAP-20261203-15BBEC51/providers/Microsoft.Network/networkInterfaces/PE-PLSOV-SPOKE-A.NIC.<RESOURCE_GUID>/ipConfigurations/PRIVATEENDPOINTIPCONFIG.<RESOURCE_GUID>",
+            "resourceGroup": "RG-PLS-OVERLAP-20261203-15BBEC51"
+          }
+        ],
+        "name": "snet-pe",
+        "networkSecurityGroup": {
+          "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkSecurityGroups/vnet-plsov-spoke-a-snet-pe-nsg-spaincentral",
+          "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+        },
+        "privateEndpointNetworkPolicies": "Disabled",
+        "privateEndpoints": [
+          {
+            "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/RG-PLS-OVERLAP-20261203-15BBEC51/providers/Microsoft.Network/privateEndpoints/PE-PLSOV-SPOKE-A",
+            "resourceGroup": "RG-PLS-OVERLAP-20261203-15BBEC51"
+          }
+        ],
+        "privateLinkServiceNetworkPolicies": "Enabled",
+        "provisioningState": "Succeeded",
+        "purpose": "PrivateEndpoints",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "serviceEndpoints": [],
+        "type": "Microsoft.Network/virtualNetworks/subnets"
+      },
+      {
+        "addressPrefix": "10.1.3.0/27",
+        "defaultOutboundAccess": false,
+        "delegations": [],
+        "etag": "W/\"<RESOURCE_GUID>\"",
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-spoke-a/subnets/snet-pls",
+        "name": "snet-pls",
+        "privateEndpointNetworkPolicies": "Disabled",
+        "privateLinkServiceNetworkPolicies": "Disabled",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "serviceEndpoints": [],
+        "type": "Microsoft.Network/virtualNetworks/subnets"
+      }
+    ],
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "12/03/2026 14:03:13",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/virtualNetworks",
+    "virtualNetworkPeerings": []
+  },
+  {
+    "addressSpace": {
+      "addressPrefixes": [
+        "10.1.0.0/16"
+      ]
+    },
+    "dhcpOptions": {
+      "dnsServers": []
+    },
+    "enableDdosProtection": false,
+    "etag": "W/\"<RESOURCE_GUID>\"",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-spoke-b",
+    "location": "spaincentral",
+    "name": "vnet-plsov-spoke-b",
+    "privateEndpointVNetPolicies": "Disabled",
+    "provisioningState": "Succeeded",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+    "resourceGuid": "<RESOURCE_GUID>",
+    "subnets": [
+      {
+        "addressPrefix": "10.1.1.0/24",
+        "defaultOutboundAccess": false,
+        "delegations": [],
+        "etag": "W/\"<RESOURCE_GUID>\"",
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-spoke-b/subnets/snet-app",
+        "ipConfigurations": [
+          {
+            "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/RG-PLS-OVERLAP-20261203-15BBEC51/providers/Microsoft.Network/networkInterfaces/NIC-PLSOV-SPOKE-B/ipConfigurations/IPCONFIG1",
+            "resourceGroup": "RG-PLS-OVERLAP-20261203-15BBEC51"
+          }
+        ],
+        "name": "snet-app",
+        "networkSecurityGroup": {
+          "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkSecurityGroups/nsg-plsov-spoke-b",
+          "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+        },
+        "privateEndpointNetworkPolicies": "Disabled",
+        "privateLinkServiceNetworkPolicies": "Enabled",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "routeTable": {
+          "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/routeTables/rt-plsov-spoke-b",
+          "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+        },
+        "serviceEndpoints": [],
+        "type": "Microsoft.Network/virtualNetworks/subnets"
+      },
+      {
+        "addressPrefix": "10.1.2.0/27",
+        "defaultOutboundAccess": false,
+        "delegations": [],
+        "etag": "W/\"<RESOURCE_GUID>\"",
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-spoke-b/subnets/snet-pe",
+        "ipConfigurations": [
+          {
+            "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/RG-PLS-OVERLAP-20261203-15BBEC51/providers/Microsoft.Network/networkInterfaces/PE-PLSOV-SPOKE-B.NIC.<RESOURCE_GUID>/ipConfigurations/PRIVATEENDPOINTIPCONFIG.<RESOURCE_GUID>",
+            "resourceGroup": "RG-PLS-OVERLAP-20261203-15BBEC51"
+          }
+        ],
+        "name": "snet-pe",
+        "privateEndpointNetworkPolicies": "Disabled",
+        "privateEndpoints": [
+          {
+            "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/RG-PLS-OVERLAP-20261203-15BBEC51/providers/Microsoft.Network/privateEndpoints/PE-PLSOV-SPOKE-B",
+            "resourceGroup": "RG-PLS-OVERLAP-20261203-15BBEC51"
+          }
+        ],
+        "privateLinkServiceNetworkPolicies": "Enabled",
+        "provisioningState": "Succeeded",
+        "purpose": "PrivateEndpoints",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "serviceEndpoints": [],
+        "type": "Microsoft.Network/virtualNetworks/subnets"
+      },
+      {
+        "addressPrefix": "10.1.3.0/27",
+        "defaultOutboundAccess": false,
+        "delegations": [],
+        "etag": "W/\"<RESOURCE_GUID>\"",
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-spoke-b/subnets/snet-pls",
+        "name": "snet-pls",
+        "networkSecurityGroup": {
+          "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkSecurityGroups/vnet-plsov-spoke-b-snet-pls-nsg-spaincentral",
+          "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+        },
+        "privateEndpointNetworkPolicies": "Disabled",
+        "privateLinkServiceNetworkPolicies": "Disabled",
+        "provisioningState": "Succeeded",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "serviceEndpoints": [],
+        "type": "Microsoft.Network/virtualNetworks/subnets"
+      }
+    ],
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "12/03/2026 14:03:13",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/virtualNetworks",
+    "virtualNetworkPeerings": []
+  }
+]

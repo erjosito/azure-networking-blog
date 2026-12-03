@@ -1,0 +1,9 @@
+{
+  "verdict": "PASS",
+  "restored": true,
+  "restoreErrors": [],
+  "completedUtc": "2026-12-03T11:44:28.460194+00:00",
+  "coreRetained": true,
+  "mutations": 14,
+  "azureCommands": 29
+}

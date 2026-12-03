@@ -1,0 +1,16 @@
+{
+  "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51",
+  "location": "spaincentral",
+  "managedBy": null,
+  "name": "rg-pls-overlap-20261203-15bbec51",
+  "properties": {
+    "provisioningState": "Succeeded"
+  },
+  "tags": {
+    "correlation_id": "plsov-core-20261203",
+    "created_by": "copilot-lab",
+    "lab": "true",
+    "session": "15bbec51"
+  },
+  "type": "Microsoft.Resources/resourceGroups"
+}

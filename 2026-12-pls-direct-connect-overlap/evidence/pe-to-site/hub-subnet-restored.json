@@ -1,0 +1,24 @@
+{
+  "addressPrefix": "10.0.2.0/24",
+  "defaultOutboundAccess": false,
+  "delegations": [],
+  "etag": "W/\"<RESOURCE_GUID>\"",
+  "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-hub/subnets/snet-app",
+  "ipConfigurations": [
+    {
+      "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/RG-PLS-OVERLAP-20261203-15BBEC51/providers/Microsoft.Network/networkInterfaces/NIC-PLSOV-HUB/ipConfigurations/IPCONFIG1",
+      "resourceGroup": "RG-PLS-OVERLAP-20261203-15BBEC51"
+    }
+  ],
+  "name": "snet-app",
+  "networkSecurityGroup": {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkSecurityGroups/nsg-plsov-hub",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+  },
+  "privateEndpointNetworkPolicies": "Disabled",
+  "privateLinkServiceNetworkPolicies": "Enabled",
+  "provisioningState": "Succeeded",
+  "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+  "serviceEndpoints": [],
+  "type": "Microsoft.Network/virtualNetworks/subnets"
+}

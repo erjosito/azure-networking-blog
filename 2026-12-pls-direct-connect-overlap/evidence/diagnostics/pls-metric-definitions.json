@@ -1,0 +1,176 @@
+[
+  {
+    "displayDescription": "Total number of Bytes In",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateLinkServices/pls-plsov-hub/providers/microsoft.insights/metricdefinitions/PLSBytesIn",
+    "isDimensionRequired": false,
+    "metricAvailabilities": [
+      {
+        "retention": "P93D",
+        "timeGrain": "PT1M"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "PT5M"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "PT15M"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "PT30M"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "PT1H"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "PT6H"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "PT12H"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "P1D"
+      }
+    ],
+    "name": {
+      "localizedValue": "Bytes In",
+      "value": "PLSBytesIn"
+    },
+    "namespace": "Microsoft.Network/privateLinkServices",
+    "primaryAggregationType": "Total",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+    "resourceId": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateLinkServices/pls-plsov-hub",
+    "supportedAggregationTypes": [
+      "None",
+      "Average",
+      "Minimum",
+      "Maximum",
+      "Total",
+      "Count"
+    ],
+    "unit": "Count"
+  },
+  {
+    "displayDescription": "Total number of Bytes Out",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateLinkServices/pls-plsov-hub/providers/microsoft.insights/metricdefinitions/PLSBytesOut",
+    "isDimensionRequired": false,
+    "metricAvailabilities": [
+      {
+        "retention": "P93D",
+        "timeGrain": "PT1M"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "PT5M"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "PT15M"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "PT30M"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "PT1H"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "PT6H"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "PT12H"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "P1D"
+      }
+    ],
+    "name": {
+      "localizedValue": "Bytes Out",
+      "value": "PLSBytesOut"
+    },
+    "namespace": "Microsoft.Network/privateLinkServices",
+    "primaryAggregationType": "Total",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+    "resourceId": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateLinkServices/pls-plsov-hub",
+    "supportedAggregationTypes": [
+      "None",
+      "Average",
+      "Minimum",
+      "Maximum",
+      "Total",
+      "Count"
+    ],
+    "unit": "Count"
+  },
+  {
+    "dimensions": [
+      {
+        "localizedValue": "Private Link Service IP Address",
+        "value": "PrivateLinkServiceIPAddress"
+      }
+    ],
+    "displayDescription": "Nat Ports Usage",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateLinkServices/pls-plsov-hub/providers/microsoft.insights/metricdefinitions/PLSNatPortsUsage",
+    "isDimensionRequired": false,
+    "metricAvailabilities": [
+      {
+        "retention": "P93D",
+        "timeGrain": "PT1M"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "PT5M"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "PT15M"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "PT30M"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "PT1H"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "PT6H"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "PT12H"
+      },
+      {
+        "retention": "P93D",
+        "timeGrain": "P1D"
+      }
+    ],
+    "name": {
+      "localizedValue": "Nat Ports Usage",
+      "value": "PLSNatPortsUsage"
+    },
+    "namespace": "Microsoft.Network/privateLinkServices",
+    "primaryAggregationType": "Average",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+    "resourceId": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateLinkServices/pls-plsov-hub",
+    "supportedAggregationTypes": [
+      "None",
+      "Average",
+      "Minimum",
+      "Maximum",
+      "Total",
+      "Count"
+    ],
+    "unit": "Percent"
+  }
+]

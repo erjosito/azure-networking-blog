@@ -1,0 +1,261 @@
+{
+  "host": "vm-plsov-spoke-a",
+  "mode": "probe",
+  "label": "restored-spoke-a",
+  "startedUtc": "2026-12-03T13:59:09.927559+00:00",
+  "commands": [],
+  "requests": [
+    {
+      "target": "10.1.2.4",
+      "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/0",
+      "utc": "2026-12-03T13:59:09.927582+00:00",
+      "client": [
+        "10.1.1.4",
+        46858
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          3036
+        ],
+        "local": [
+          "10.0.2.4",
+          8080
+        ],
+        "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/0",
+        "utc": "2026-12-03T13:59:09.934636+00:00"
+      },
+      "passed": true,
+      "elapsedMs": 6.111
+    },
+    {
+      "target": "10.1.2.4",
+      "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/1",
+      "utc": "2026-12-03T13:59:09.933718+00:00",
+      "client": [
+        "10.1.1.4",
+        46862
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          1759
+        ],
+        "local": [
+          "10.0.2.4",
+          8080
+        ],
+        "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/1",
+        "utc": "2026-12-03T13:59:09.937820+00:00"
+      },
+      "passed": true,
+      "elapsedMs": 2.713
+    },
+    {
+      "target": "10.1.2.4",
+      "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/2",
+      "utc": "2026-12-03T13:59:09.936453+00:00",
+      "client": [
+        "10.1.1.4",
+        46878
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          2016
+        ],
+        "local": [
+          "10.0.2.4",
+          8080
+        ],
+        "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/2",
+        "utc": "2026-12-03T13:59:09.939620+00:00"
+      },
+      "passed": true,
+      "elapsedMs": 1.775
+    },
+    {
+      "target": "10.1.2.4",
+      "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/3",
+      "utc": "2026-12-03T13:59:09.938247+00:00",
+      "client": [
+        "10.1.1.4",
+        46888
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          1228
+        ],
+        "local": [
+          "10.0.2.4",
+          8080
+        ],
+        "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/3",
+        "utc": "2026-12-03T13:59:09.941243+00:00"
+      },
+      "passed": true,
+      "elapsedMs": 1.562
+    },
+    {
+      "target": "10.1.2.4",
+      "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/4",
+      "utc": "2026-12-03T13:59:09.939827+00:00",
+      "client": [
+        "10.1.1.4",
+        46904
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          1758
+        ],
+        "local": [
+          "10.0.2.4",
+          8080
+        ],
+        "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/4",
+        "utc": "2026-12-03T13:59:09.943696+00:00"
+      },
+      "passed": true,
+      "elapsedMs": 2.454
+    },
+    {
+      "target": "10.1.2.4",
+      "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/5",
+      "utc": "2026-12-03T13:59:09.942298+00:00",
+      "client": [
+        "10.1.1.4",
+        46908
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          3557
+        ],
+        "local": [
+          "10.0.2.4",
+          8080
+        ],
+        "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/5",
+        "utc": "2026-12-03T13:59:09.945951+00:00"
+      },
+      "passed": true,
+      "elapsedMs": 2.244
+    },
+    {
+      "target": "10.1.2.4",
+      "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/6",
+      "utc": "2026-12-03T13:59:09.944559+00:00",
+      "client": [
+        "10.1.1.4",
+        46910
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          2782
+        ],
+        "local": [
+          "10.0.2.4",
+          8080
+        ],
+        "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/6",
+        "utc": "2026-12-03T13:59:09.949274+00:00"
+      },
+      "passed": true,
+      "elapsedMs": 5.116
+    },
+    {
+      "target": "10.1.2.4",
+      "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/7",
+      "utc": "2026-12-03T13:59:09.949695+00:00",
+      "client": [
+        "10.1.1.4",
+        46918
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          3807
+        ],
+        "local": [
+          "10.0.2.4",
+          8080
+        ],
+        "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/7",
+        "utc": "2026-12-03T13:59:09.952860+00:00"
+      },
+      "passed": true,
+      "elapsedMs": 1.83
+    },
+    {
+      "target": "10.1.2.4",
+      "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/8",
+      "utc": "2026-12-03T13:59:09.951550+00:00",
+      "client": [
+        "10.1.1.4",
+        46934
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          2015
+        ],
+        "local": [
+          "10.0.2.4",
+          8080
+        ],
+        "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/8",
+        "utc": "2026-12-03T13:59:09.954540+00:00"
+      },
+      "passed": true,
+      "elapsedMs": 1.749
+    },
+    {
+      "target": "10.1.2.4",
+      "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/9",
+      "utc": "2026-12-03T13:59:09.953322+00:00",
+      "client": [
+        "10.1.1.4",
+        46946
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.1.5",
+          3806
+        ],
+        "local": [
+          "10.0.2.4",
+          8080
+        ],
+        "request": "/ha-hybrid-pe-site-20261203t1349z/restored-spoke-a/vm-plsov-spoke-a/10.1.2.4/9",
+        "utc": "2026-12-03T13:59:09.956306+00:00"
+      },
+      "passed": true,
+      "elapsedMs": 1.726
+    }
+  ],
+  "passed": true,
+  "completedUtc": "2026-12-03T13:59:09.955075+00:00"
+}

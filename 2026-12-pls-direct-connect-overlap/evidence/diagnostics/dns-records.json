@@ -1,0 +1,36 @@
+[
+  {
+    "etag": "<RESOURCE_GUID>",
+    "fqdn": "lab.internal.",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateDnsZones/lab.internal/SOA/@",
+    "isAutoRegistered": false,
+    "name": "@",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+    "soaRecord": {
+      "email": "azureprivatedns-host.microsoft.com",
+      "expireTime": 2419200,
+      "host": "azureprivatedns.net",
+      "minimumTtl": 10,
+      "refreshTime": 3600,
+      "retryTime": 300,
+      "serialNumber": 1
+    },
+    "ttl": 3600,
+    "type": "Microsoft.Network/privateDnsZones/SOA"
+  },
+  {
+    "aRecords": [
+      {
+        "ipv4Address": "10.1.2.4"
+      }
+    ],
+    "etag": "<RESOURCE_GUID>",
+    "fqdn": "hub.lab.internal.",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateDnsZones/lab.internal/A/hub",
+    "isAutoRegistered": false,
+    "name": "hub",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+    "ttl": 30,
+    "type": "Microsoft.Network/privateDnsZones/A"
+  }
+]

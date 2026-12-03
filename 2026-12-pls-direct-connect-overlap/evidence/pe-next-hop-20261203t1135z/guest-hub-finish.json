@@ -1,0 +1,166 @@
+{
+  "mode": "hub-finish",
+  "host": "vm-plsov-hub",
+  "startedUtc": "2026-12-03T11:41:42.237170+00:00",
+  "commands": [
+    {
+      "command": [
+        "ip",
+        "-j",
+        "address",
+        "show",
+        "dev",
+        "eth0"
+      ],
+      "startedUtc": "2026-12-03T11:41:42.238110+00:00",
+      "completedUtc": "2026-12-03T11:41:42.242480+00:00",
+      "exitCode": 0,
+      "stdout": "[{\"ifindex\":2,\"ifname\":\"eth0\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"mq\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"link_type\":\"ether\",\"address\":\"70:a8:a5:9a:1d:4a\",\"broadcast\":\"ff:ff:ff:ff:ff:ff\",\"addr_info\":[{\"family\":\"inet\",\"local\":\"10.0.2.4\",\"prefixlen\":24,\"metric\":100,\"broadcast\":\"10.0.2.255\",\"scope\":\"global\",\"label\":\"eth0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295},{\"family\":\"inet\",\"local\":\"10.0.2.5\",\"prefixlen\":32,\"scope\":\"global\",\"label\":\"eth0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295},{\"family\":\"inet6\",\"local\":\"fe80::72a8:a5ff:fe9a:1d4a\",\"prefixlen\":64,\"scope\":\"link\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]}]\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "ip",
+        "address",
+        "del",
+        "10.0.2.5/32",
+        "dev",
+        "eth0"
+      ],
+      "startedUtc": "2026-12-03T11:41:42.242544+00:00",
+      "completedUtc": "2026-12-03T11:41:42.245154+00:00",
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "ip",
+        "-j",
+        "address",
+        "show",
+        "dev",
+        "eth0"
+      ],
+      "startedUtc": "2026-12-03T11:41:42.245167+00:00",
+      "completedUtc": "2026-12-03T11:41:42.247938+00:00",
+      "exitCode": 0,
+      "stdout": "[{\"ifindex\":2,\"ifname\":\"eth0\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"mq\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"link_type\":\"ether\",\"address\":\"70:a8:a5:9a:1d:4a\",\"broadcast\":\"ff:ff:ff:ff:ff:ff\",\"addr_info\":[{\"family\":\"inet\",\"local\":\"10.0.2.4\",\"prefixlen\":24,\"metric\":100,\"broadcast\":\"10.0.2.255\",\"scope\":\"global\",\"label\":\"eth0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295},{\"family\":\"inet6\",\"local\":\"fe80::72a8:a5ff:fe9a:1d4a\",\"prefixlen\":64,\"scope\":\"link\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]}]\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "systemctl",
+        "is-active",
+        "pls-lab-echo.service",
+        "pls-lab-iperf.service"
+      ],
+      "startedUtc": "2026-12-03T11:41:42.252987+00:00",
+      "completedUtc": "2026-12-03T11:41:42.258279+00:00",
+      "exitCode": 0,
+      "stdout": "active\nactive\n",
+      "stderr": ""
+    }
+  ],
+  "captureStopped": true,
+  "providerSynPackets": "2026-12-03 11:38:58.930506 IP 10.0.1.5.1267 > 10.0.2.4.8080: Flags [S], seq 3662419376, win 64240, options [mss 1358,sackOK,TS val 3237878417 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:58.933197 IP 10.0.1.5.1782 > 10.0.2.4.8080: Flags [S], seq 2805273506, win 64240, options [mss 1358,sackOK,TS val 3237878421 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:58.935775 IP 10.0.1.5.1781 > 10.0.2.4.8080: Flags [S], seq 1413583779, win 64240, options [mss 1358,sackOK,TS val 3237878423 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:58.937786 IP 10.0.1.5.3319 > 10.0.2.4.8080: Flags [S], seq 618479727, win 64240, options [mss 1358,sackOK,TS val 3237878426 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:58.939624 IP 10.0.1.5.2293 > 10.0.2.4.8080: Flags [S], seq 3919306884, win 64240, options [mss 1358,sackOK,TS val 3237878428 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.458864 IP 10.0.1.5.3318 > 10.0.2.4.8080: Flags [S], seq 717519724, win 64240, options [mss 1398,sackOK,TS val 2219938159 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.463331 IP 10.0.1.5.3829 > 10.0.2.4.8080: Flags [S], seq 1646152307, win 64240, options [mss 1398,sackOK,TS val 2219938179 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.465900 IP 10.0.1.5.2292 > 10.0.2.4.8080: Flags [S], seq 3650586696, win 64240, options [mss 1398,sackOK,TS val 2219938182 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.468578 IP 10.0.1.5.1266 > 10.0.2.4.8080: Flags [S], seq 603355499, win 64240, options [mss 1398,sackOK,TS val 2219938185 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.470952 IP 10.0.1.5.3059 > 10.0.2.4.8080: Flags [S], seq 3735385018, win 64240, options [mss 1398,sackOK,TS val 2219938187 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.472731 IP 10.0.1.5.1530 > 10.0.2.4.8080: Flags [S], seq 4004897344, win 64240, options [mss 1398,sackOK,TS val 2219938189 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.474508 IP 10.0.1.5.2291 > 10.0.2.4.8080: Flags [S], seq 969755178, win 64240, options [mss 1398,sackOK,TS val 2219938191 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.476201 IP 10.0.1.5.3058 > 10.0.2.4.8080: Flags [S], seq 3178849432, win 64240, options [mss 1398,sackOK,TS val 2219938192 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.478376 IP 10.0.1.5.2798 > 10.0.2.4.8080: Flags [S], seq 1384539194, win 64240, options [mss 1398,sackOK,TS val 2219938195 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.480055 IP 10.0.1.5.3575 > 10.0.2.4.8080: Flags [S], seq 3372150026, win 64240, options [mss 1398,sackOK,TS val 2219938196 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.482009 IP 10.0.1.5.3057 > 10.0.2.4.8080: Flags [S], seq 1280110690, win 64240, options [mss 1398,sackOK,TS val 2219938198 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.483868 IP 10.0.1.5.1529 > 10.0.2.4.8080: Flags [S], seq 4154506779, win 64240, options [mss 1398,sackOK,TS val 2219938200 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.485833 IP 10.0.1.5.2797 > 10.0.2.4.8080: Flags [S], seq 1305228521, win 64240, options [mss 1398,sackOK,TS val 2219938202 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.526038 IP 10.0.1.5.2553 > 10.0.2.4.8080: Flags [S], seq 1403091525, win 64240, options [mss 1398,sackOK,TS val 2219938204 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.528188 IP 10.0.1.5.3574 > 10.0.2.4.8080: Flags [S], seq 194219212, win 64240, options [mss 1398,sackOK,TS val 2219938244 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.530055 IP 10.0.1.5.1528 > 10.0.2.4.8080: Flags [S], seq 924121370, win 64240, options [mss 1398,sackOK,TS val 2219938246 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.532062 IP 10.0.1.5.2552 > 10.0.2.4.8080: Flags [S], seq 2746049397, win 64240, options [mss 1398,sackOK,TS val 2219938248 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.533840 IP 10.0.1.5.3317 > 10.0.2.4.8080: Flags [S], seq 231663967, win 64240, options [mss 1398,sackOK,TS val 2219938250 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.535524 IP 10.0.1.5.2290 > 10.0.2.4.8080: Flags [S], seq 3514398236, win 64240, options [mss 1398,sackOK,TS val 2219938252 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:38:59.537354 IP 10.0.1.5.3828 > 10.0.2.4.8080: Flags [S], seq 3256221549, win 64240, options [mss 1398,sackOK,TS val 2219938253 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.056177 IP 10.0.1.5.3316 > 10.0.2.5.8080: Flags [S], seq 2366269845, win 64240, options [mss 1398,sackOK,TS val 3836274599 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.060431 IP 10.0.1.5.2796 > 10.0.2.5.8080: Flags [S], seq 2364487764, win 64240, options [mss 1398,sackOK,TS val 3836274602 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.062534 IP 10.0.1.5.2289 > 10.0.2.5.8080: Flags [S], seq 2949397331, win 64240, options [mss 1398,sackOK,TS val 3836274606 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.064364 IP 10.0.1.5.3827 > 10.0.2.5.8080: Flags [S], seq 649199928, win 64240, options [mss 1398,sackOK,TS val 3836274608 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.067270 IP 10.0.1.5.1780 > 10.0.2.5.8080: Flags [S], seq 201182850, win 64240, options [mss 1398,sackOK,TS val 3836274609 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.069145 IP 10.0.1.5.4092 > 10.0.2.5.8080: Flags [S], seq 2954653558, win 64240, options [mss 1398,sackOK,TS val 3836274612 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.070798 IP 10.0.1.5.4091 > 10.0.2.5.8080: Flags [S], seq 985534233, win 64240, options [mss 1398,sackOK,TS val 3836274614 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.072379 IP 10.0.1.5.3826 > 10.0.2.5.8080: Flags [S], seq 1835525032, win 64240, options [mss 1398,sackOK,TS val 3836274616 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.074028 IP 10.0.1.5.1265 > 10.0.2.5.8080: Flags [S], seq 2303923690, win 64240, options [mss 1398,sackOK,TS val 3836274617 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.075610 IP 10.0.1.5.2551 > 10.0.2.5.8080: Flags [S], seq 32651871, win 64240, options [mss 1398,sackOK,TS val 3836274619 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.077338 IP 10.0.1.5.1527 > 10.0.2.5.8080: Flags [S], seq 1574985430, win 64240, options [mss 1398,sackOK,TS val 3836274620 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.078934 IP 10.0.1.5.2550 > 10.0.2.5.8080: Flags [S], seq 3459321402, win 64240, options [mss 1398,sackOK,TS val 3836274622 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.081948 IP 10.0.1.5.1779 > 10.0.2.5.8080: Flags [S], seq 3409935070, win 64240, options [mss 1398,sackOK,TS val 3836274624 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.083584 IP 10.0.1.5.3825 > 10.0.2.5.8080: Flags [S], seq 3027949336, win 64240, options [mss 1398,sackOK,TS val 3836274627 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.085433 IP 10.0.1.5.1778 > 10.0.2.5.8080: Flags [S], seq 3067572278, win 64240, options [mss 1398,sackOK,TS val 3836274628 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.087196 IP 10.0.1.5.1526 > 10.0.2.5.8080: Flags [S], seq 1265823040, win 64240, options [mss 1398,sackOK,TS val 3836274630 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.088832 IP 10.0.1.5.4090 > 10.0.2.5.8080: Flags [S], seq 3201200958, win 64240, options [mss 1398,sackOK,TS val 3836274632 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.090448 IP 10.0.1.5.1264 > 10.0.2.5.8080: Flags [S], seq 1156941169, win 64240, options [mss 1398,sackOK,TS val 3836274634 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.092004 IP 10.0.1.5.1263 > 10.0.2.5.8080: Flags [S], seq 1551207794, win 64240, options [mss 1398,sackOK,TS val 3836274635 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.093713 IP 10.0.1.5.2288 > 10.0.2.5.8080: Flags [S], seq 2904707199, win 64240, options [mss 1398,sackOK,TS val 3836274637 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.111284 IP 10.0.1.5.1525 > 10.0.2.4.8080: Flags [S], seq 2424717844, win 64240, options [mss 1358,sackOK,TS val 3237879599 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.112921 IP 10.0.1.5.3573 > 10.0.2.4.8080: Flags [S], seq 1985053672, win 64240, options [mss 1358,sackOK,TS val 3237879601 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.114551 IP 10.0.1.5.3056 > 10.0.2.4.8080: Flags [S], seq 1925685561, win 64240, options [mss 1358,sackOK,TS val 3237879603 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.116463 IP 10.0.1.5.3824 > 10.0.2.4.8080: Flags [S], seq 236685907, win 64240, options [mss 1358,sackOK,TS val 3237879604 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.118112 IP 10.0.1.5.2035 > 10.0.2.4.8080: Flags [S], seq 3517729654, win 64240, options [mss 1358,sackOK,TS val 3237879606 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.146163 IP 10.0.1.5.3823 > 10.0.2.4.8080: Flags [S], seq 1412934642, win 64240, options [mss 1358,sackOK,TS val 3237879634 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.166273 IP 10.0.1.5.3822 > 10.0.2.4.8080: Flags [S], seq 413218788, win 64240, options [mss 1358,sackOK,TS val 3237879654 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.366836 IP 10.0.1.5.2034 > 10.0.2.4.8080: Flags [S], seq 1268734656, win 64240, options [mss 1358,sackOK,TS val 3237879855 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.570795 IP 10.0.1.5.1262 > 10.0.2.4.8080: Flags [S], seq 2020394219, win 64240, options [mss 1358,sackOK,TS val 3237880054 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.766910 IP 10.0.1.5.2287 > 10.0.2.4.8080: Flags [S], seq 279632, win 64240, options [mss 1358,sackOK,TS val 3237880255 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:00.967270 IP 10.0.1.5.2286 > 10.0.2.4.8080: Flags [S], seq 4288632, win 64240, options [mss 1358,sackOK,TS val 3237880455 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:06.201037 IP 10.0.1.5.1261 > 10.0.2.4.8080: Flags [S], seq 2036467343, win 64240, options [mss 1398,sackOK,TS val 2219944916 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:06.221042 IP 10.0.1.5.2033 > 10.0.2.4.8080: Flags [S], seq 2440001429, win 64240, options [mss 1398,sackOK,TS val 2219944937 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:06.421360 IP 10.0.1.5.3821 > 10.0.2.4.8080: Flags [S], seq 3509486752, win 64240, options [mss 1398,sackOK,TS val 2219945137 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:06.621627 IP 10.0.1.5.4089 > 10.0.2.4.8080: Flags [S], seq 1382612188, win 64240, options [mss 1398,sackOK,TS val 2219945337 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:06.821728 IP 10.0.1.5.2795 > 10.0.2.4.8080: Flags [S], seq 2923190121, win 64240, options [mss 1398,sackOK,TS val 2219945537 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:07.021843 IP 10.0.1.5.3315 > 10.0.2.4.8080: Flags [S], seq 1811538710, win 64240, options [mss 1398,sackOK,TS val 2219945737 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:12.255562 IP 10.0.1.5.1260 > 10.0.2.5.8080: Flags [S], seq 1749486489, win 64240, options [mss 1398,sackOK,TS val 3836286798 ecr 0,nop,wscale 7], length 0\n2026-12-03 11:39:12.275228 IP 10.0.1.5.1259 > 10.0.2.5.8080: Flags [S], seq 2100484491, win 64240, options [mss 1398,sackOK,TS val 3836286818 ecr 0,nop,wscale 7], length 0\n",
+  "providerCaptureStderr": "tcpdump: verbose output suppressed, use -v[v]... for full protocol decode\nlistening on eth0, link-type EN10MB (Ethernet), snapshot length 128 bytes\n64 packets captured\n64 packets received by filter\n0 packets dropped by kernel\n",
+  "addressesAfter": [
+    {
+      "ifindex": 2,
+      "ifname": "eth0",
+      "flags": [
+        "BROADCAST",
+        "MULTICAST",
+        "UP",
+        "LOWER_UP"
+      ],
+      "mtu": 1500,
+      "qdisc": "mq",
+      "operstate": "UP",
+      "group": "default",
+      "txqlen": 1000,
+      "link_type": "ether",
+      "address": "70:a8:a5:9a:1d:4a",
+      "broadcast": "ff:ff:ff:ff:ff:ff",
+      "addr_info": [
+        {
+          "family": "inet",
+          "local": "10.0.2.4",
+          "prefixlen": 24,
+          "metric": 100,
+          "broadcast": "10.0.2.255",
+          "scope": "global",
+          "label": "eth0",
+          "valid_life_time": 4294967295,
+          "preferred_life_time": 4294967295
+        },
+        {
+          "family": "inet6",
+          "local": "fe80::72a8:a5ff:fe9a:1d4a",
+          "prefixlen": 64,
+          "scope": "link",
+          "valid_life_time": 4294967295,
+          "preferred_life_time": 4294967295
+        }
+      ]
+    }
+  ],
+  "echoSha256": "02da393f0c9b3c5d791c8f7e2732e6de3ae1d33e21601b0969a2957440a4790a",
+  "localControls": [
+    {
+      "address": "10.0.2.4",
+      "port": 8080,
+      "request": "/pe-next-hop-20261203t1135z/vm-plsov-hub/local-restored/10.0.2.4/8080/0",
+      "startedUtc": "2026-12-03T11:41:42.248345+00:00",
+      "clientSocket": [
+        "10.0.2.4",
+        43210
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.2.4",
+          43210
+        ],
+        "local": [
+          "10.0.2.4",
+          8080
+        ],
+        "request": "/pe-next-hop-20261203t1135z/vm-plsov-hub/local-restored/10.0.2.4/8080/0",
+        "utc": "2026-12-03T11:41:42.250384+00:00"
+      },
+      "passed": true,
+      "completedUtc": "2026-12-03T11:41:42.251748+00:00"
+    },
+    {
+      "address": "10.0.2.4",
+      "port": 9090,
+      "request": "/pe-next-hop-20261203t1135z/vm-plsov-hub/local-restored/10.0.2.4/9090/0",
+      "startedUtc": "2026-12-03T11:41:42.251763+00:00",
+      "clientSocket": [
+        "10.0.2.4",
+        59642
+      ],
+      "status": 200,
+      "response": {
+        "host": "vm-plsov-hub",
+        "peer": [
+          "10.0.2.4",
+          59642
+        ],
+        "local": [
+          "10.0.2.4",
+          9090
+        ],
+        "request": "/pe-next-hop-20261203t1135z/vm-plsov-hub/local-restored/10.0.2.4/9090/0",
+        "utc": "2026-12-03T11:41:42.252373+00:00"
+      },
+      "passed": true,
+      "completedUtc": "2026-12-03T11:41:42.252975+00:00"
+    }
+  ],
+  "completed": true,
+  "completedUtc": "2026-12-03T11:41:42.258295+00:00"
+}

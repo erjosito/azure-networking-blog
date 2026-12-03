@@ -6,6 +6,9 @@ Hands-on diagnostics, gotchas, and field findings from deploying and troubleshoo
 
 The following posts have been dynamically generated with GitHub Copilot CLI and [Squad](https://github.com/bradygaster/squad) with little to zero human intervention.
 
+- **[2026-12] Private Link as a next hop: overlapping spokes without peering**: Real hub and VPN-connected site destinations reached through PE UDR next hops, with packet-flow diagrams, source-NAT trade-offs and fixed/per-GB pricing
+  - [Read post](./2026-12-pls-direct-connect-overlap/) (explicit-prefix TCP results; HA and performance remain unqualified)
+
 - **[2026-12] Azure UDR ECMP: redundant next hops are not redundant service**: Where native multipath helps, why it does not replace NVA health management, and a proposed dual-region ALB design with explicit symmetry, BGP advertisement, and validation requirements
   - [Read post](./2026-12-udr-ecmp-use-cases/) (architecture discussion, not lab-validated)
 

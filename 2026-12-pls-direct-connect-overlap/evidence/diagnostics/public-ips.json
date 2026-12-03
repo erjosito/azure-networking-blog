@@ -1,0 +1,116 @@
+[
+  {
+    "ddosSettings": {
+      "protectionMode": "VirtualNetworkInherited"
+    },
+    "etag": "W/\"<RESOURCE_GUID>\"",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/publicIPAddresses/pip-plsov-hub",
+    "idleTimeoutInMinutes": 4,
+    "ipAddress": "<PUBLIC_IP>",
+    "ipConfiguration": {
+      "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkInterfaces/nic-plsov-hub/ipConfigurations/ipconfig1",
+      "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+    },
+    "ipTags": [
+      {
+        "ipTagType": "FirstPartyUsage",
+        "tag": "/Unprivileged"
+      }
+    ],
+    "location": "spaincentral",
+    "name": "pip-plsov-hub",
+    "provisioningState": "Succeeded",
+    "publicIPAddressVersion": "IPv4",
+    "publicIPAllocationMethod": "Static",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+    "resourceGuid": "<RESOURCE_GUID>",
+    "sku": {
+      "name": "Standard",
+      "tier": "Regional"
+    },
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/publicIPAddresses"
+  },
+  {
+    "ddosSettings": {
+      "protectionMode": "VirtualNetworkInherited"
+    },
+    "etag": "W/\"<RESOURCE_GUID>\"",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/publicIPAddresses/pip-plsov-spoke-a",
+    "idleTimeoutInMinutes": 4,
+    "ipAddress": "<PUBLIC_IP>",
+    "ipConfiguration": {
+      "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkInterfaces/nic-plsov-spoke-a/ipConfigurations/ipconfig1",
+      "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+    },
+    "ipTags": [
+      {
+        "ipTagType": "FirstPartyUsage",
+        "tag": "/Unprivileged"
+      }
+    ],
+    "location": "spaincentral",
+    "name": "pip-plsov-spoke-a",
+    "provisioningState": "Succeeded",
+    "publicIPAddressVersion": "IPv4",
+    "publicIPAllocationMethod": "Static",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+    "resourceGuid": "<RESOURCE_GUID>",
+    "sku": {
+      "name": "Standard",
+      "tier": "Regional"
+    },
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/publicIPAddresses"
+  },
+  {
+    "ddosSettings": {
+      "protectionMode": "VirtualNetworkInherited"
+    },
+    "etag": "W/\"<RESOURCE_GUID>\"",
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/publicIPAddresses/pip-plsov-spoke-b",
+    "idleTimeoutInMinutes": 4,
+    "ipAddress": "<PUBLIC_IP>",
+    "ipConfiguration": {
+      "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkInterfaces/nic-plsov-spoke-b/ipConfigurations/ipconfig1",
+      "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+    },
+    "ipTags": [
+      {
+        "ipTagType": "FirstPartyUsage",
+        "tag": "/Unprivileged"
+      }
+    ],
+    "location": "spaincentral",
+    "name": "pip-plsov-spoke-b",
+    "provisioningState": "Succeeded",
+    "publicIPAddressVersion": "IPv4",
+    "publicIPAllocationMethod": "Static",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+    "resourceGuid": "<RESOURCE_GUID>",
+    "sku": {
+      "name": "Standard",
+      "tier": "Regional"
+    },
+    "tags": {
+      "correlation_id": "plsov-core-20261203",
+      "created_by": "copilot-lab",
+      "expires_at": "2026-12-03T15:03:13.836799+01:00",
+      "lab": "true",
+      "session": "15bbec51"
+    },
+    "type": "Microsoft.Network/publicIPAddresses"
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "auxiliaryMode": "None",
+  "auxiliarySku": "None",
+  "disableTcpStateTracking": false,
+  "dnsSettings": {
+    "appliedDnsServers": [],
+    "dnsServers": [],
+    "internalDomainNameSuffix": "valchr0wyx1eljrmrex3o14rgg.madx.internal.cloudapp.net"
+  },
+  "enableAcceleratedNetworking": false,
+  "enableIPForwarding": false,
+  "etag": "W/\"<RESOURCE_GUID>\"",
+  "hostedWorkloads": [],
+  "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkInterfaces/nic-plsov-hub",
+  "ipConfigurations": [
+    {
+      "etag": "W/\"<RESOURCE_GUID>\"",
+      "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkInterfaces/nic-plsov-hub/ipConfigurations/ipconfig1",
+      "name": "ipconfig1",
+      "primary": true,
+      "privateIPAddress": "10.0.2.4",
+      "privateIPAddressVersion": "IPv4",
+      "privateIPAllocationMethod": "Static",
+      "provisioningState": "Succeeded",
+      "publicIPAddress": {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/publicIPAddresses/pip-plsov-hub",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+      },
+      "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+      "subnet": {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/virtualNetworks/vnet-plsov-hub/subnets/snet-app",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+      },
+      "type": "Microsoft.Network/networkInterfaces/ipConfigurations"
+    }
+  ],
+  "location": "spaincentral",
+  "macAddress": "70-A8-A5-9A-1D-4A",
+  "name": "nic-plsov-hub",
+  "nicType": "Standard",
+  "primary": true,
+  "provisioningState": "Succeeded",
+  "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+  "resourceGuid": "<RESOURCE_GUID>",
+  "tags": {
+    "correlation_id": "plsov-core-20261203",
+    "created_by": "copilot-lab",
+    "expires_at": "2026-12-03T15:03:13.836799+01:00",
+    "lab": "true",
+    "session": "15bbec51"
+  },
+  "tapConfigurations": [],
+  "type": "Microsoft.Network/networkInterfaces",
+  "virtualMachine": {
+    "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Compute/virtualMachines/vm-plsov-hub",
+    "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+  },
+  "vnetEncryptionSupported": false
+}

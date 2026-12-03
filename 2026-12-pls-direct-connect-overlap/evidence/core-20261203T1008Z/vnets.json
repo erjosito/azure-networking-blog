@@ -1,0 +1,23 @@
+[
+  {
+    "name": "vnet-plsov-hub",
+    "peerings": [],
+    "prefixes": [
+      "10.0.0.0/16"
+    ]
+  },
+  {
+    "name": "vnet-plsov-spoke-a",
+    "peerings": [],
+    "prefixes": [
+      "10.1.0.0/16"
+    ]
+  },
+  {
+    "name": "vnet-plsov-spoke-b",
+    "peerings": [],
+    "prefixes": [
+      "10.1.0.0/16"
+    ]
+  }
+]

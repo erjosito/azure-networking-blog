@@ -1,0 +1,43 @@
+[
+  {
+    "command": [
+      "systemctl",
+      "is-active",
+      "pls-lab-echo.service",
+      "pls-lab-iperf.service"
+    ],
+    "exitCode": 0,
+    "stdout": "active\nactive\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "journalctl",
+      "-u",
+      "pls-lab-echo.service",
+      "-n",
+      "24",
+      "--no-pager",
+      "-o",
+      "cat"
+    ],
+    "exitCode": 0,
+    "stdout": "10.0.1.5 - - [03/Dec/2026 10:49:17] \"GET /diagnostics?client=vm-plsov-spoke-a&port=9090&n=3 HTTP/1.1\" 200 -\n{\"host\": \"vm-plsov-hub\", \"peer\": [\"10.0.1.5\", 3062], \"local\": [\"10.0.2.4\", 9090], \"request\": \"/diagnostics?client=vm-plsov-spoke-a&port=9090&n=3\", \"utc\": \"2026-12-03T10:49:17.954665+00:00\"}\n10.0.1.5 - - [03/Dec/2026 10:49:17] \"GET /diagnostics?client=vm-plsov-spoke-a&port=9090&n=4 HTTP/1.1\" 200 -\n{\"host\": \"vm-plsov-hub\", \"peer\": [\"10.0.1.5\", 2805], \"local\": [\"10.0.2.4\", 9090], \"request\": \"/diagnostics?client=vm-plsov-spoke-a&port=9090&n=4\", \"utc\": \"2026-12-03T10:49:17.961689+00:00\"}\n10.0.1.5 - - [03/Dec/2026 11:07:51] \"GET /diagnostics?client=vm-plsov-spoke-b&port=8080&n=0 HTTP/1.1\" 200 -\n{\"host\": \"vm-plsov-hub\", \"peer\": [\"10.0.1.5\", 2036], \"local\": [\"10.0.2.4\", 8080], \"request\": \"/diagnostics?client=vm-plsov-spoke-b&port=8080&n=0\", \"utc\": \"2026-12-03T11:07:51.345747+00:00\"}\n10.0.1.5 - - [03/Dec/2026 11:07:51] \"GET /diagnostics?client=vm-plsov-spoke-b&port=8080&n=1 HTTP/1.1\" 200 -\n{\"host\": \"vm-plsov-hub\", \"peer\": [\"10.0.1.5\", 1784], \"local\": [\"10.0.2.4\", 8080], \"request\": \"/diagnostics?client=vm-plsov-spoke-b&port=8080&n=1\", \"utc\": \"2026-12-03T11:07:51.352838+00:00\"}\n10.0.1.5 - - [03/Dec/2026 11:07:51] \"GET /diagnostics?client=vm-plsov-spoke-b&port=8080&n=2 HTTP/1.1\" 200 -\n{\"host\": \"vm-plsov-hub\", \"peer\": [\"10.0.1.5\", 2804], \"local\": [\"10.0.2.4\", 8080], \"request\": \"/diagnostics?client=vm-plsov-spoke-b&port=8080&n=2\", \"utc\": \"2026-12-03T11:07:51.361230+00:00\"}\n10.0.1.5 - - [03/Dec/2026 11:07:51] \"GET /diagnostics?client=vm-plsov-spoke-b&port=8080&n=3 HTTP/1.1\" 200 -\n{\"host\": \"vm-plsov-hub\", \"peer\": [\"10.0.1.5\", 3831], \"local\": [\"10.0.2.4\", 8080], \"request\": \"/diagnostics?client=vm-plsov-spoke-b&port=8080&n=3\", \"utc\": \"2026-12-03T11:07:51.365850+00:00\"}\n10.0.1.5 - - [03/Dec/2026 11:07:51] \"GET /diagnostics?client=vm-plsov-spoke-b&port=8080&n=4 HTTP/1.1\" 200 -\n{\"host\": \"vm-plsov-hub\", \"peer\": [\"10.0.1.5\", 2555], \"local\": [\"10.0.2.4\", 8080], \"request\": \"/diagnostics?client=vm-plsov-spoke-b&port=8080&n=4\", \"utc\": \"2026-12-03T11:07:51.371063+00:00\"}\n10.0.1.5 - - [03/Dec/2026 11:07:51] \"GET /diagnostics?client=vm-plsov-spoke-b&port=9090&n=0 HTTP/1.1\" 200 -\n{\"host\": \"vm-plsov-hub\", \"peer\": [\"10.0.1.5\", 1783], \"local\": [\"10.0.2.4\", 9090], \"request\": \"/diagnostics?client=vm-plsov-spoke-b&port=9090&n=0\", \"utc\": \"2026-12-03T11:07:51.377312+00:00\"}\n10.0.1.5 - - [03/Dec/2026 11:07:51] \"GET /diagnostics?client=vm-plsov-spoke-b&port=9090&n=1 HTTP/1.1\" 200 -\n{\"host\": \"vm-plsov-hub\", \"peer\": [\"10.0.1.5\", 3576], \"local\": [\"10.0.2.4\", 9090], \"request\": \"/diagnostics?client=vm-plsov-spoke-b&port=9090&n=1\", \"utc\": \"2026-12-03T11:07:51.384195+00:00\"}\n10.0.1.5 - - [03/Dec/2026 11:07:51] \"GET /diagnostics?client=vm-plsov-spoke-b&port=9090&n=2 HTTP/1.1\" 200 -\n{\"host\": \"vm-plsov-hub\", \"peer\": [\"10.0.1.5\", 2803], \"local\": [\"10.0.2.4\", 9090], \"request\": \"/diagnostics?client=vm-plsov-spoke-b&port=9090&n=2\", \"utc\": \"2026-12-03T11:07:51.389175+00:00\"}\n10.0.1.5 - - [03/Dec/2026 11:07:51] \"GET /diagnostics?client=vm-plsov-spoke-b&port=9090&n=3 HTTP/1.1\" 200 -\n{\"host\": \"vm-plsov-hub\", \"peer\": [\"10.0.1.5\", 3830], \"local\": [\"10.0.2.4\", 9090], \"request\": \"/diagnostics?client=vm-plsov-spoke-b&port=9090&n=3\", \"utc\": \"2026-12-03T11:07:51.401361+00:00\"}\n10.0.1.5 - - [03/Dec/2026 11:07:51] \"GET /diagnostics?client=vm-plsov-spoke-b&port=9090&n=4 HTTP/1.1\" 200 -\n{\"host\": \"vm-plsov-hub\", \"peer\": [\"10.0.1.5\", 2802], \"local\": [\"10.0.2.4\", 9090], \"request\": \"/diagnostics?client=vm-plsov-spoke-b&port=9090&n=4\", \"utc\": \"2026-12-03T11:07:51.407204+00:00\"}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "curl",
+      "--noproxy",
+      "*",
+      "--fail",
+      "--silent",
+      "--max-time",
+      "5",
+      "http://127.0.0.1:8080/diagnostics-closure"
+    ],
+    "exitCode": 0,
+    "stdout": "{\"host\": \"vm-plsov-hub\", \"peer\": [\"127.0.0.1\", 38114], \"local\": [\"127.0.0.1\", 8080], \"request\": \"/diagnostics-closure\", \"utc\": \"2026-12-03T11:09:33.523429+00:00\"}",
+    "stderr": ""
+  }
+]
