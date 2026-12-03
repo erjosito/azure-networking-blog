@@ -1,6 +1,6 @@
 # Private Link as a next hop: connecting overlapping spokes
 
-*Unpublished draft. Findings measured in Spain Central on 3 December 2026.*
+*Findings measured in Spain Central on 3 December 2026.*
 
 Reusing IPv4 address space across Azure VNets is easy until those networks need shared services. Ordinary VNet peering does not connect overlapping address spaces. Renumbering may be impractical, and adding NAT appliances to every spoke creates another infrastructure estate to operate.
 
@@ -126,7 +126,7 @@ Private Link has the lower variable charge in this same-region comparison, but D
 
 Peering bills **both ends of each transfer**. Private Link's inbound and outbound processing meters describe opposite directions at the PE; do not charge both meters for the same one-way GB. The published Direct Connect-specific charge is hourly; the Private Link pricing page lists data processing at the PE, not an additional DC-specific per-GB meter. Private Link processing drops to $0.006/GB in the 1-5 PB tier and $0.004/GB above 5 PB; the examples here stay in the first tier.
 
-For this topology's **one shared PLS and two PEs**, 730 hours gives $492.75 + $14.60 = **$507.35/month fixed**. Let `V` be aggregate GB in both directions across both spokes, counted once per transfer. The simplified connectivity costs are `0.02 Ã— V` for peering versus `507.35 + 0.01 Ã— V` for PLS-DC. At 1,000 GB/month that is **$20 versus $517.35**; the arithmetic crossover is **50,735 GB/month**, approximately 50.7 decimal TB. This is a pricing-model crossover, not a measured performance or billing result.
+For this topology's **one shared PLS and two PEs**, 730 hours gives $492.75 + $14.60 = **$507.35/month fixed**. Let `V` be aggregate GB in both directions across both spokes, counted once per transfer. The simplified connectivity costs are `0.02 Ãƒâ€” V` for peering versus `507.35 + 0.01 Ãƒâ€” V` for PLS-DC. At 1,000 GB/month that is **$20 versus $517.35**; the arithmetic crossover is **50,735 GB/month**, approximately 50.7 decimal TB. This is a pricing-model crossover, not a measured performance or billing result.
 
 Sources: [VNet pricing and both-end charging](https://azure.microsoft.com/en-us/pricing/details/virtual-network/), [Private Link pricing](https://azure.microsoft.com/en-us/pricing/details/private-link/), [DC hourly-charge notice](https://learn.microsoft.com/en-us/azure/private-link/configure-private-link-service-direct-connect), and [retail meter snapshot](evidence/pricing-retail-20261203.json). The standard peering/PE meters are catalogued as `Global`, not Spain-Central-specific prices; this is **same-region peering**, not Global VNet Peering. Cross-region DC is outside this preview's scope.
 

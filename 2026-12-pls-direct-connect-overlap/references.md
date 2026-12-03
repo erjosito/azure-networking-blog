@@ -1,6 +1,6 @@
 # Evidence and references
 
-Status: unpublished draft, 2026-12-03. D3 explicit-prefix PE-next-hop forwarding passed 80/80 TCP 8080 requests with distinct real destinations. VPN, cross-NIC backends, default-only routing and the peering performance baseline remain untested.
+Findings dated 2026-12-03. D3 explicit-prefix PE-next-hop forwarding passed 80/80 TCP 8080 requests with distinct real hub destinations on one NIC. D4 passed 20/20 requests per spoke to a separate site VM over VPN; both spokes appeared as PLS NAT source `10.0.1.5`. Default-only routing, concurrent identical tuples, NVA failover and the peering performance baseline remain unqualified.
 
 ## Evidence provenance
 
@@ -8,6 +8,10 @@ The source is the dedicated `pls-direct-connect-overlap` lab in the local `erjos
 
 | Evidence | What it establishes |
 |---|---|
+| [D4 result](evidence/pe-to-site/summary.json), [hash manifest](evidence/pe-to-site/sha256.json) | Forty completed site requests, preserved destination and shared translated source; sequential TCP 8080 scope |
+| [D4 client A](evidence/pe-to-site/spoke-a.json), [B](evidence/pe-to-site/spoke-b.json), [site packets](evidence/pe-to-site/site-packets.json) | Correlated client/server tuples and request IDs, TCP mtr and bounded SYN/SYN-ACK sample |
+| [D4 active routes](evidence/pe-to-site/routes-during.json), [restored routes](evidence/pe-to-site/routes-restored.json) | Explicit PE/provider routing and verified restoration, not per-NVA packet attribution |
+| [Retail pricing snapshot](evidence/pricing-retail-20261203.json) | Public USD peering/PE processing and resource-hour meters; not measured billing |
 | [D3 result and hashes](evidence/pe-next-hop-20261203t1135z/summary.json) | 80/80 routed requests, exact scope/limitations, 29 Azure executions and sanitized artifact hashes |
 | [D3 command ledger](evidence/pe-next-hop-20261203t1135z/command-ledger.json) | Before/during/after command arguments, timestamps, exit codes and decoded-report references |
 | [D3 PLS before](evidence/pe-next-hop-20261203t1135z/pls-before.json), [after](evidence/pe-next-hop-20261203t1135z/pls-after.json) | `destinationIPAddress=10.0.2.4`, unchanged PLS configuration |
@@ -46,10 +50,13 @@ Raw Azure stdout/stderr and original resource/connection identities remain in th
 
 | Figure | Rendered | Editable |
 |---|---|---|
-| Measured topology | [PNG](diagrams/pls-overlap-topology.png), [SVG](diagrams/pls-overlap-topology.svg) | [draw.io](diagrams/pls-overlap-topology.drawio), [Excalidraw](diagrams/pls-overlap-topology.excalidraw) |
-| Address transformations | [PNG](diagrams/pls-packet-transformations.png), [SVG](diagrams/pls-packet-transformations.svg) | [draw.io](diagrams/pls-packet-transformations.drawio), [Excalidraw](diagrams/pls-packet-transformations.excalidraw) |
+| Full hybrid topology | [PNG](diagrams/pls-hybrid-topology.png) | [SVG](diagrams/pls-hybrid-topology.svg) |
+| Destination versus next hop | [PNG](diagrams/pls-destination-behavior.png) | [SVG](diagrams/pls-destination-behavior.svg) |
+| Site packet and return flows | [PNG](diagrams/pls-site-packet-flow.png) | [SVG](diagrams/pls-site-packet-flow.svg) |
+| Historical D3 topology | [PNG](diagrams/pls-overlap-topology.png), [SVG](diagrams/pls-overlap-topology.svg) | [draw.io](diagrams/pls-overlap-topology.drawio), [Excalidraw](diagrams/pls-overlap-topology.excalidraw) |
+| Historical hub address transformations | [PNG](diagrams/pls-packet-transformations.png), [SVG](diagrams/pls-packet-transformations.svg) | [draw.io](diagrams/pls-packet-transformations.drawio), [Excalidraw](diagrams/pls-packet-transformations.excalidraw) |
 
-The topology represents the temporary D3 state and explicitly shows one NIC with two IP configurations, not two backend machines. The packet figure takes source/NAT ports from A's actual recorded responses. Icons are Microsoft's Azure architecture assets distributed in the [draw.io Azure library](https://github.com/jgraph/drawio/tree/dev/src/main/webapp/img/lib/azure2); exact source URLs are preserved in [icon sources](diagrams/icons/sources.json). Every icon fits the same 64-pixel footprint without changing its native aspect ratio.
+The main article's figures show the full configured hybrid topology, destination behavior, and measured site tuples. They do not claim tested NVA failover or per-NVA packet attribution. The historical D3 topology shows one NIC with two IP configurations, not two backend machines. Icons are Microsoft's Azure architecture assets distributed in the [draw.io Azure library](https://github.com/jgraph/drawio/tree/dev/src/main/webapp/img/lib/azure2); exact source URLs are preserved in [icon sources](diagrams/icons/sources.json). Icons use a uniform footprint within each figure without changing their native aspect ratios.
 
 ## Official documentation
 
@@ -62,8 +69,8 @@ Checked 2026-12-03:
 - [Peering requirements and constraints](https://learn.microsoft.com/en-us/azure/virtual-network/virtual-network-manage-peering#requirements-and-constraints): address-space constraints.
 - [Azure Private Link pricing](https://azure.microsoft.com/pricing/details/private-link/): current pricing context; the Direct Connect page identifies its specific resource-hour charge and meter.
 
-## Editorial gates before publication
+## Interpretation and archive boundaries
 
-Keep the measured boundary: explicit `/16`, one region, two IPs on one NIC, sequential overlapping clients and TCP 8080. Do not extrapolate D3 into cross-NIC/VPN/default-only/UDP support, label five-cycle mtr timing as a peering benchmark, treat earlier empty hop output as zero loss, or present the planning allowance as the actual bill. A positive preview observation is not a product support/SLA statement.
+Keep the measured boundary: explicit hub `/16` and site `/24`, one region, sequential overlapping clients and TCP 8080. D3 used two IPs on one NIC; D4 reached one separate VM over VPN. Neither establishes arbitrary destinations, default-only routing, UDP, HA or scale support. Five-cycle mtr is not a peering benchmark, and empty hop output is not zero loss. A positive preview observation is not a product support/SLA statement.
 
-Publication remains a separate user decision. Resources remain live by explicit instruction; this draft does not authorize teardown.
+No contemporaneous D3 guest firewall/NAT ruleset dump exists; later inspection cannot close that historical gap. The user authorized publication and deletion separately. All 70 task-owned Azure resources were deleted and the dedicated resource group verified absent at 15:44 UTC on 2026-12-03. Evidence survives teardown in this repository.
