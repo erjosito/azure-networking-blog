@@ -1,0 +1,90 @@
+{
+  "checkedDate": "2026-12-03",
+  "currency": "USD",
+  "source": "https://prices.azure.com/api/retail/prices",
+  "scope": "Selected public Consumption retail meters, armRegionName Global. Not account-effective prices or measured billing.",
+  "selectionFilters": [
+    "productName eq 'Virtual Network Peering' and priceType eq 'Consumption'",
+    "contains(productName, 'Private Link') and priceType eq 'Consumption'",
+    "meterName eq 'Basic Appliance Unit' and priceType eq 'Consumption'"
+  ],
+  "documentation": [
+    "https://azure.microsoft.com/en-us/pricing/details/virtual-network/",
+    "https://azure.microsoft.com/en-us/pricing/details/private-link/",
+    "https://learn.microsoft.com/en-us/azure/private-link/configure-private-link-service-direct-connect"
+  ],
+  "meters": [
+    {
+      "productName": "Virtual Network Peering",
+      "meterName": "Intra-Region Ingress",
+      "meterId": "59bc01e3-9d3e-4b9f-baef-35e696aad6c4",
+      "unitOfMeasure": "1 GB",
+      "retailPrice": 0.01,
+      "tierMinimumUnits": 0
+    },
+    {
+      "productName": "Virtual Network Peering",
+      "meterName": "Intra-Region Egress",
+      "meterId": "bbe2e768-80fd-44f3-b76c-dc4a13bb4e64",
+      "unitOfMeasure": "1 GB",
+      "retailPrice": 0.01,
+      "tierMinimumUnits": 0
+    },
+    {
+      "productName": "Virtual Network Private Link",
+      "meterName": "Standard Private Endpoint",
+      "meterId": "e6ab7238-e433-4fe0-a2b2-2b2564df2cdb",
+      "unitOfMeasure": "1 Hour",
+      "retailPrice": 0.01,
+      "tierMinimumUnits": 0
+    },
+    {
+      "productName": "Virtual Network Private Link",
+      "meterName": "Standard Data Processed - Ingress",
+      "meterId": "10caa28b-6479-4852-9eb7-610870cb6417",
+      "unitOfMeasure": "1 GB",
+      "tiers": [
+        {"tierMinimumUnits": 0, "retailPrice": 0.01},
+        {"tierMinimumUnits": 1000000, "retailPrice": 0.006},
+        {"tierMinimumUnits": 5000000, "retailPrice": 0.004}
+      ]
+    },
+    {
+      "productName": "Virtual Network Private Link",
+      "meterName": "Standard Data Processed - Egress",
+      "meterId": "e7f162f6-7cb8-4cea-ad4f-12cdb5dda25b",
+      "unitOfMeasure": "1 GB",
+      "tiers": [
+        {"tierMinimumUnits": 0, "retailPrice": 0.01},
+        {"tierMinimumUnits": 1000000, "retailPrice": 0.006},
+        {"tierMinimumUnits": 5000000, "retailPrice": 0.004}
+      ]
+    },
+    {
+      "productName": "Virtual Network Routing Appliance",
+      "meterName": "Basic Appliance Unit",
+      "meterId": "de8697ec-8567-509a-9896-ea856832a487",
+      "unitOfMeasure": "1 Hour",
+      "retailPrice": 0.675,
+      "tierMinimumUnits": 0,
+      "interpretation": "PLS-DC documentation identifies this meter and states DC hourly charging starts 2026-10-15."
+    }
+  ],
+  "model": {
+    "hours": 730,
+    "plsCount": 1,
+    "privateEndpointCount": 2,
+    "fixedCostUSD": 507.35,
+    "volumeDefinition": "Aggregate GB transferred across the two spoke-hub connections, including requests and responses, counted once per transfer.",
+    "peeringCostUSD": "0.02 * V",
+    "privateLinkCostUSD": "507.35 + 0.01 * V",
+    "crossoverGB": 50735,
+    "excluded": [
+      "NVA and load-balancer costs",
+      "VPN/gateway costs",
+      "Other applicable data-transfer costs",
+      "Renumbering, NAT or proxies needed for a peering alternative",
+      "Taxes and negotiated discounts"
+    ]
+  }
+}
