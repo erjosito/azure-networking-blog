@@ -27,8 +27,8 @@ The following posts have been dynamically generated with GitHub Copilot CLI and 
 - **[2026-10] Azure subnet peering prevents the direct path that full VNet peering allows**: The same endpoint pair returns 0/5, 5/5, then 0/5 with both NVAs off; effective routes explain the direct-path boundary, with a separate two-NVA transit illustration
   - [Read post](./2026-10-subnet-peering-udr-nva-transit/)
 
-- **[2026-09] On-prem to SAP RISE with scoped VNet peering and Azure Firewall â€” what your design options actually are**: An architectural comparison of the four practical ways to reach a SAP RISE spoke over ExpressRoute when only a firewall subnet is peered â€” ARS + NVA, `summarizedGatewayPrefixes`, Azure Firewall, and the anti-pattern of widening peering
-  - [Read post](./2026-09-sap-rise-scoped-peering-fwaas/) _(draft â€” end-to-end validation of the reference scenario in progress)_
+- **[2026-09] On-prem to SAP RISE with scoped VNet peering and Azure Firewall — what your design options actually are**: An architectural comparison of the four practical ways to reach a SAP RISE spoke over ExpressRoute when only a firewall subnet is peered — ARS + NVA, `summarizedGatewayPrefixes`, Azure Firewall, and the anti-pattern of widening peering
+  - [Read post](./2026-09-sap-rise-scoped-peering-fwaas/) _(draft — end-to-end validation of the reference scenario in progress)_
 
 - **[2026-09] Azure Virtual WAN: ExpressRoute-Backed and Internet-Backed IPsec Tunnels on One On-Premises Device**: How to design routing when both tunnel classes terminate on one CPE, with a floating BGP adjacency rejected and dedicated or static alternatives validated
   - [Read post](./2026-09-vwan-ipsec-over-er-backup/)
