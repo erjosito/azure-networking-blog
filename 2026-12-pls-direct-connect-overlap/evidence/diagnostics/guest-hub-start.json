@@ -1,0 +1,138 @@
+{
+  "host": "vm-plsov-hub",
+  "mode": "hub-start",
+  "startedUtc": "2026-12-03T10:48:13.459992+00:00",
+  "commands": [
+    {
+      "command": [
+        "uname",
+        "-a"
+      ],
+      "startedUtc": "2026-12-03T10:48:13.460008+00:00",
+      "exitCode": 0,
+      "stdout": "Linux vm-plsov-hub 6.8.0-1073-azure #82~22.04.1-Ubuntu SMP Tue Oct 27 22:13:07 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux\n",
+      "stderr": "",
+      "completedUtc": "2026-12-03T10:48:13.461997+00:00"
+    },
+    {
+      "command": [
+        "cat",
+        "/etc/os-release"
+      ],
+      "startedUtc": "2026-12-03T10:48:13.462007+00:00",
+      "exitCode": 0,
+      "stdout": "PRETTY_NAME=\"Ubuntu 22.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"22.04\"\nVERSION=\"22.04.5 LTS (Jammy Jellyfish)\"\nVERSION_CODENAME=jammy\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=jammy\n",
+      "stderr": "",
+      "completedUtc": "2026-12-03T10:48:13.463843+00:00"
+    },
+    {
+      "command": [
+        "ip",
+        "-j",
+        "address",
+        "show"
+      ],
+      "startedUtc": "2026-12-03T10:48:13.463851+00:00",
+      "exitCode": 0,
+      "stdout": "[{\"ifindex\":1,\"ifname\":\"lo\",\"flags\":[\"LOOPBACK\",\"UP\",\"LOWER_UP\"],\"mtu\":65536,\"qdisc\":\"noqueue\",\"operstate\":\"UNKNOWN\",\"group\":\"default\",\"txqlen\":1000,\"link_type\":\"loopback\",\"address\":\"00:00:00:00:00:00\",\"broadcast\":\"00:00:00:00:00:00\",\"addr_info\":[{\"family\":\"inet\",\"local\":\"127.0.0.1\",\"prefixlen\":8,\"scope\":\"host\",\"label\":\"lo\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295},{\"family\":\"inet6\",\"local\":\"::1\",\"prefixlen\":128,\"scope\":\"host\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]},{\"ifindex\":2,\"ifname\":\"eth0\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"mq\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"link_type\":\"ether\",\"address\":\"70:a8:a5:9a:1d:4a\",\"broadcast\":\"ff:ff:ff:ff:ff:ff\",\"addr_info\":[{\"family\":\"inet\",\"local\":\"10.0.2.4\",\"prefixlen\":24,\"metric\":100,\"broadcast\":\"10.0.2.255\",\"scope\":\"global\",\"label\":\"eth0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295},{\"family\":\"inet6\",\"local\":\"fe80::72a8:a5ff:fe9a:1d4a\",\"prefixlen\":64,\"scope\":\"link\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]},{\"ifindex\":3,\"ifname\":\"enP60173s1\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"SLAVE\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"mq\",\"master\":\"eth0\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"link_type\":\"ether\",\"address\":\"70:a8:a5:9a:1d:4a\",\"broadcast\":\"ff:ff:ff:ff:ff:ff\",\"altnames\":[\"enP60173p0s2\"],\"addr_info\":[]}]\n",
+      "stderr": "",
+      "completedUtc": "2026-12-03T10:48:13.466612+00:00"
+    },
+    {
+      "command": [
+        "ip",
+        "-j",
+        "route",
+        "show",
+        "table",
+        "all"
+      ],
+      "startedUtc": "2026-12-03T10:48:13.466621+00:00",
+      "exitCode": 0,
+      "stdout": "[{\"dst\":\"default\",\"gateway\":\"10.0.2.1\",\"dev\":\"eth0\",\"protocol\":\"dhcp\",\"prefsrc\":\"10.0.2.4\",\"metric\":100,\"flags\":[]},{\"dst\":\"10.0.2.0/24\",\"dev\":\"eth0\",\"protocol\":\"kernel\",\"scope\":\"link\",\"prefsrc\":\"10.0.2.4\",\"metric\":100,\"flags\":[]},{\"dst\":\"10.0.2.1\",\"dev\":\"eth0\",\"protocol\":\"dhcp\",\"scope\":\"link\",\"prefsrc\":\"10.0.2.4\",\"metric\":100,\"flags\":[]},{\"dst\":\"168.63.129.16\",\"gateway\":\"10.0.2.1\",\"dev\":\"eth0\",\"protocol\":\"dhcp\",\"prefsrc\":\"10.0.2.4\",\"metric\":100,\"flags\":[]},{\"dst\":\"169.254.169.254\",\"gateway\":\"10.0.2.1\",\"dev\":\"eth0\",\"protocol\":\"dhcp\",\"prefsrc\":\"10.0.2.4\",\"metric\":100,\"flags\":[]},{\"type\":\"local\",\"dst\":\"10.0.2.4\",\"dev\":\"eth0\",\"table\":\"local\",\"protocol\":\"kernel\",\"scope\":\"host\",\"prefsrc\":\"10.0.2.4\",\"flags\":[]},{\"type\":\"broadcast\",\"dst\":\"10.0.2.255\",\"dev\":\"eth0\",\"table\":\"local\",\"protocol\":\"kernel\",\"scope\":\"link\",\"prefsrc\":\"10.0.2.4\",\"flags\":[]},{\"type\":\"local\",\"dst\":\"127.0.0.0/8\",\"dev\":\"lo\",\"table\":\"local\",\"protocol\":\"kernel\",\"scope\":\"host\",\"prefsrc\":\"127.0.0.1\",\"flags\":[]},{\"type\":\"local\",\"dst\":\"127.0.0.1\",\"dev\":\"lo\",\"table\":\"local\",\"protocol\":\"kernel\",\"scope\":\"host\",\"prefsrc\":\"127.0.0.1\",\"flags\":[]},{\"type\":\"broadcast\",\"dst\":\"127.255.255.255\",\"dev\":\"lo\",\"table\":\"local\",\"protocol\":\"kernel\",\"scope\":\"link\",\"prefsrc\":\"127.0.0.1\",\"flags\":[]},{\"dst\":\"::1\",\"dev\":\"lo\",\"protocol\":\"kernel\",\"metric\":256,\"flags\":[],\"pref\":\"medium\"},{\"dst\":\"fe80::/64\",\"dev\":\"eth0\",\"protocol\":\"kernel\",\"metric\":256,\"flags\":[],\"pref\":\"medium\"},{\"type\":\"local\",\"dst\":\"::1\",\"dev\":\"lo\",\"table\":\"local\",\"protocol\":\"kernel\",\"metric\":0,\"flags\":[],\"pref\":\"medium\"},{\"type\":\"local\",\"dst\":\"fe80::72a8:a5ff:fe9a:1d4a\",\"dev\":\"eth0\",\"table\":\"local\",\"protocol\":\"kernel\",\"metric\":0,\"flags\":[],\"pref\":\"medium\"},{\"type\":\"multicast\",\"dst\":\"ff00::/8\",\"dev\":\"eth0\",\"table\":\"local\",\"protocol\":\"kernel\",\"metric\":256,\"flags\":[],\"pref\":\"medium\"}]\n",
+      "stderr": "",
+      "completedUtc": "2026-12-03T10:48:13.468335+00:00"
+    },
+    {
+      "command": [
+        "ip",
+        "-j",
+        "rule",
+        "show"
+      ],
+      "startedUtc": "2026-12-03T10:48:13.468344+00:00",
+      "exitCode": 0,
+      "stdout": "[{\"priority\":0,\"src\":\"all\",\"table\":\"local\"},{\"priority\":32766,\"src\":\"all\",\"table\":\"main\"},{\"priority\":32767,\"src\":\"all\",\"table\":\"default\"}]\n",
+      "stderr": "",
+      "completedUtc": "2026-12-03T10:48:13.469384+00:00"
+    },
+    {
+      "command": [
+        "ss",
+        "-lntup"
+      ],
+      "startedUtc": "2026-12-03T10:48:13.469393+00:00",
+      "exitCode": 0,
+      "stdout": "Netid State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                                   \nudp   UNCONN 0      0      127.0.0.53%lo:53        0.0.0.0:*    users:((\"systemd-resolve\",pid=468,fd=13))\nudp   UNCONN 0      0      10.0.2.4%eth0:68        0.0.0.0:*    users:((\"systemd-network\",pid=466,fd=18))\nudp   UNCONN 0      0          127.0.0.1:323       0.0.0.0:*    users:((\"chronyd\",pid=667,fd=6))         \nudp   UNCONN 0      0              [::1]:323          [::]:*    users:((\"chronyd\",pid=667,fd=7))         \ntcp   LISTEN 0      5            0.0.0.0:9090      0.0.0.0:*    users:((\"python3\",pid=2071,fd=4))        \ntcp   LISTEN 0      5            0.0.0.0:8080      0.0.0.0:*    users:((\"python3\",pid=2071,fd=3))        \ntcp   LISTEN 0      4096   127.0.0.53%lo:53        0.0.0.0:*    users:((\"systemd-resolve\",pid=468,fd=14))\ntcp   LISTEN 0      128          0.0.0.0:22        0.0.0.0:*    users:((\"sshd\",pid=804,fd=3))            \ntcp   LISTEN 0      128             [::]:22           [::]:*    users:((\"sshd\",pid=804,fd=4))            \ntcp   LISTEN 0      4096               *:5201            *:*    users:((\"iperf3\",pid=2106,fd=3))         \n",
+      "stderr": "",
+      "completedUtc": "2026-12-03T10:48:13.596570+00:00"
+    },
+    {
+      "command": [
+        "sysctl",
+        "net.ipv4.ip_forward",
+        "net.ipv4.conf.all.rp_filter"
+      ],
+      "startedUtc": "2026-12-03T10:48:13.596587+00:00",
+      "exitCode": 0,
+      "stdout": "net.ipv4.ip_forward = 0\nnet.ipv4.conf.all.rp_filter = 2\n",
+      "stderr": "",
+      "completedUtc": "2026-12-03T10:48:13.610817+00:00"
+    },
+    {
+      "command": [
+        "systemctl",
+        "is-active",
+        "pls-lab-echo.service",
+        "pls-lab-iperf.service"
+      ],
+      "startedUtc": "2026-12-03T10:48:13.610829+00:00",
+      "exitCode": 0,
+      "stdout": "active\nactive\n",
+      "stderr": "",
+      "completedUtc": "2026-12-03T10:48:13.613647+00:00"
+    },
+    {
+      "command": [
+        "sh",
+        "-c",
+        "uptime; free -m; cat /sys/class/net/eth0/mtu"
+      ],
+      "startedUtc": "2026-12-03T10:48:13.613664+00:00",
+      "exitCode": 0,
+      "stdout": " 10:48:13 up 41 min,  0 users,  load average: 0.00, 0.00, 0.00\n               total        used        free      shared  buff/cache   available\nMem:             840         260         261           3         318         437\nSwap:              0           0           0\n1500\n",
+      "stderr": "",
+      "completedUtc": "2026-12-03T10:48:13.626648+00:00"
+    },
+    {
+      "command": [
+        "curl",
+        "--noproxy",
+        "*",
+        "--fail",
+        "--silent",
+        "--max-time",
+        "5",
+        "http://127.0.0.1:8080/diagnostics-local-control"
+      ],
+      "startedUtc": "2026-12-03T10:48:13.627105+00:00",
+      "exitCode": 0,
+      "stdout": "{\"host\": \"vm-plsov-hub\", \"peer\": [\"127.0.0.1\", 51816], \"local\": [\"127.0.0.1\", 8080], \"request\": \"/diagnostics-local-control\", \"utc\": \"2026-12-03T10:48:13.631681+00:00\"}",
+      "stderr": "",
+      "completedUtc": "2026-12-03T10:48:13.633965+00:00"
+    }
+  ],
+  "capturePid": 2408,
+  "captureMaximumSeconds": 480,
+  "completedUtc": "2026-12-03T10:48:13.633975+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "connections": [
+    {
+      "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateLinkServices/pls-plsov-hub/privateEndpointConnections/pe-plsov-spoke-a.9e87321f-ce18-491d-bb53-2e2de78cd2ea",
+      "linkIdentifier": "1476409635",
+      "pe": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateEndpoints/pe-plsov-spoke-a",
+      "state": "Approved"
+    },
+    {
+      "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateLinkServices/pls-plsov-hub/privateEndpointConnections/pe-plsov-spoke-b.1ccfc704-9a74-4b2d-9f9a-309ef150cd63",
+      "linkIdentifier": "1476396640",
+      "pe": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateEndpoints/pe-plsov-spoke-b",
+      "state": "Approved"
+    }
+  ],
+  "destination": "10.0.2.4",
+  "name": "pls-plsov-hub",
+  "nat": [
+    "10.0.1.4",
+    "10.0.1.5"
+  ],
+  "state": "Succeeded"
+}

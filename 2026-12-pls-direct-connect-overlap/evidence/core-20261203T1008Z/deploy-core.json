@@ -1,0 +1,25 @@
+{
+  "name": "core-20261203",
+  "outputs": {
+    "privateEndpointAddresses": {
+      "type": "Array",
+      "value": [
+        "10.1.2.4",
+        "10.1.2.4"
+      ]
+    },
+    "privateLinkServiceId": {
+      "type": "String",
+      "value": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/privateLinkServices/pls-plsov-hub"
+    },
+    "vmNames": {
+      "type": "Array",
+      "value": [
+        "vm-plsov-hub",
+        "vm-plsov-spoke-a",
+        "vm-plsov-spoke-b"
+      ]
+    }
+  },
+  "provisioningState": "Succeeded"
+}

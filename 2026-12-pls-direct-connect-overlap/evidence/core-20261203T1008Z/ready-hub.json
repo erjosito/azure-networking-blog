@@ -1,0 +1,6 @@
+[
+  {
+    "code": "ProvisioningState/succeeded",
+    "message": "Enable succeeded: \n[stdout]\nstatus: done\nextended_status: done\nboot_status_code: enabled-by-generator\nlast_update: Thu, 01 Jan 1970 00:00:52 +0000\ndetail: DataSourceAzure [seed=/dev/sr0]\nerrors: []\nrecoverable_errors: {}\n{\"assertion\": \"PASS\", \"client\": \"vm-plsov-hub\", \"port\": 8080, \"completed\": 1, \"expected\": 1, \"elapsedSeconds\": 0.002, \"examples\": [{\"host\": \"vm-plsov-hub\", \"peer\": [\"127.0.0.1\", 51092], \"local\": [\"127.0.0.1\", 8080], \"request\": \"/ready?client=vm-plsov-hub&port=8080&sequence=0\", \"utc\": \"2026-12-03T10:08:40.091386+00:00\"}], \"utc\": \"2026-12-03T10:08:40.091888+00:00\"}\n{\"assertion\": \"PASS\", \"client\": \"vm-plsov-hub\", \"port\": 9090, \"completed\": 1, \"expected\": 1, \"elapsedSeconds\": 0.001, \"examples\": [{\"host\": \"vm-plsov-hub\", \"peer\": [\"127.0.0.1\", 47508], \"local\": [\"127.0.0.1\", 9090], \"request\": \"/ready?client=vm-plsov-hub&port=9090&sequence=0\", \"utc\": \"2026-12-03T10:08:40.092484+00:00\"}], \"utc\": \"2026-12-03T10:08:40.092878+00:00\"}\n\n[stderr]\n"
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "hardware": {
+      "vmSize": "Standard_B2ts_v2"
+    },
+    "image": {
+      "exactVersion": "22.04.202611110",
+      "offer": "0001-com-ubuntu-server-jammy",
+      "publisher": "Canonical",
+      "sku": "22_04-lts-gen2",
+      "version": "22.04.202611110"
+    },
+    "location": "spaincentral",
+    "name": "vm-plsov-hub",
+    "network": {
+      "networkInterfaces": [
+        {
+          "deleteOption": "Delete",
+          "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkInterfaces/nic-plsov-hub",
+          "primary": true,
+          "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+        }
+      ]
+    },
+    "osDisk": {
+      "caching": "ReadWrite",
+      "createOption": "FromImage",
+      "deleteOption": "Delete",
+      "diskSizeGB": 30,
+      "managedDisk": {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Compute/disks/osdisk-plsov-hub",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "storageAccountType": "StandardSSD_LRS"
+      },
+      "name": "osdisk-plsov-hub",
+      "osType": "Linux"
+    },
+    "security": {
+      "securityType": "TrustedLaunch",
+      "uefiSettings": {
+        "secureBootEnabled": true,
+        "vTpmEnabled": true
+      }
+    },
+    "zones": null
+  },
+  {
+    "hardware": {
+      "vmSize": "Standard_B2ts_v2"
+    },
+    "image": {
+      "exactVersion": "22.04.202611110",
+      "offer": "0001-com-ubuntu-server-jammy",
+      "publisher": "Canonical",
+      "sku": "22_04-lts-gen2",
+      "version": "22.04.202611110"
+    },
+    "location": "spaincentral",
+    "name": "vm-plsov-spoke-a",
+    "network": {
+      "networkInterfaces": [
+        {
+          "deleteOption": "Delete",
+          "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkInterfaces/nic-plsov-spoke-a",
+          "primary": true,
+          "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+        }
+      ]
+    },
+    "osDisk": {
+      "caching": "ReadWrite",
+      "createOption": "FromImage",
+      "deleteOption": "Delete",
+      "diskSizeGB": 30,
+      "managedDisk": {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Compute/disks/osdisk-plsov-spoke-a",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "storageAccountType": "StandardSSD_LRS"
+      },
+      "name": "osdisk-plsov-spoke-a",
+      "osType": "Linux"
+    },
+    "security": {
+      "securityType": "TrustedLaunch",
+      "uefiSettings": {
+        "secureBootEnabled": true,
+        "vTpmEnabled": true
+      }
+    },
+    "zones": null
+  },
+  {
+    "hardware": {
+      "vmSize": "Standard_B2ts_v2"
+    },
+    "image": {
+      "exactVersion": "22.04.202611110",
+      "offer": "0001-com-ubuntu-server-jammy",
+      "publisher": "Canonical",
+      "sku": "22_04-lts-gen2",
+      "version": "22.04.202611110"
+    },
+    "location": "spaincentral",
+    "name": "vm-plsov-spoke-b",
+    "network": {
+      "networkInterfaces": [
+        {
+          "deleteOption": "Delete",
+          "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Network/networkInterfaces/nic-plsov-spoke-b",
+          "primary": true,
+          "resourceGroup": "rg-pls-overlap-20261203-15bbec51"
+        }
+      ]
+    },
+    "osDisk": {
+      "caching": "ReadWrite",
+      "createOption": "FromImage",
+      "deleteOption": "Delete",
+      "diskSizeGB": 30,
+      "managedDisk": {
+        "id": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/rg-pls-overlap-20261203-15bbec51/providers/Microsoft.Compute/disks/osdisk-plsov-spoke-b",
+        "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+        "storageAccountType": "StandardSSD_LRS"
+      },
+      "name": "osdisk-plsov-spoke-b",
+      "osType": "Linux"
+    },
+    "security": {
+      "securityType": "TrustedLaunch",
+      "uefiSettings": {
+        "secureBootEnabled": true,
+        "vTpmEnabled": true
+      }
+    },
+    "zones": null
+  }
+]

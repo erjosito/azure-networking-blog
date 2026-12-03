@@ -1,0 +1,42 @@
+{
+  "verdict": "PASS",
+  "scope": "Core addressed-PE readiness only; not PE-next-hop transit or full S1",
+  "publishedAtUtc": "2026-12-03T10:13:46.440336+00:00",
+  "resourceGroup": "rg-pls-overlap-20261203-15bbec51",
+  "region": "spaincentral",
+  "requestsCompleted": 80,
+  "clientAddressEach": "10.1.1.4",
+  "privateEndpointAddressEach": "10.1.2.4",
+  "destinationIPAddress": "10.0.2.4",
+  "sampleServerObservedSources": {
+    "spoke-a": [
+      "10.0.1.5"
+    ],
+    "spoke-b": [
+      "10.0.1.5"
+    ]
+  },
+  "peerings": 0,
+  "loadBalancers": 0,
+  "mutations": 5,
+  "faultsApplied": false,
+  "resourceState": "Retained for planned investigation; review by 2026-12-03T14:03:13Z; tags do not automatically delete",
+  "limitations": [
+    "Clients tested sequentially, not simultaneous identical five-tuples",
+    "Client-side packet samples and server socket addresses captured; no provider-side packet trace yet",
+    "No UDR next-hop, VPN, reverse publication or peering benchmark executed",
+    "Raw timing is not a controlled performance measurement"
+  ],
+  "filesSha256": {
+    "capacity-validate.json": "a8d6dabae02bca5e31c7a8d39390e91d3e07919d3fa721e097df7b4d3cab2b81",
+    "arm-validate.json": "245aa26a62debeb5c78f902fdf4627fcf645741adeace885ca1675e5b0da13c2",
+    "deploy-core.json": "9522a3d8b6722c04eee8e1571f9f243d4e4e9dc81f69b2ef2840397fedabe70d",
+    "ready-hub.json": "11410deae49608ce0c13c05b89bad1b870d1d1a477c9f0ba7350481fef9e33a4",
+    "ready-spoke-a.json": "636bfe3577b47e1d84993ea4aac55314550aac07edc9890d5f5eba68488c5d16",
+    "ready-spoke-b.json": "cc350a5b2d6b4091aba8f940eb84d144a6cd92975e47674b9fffb4da86f80344",
+    "vnets.json": "3d14c0905df4bcf9181821e9c852bf62e9ada7abb5a1e5cdf6779a9c802e4f2b",
+    "pls-state.json": "3ac2108590a4fc0a9ee1e20c3cc7bc5e67fa46771a1179ed6fa56fbbac9a47d6",
+    "pe-state.json": "38c446cbd8862d6773a8452f6d2c9521bc0f14eb23714caa096c7a699e0015c8",
+    "inventory.json": "54a1791da599b8598102b2fcec994e22b63421e8fcce8228a2a28d0be0ad9fc8"
+  }
+}

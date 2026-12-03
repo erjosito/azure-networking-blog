@@ -1,0 +1,10 @@
+{
+  "value": [
+    {
+      "code": "ProvisioningState/succeeded",
+      "displayStatus": "Provisioning succeeded",
+      "level": "Info",
+      "message": "Enable succeeded: \n[stdout]\n{\"error\": \"Run Command transport limit\", \"encodedBytes\": 4348, \"savedReport\": \"/var/tmp/diagnostics-20261203t1042z/spoke.json\"}\n\n[stderr]\n"
+    }
+  ]
+}
