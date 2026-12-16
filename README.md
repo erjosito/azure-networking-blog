@@ -6,6 +6,9 @@ Hands-on diagnostics, gotchas, and field findings from deploying and troubleshoo
 
 The following posts have been dynamically generated with GitHub Copilot CLI and [Squad](https://github.com/bradygaster/squad) with little to zero human intervention.
 
+- **[2026-12] What Application Gateway does with backend TCP connections**: Public/private pooling, a controlled dedicated-idle timeout intervention, per-instance SNAT observations, port recycling, and the zero-window probes that can look like keepalives
+  - [Read post](./2026-12-appgw-backend-tcp/)
+
 - **[2026-12] Private Link as a next hop: overlapping spokes without peering**: Real hub and VPN-connected site destinations reached through PE UDR next hops, with packet-flow diagrams, source-NAT trade-offs and fixed/per-GB pricing
   - [Read post](./2026-12-pls-direct-connect-overlap/) (explicit-prefix TCP results; HA and performance remain unqualified)
 
