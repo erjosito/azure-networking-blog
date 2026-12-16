@@ -292,7 +292,7 @@ Those observations are a diagnostic baseline to reproduce, not a replacement for
 
 ## Evidence and scope
 
-The source experiment was recorded under `labs/appgw-backend-tcp/` in the local `erjosito/net-lab-builder` worktree. Deployment code, the synthetic backend, client traces, execution ledgers, packet captures, and checksum-verified evidence archives are retained locally and are not included in this post.
+The [source lab and report](https://github.com/erjosito/net-lab-builder/tree/main/labs/appgw-backend-tcp) include deployment code, the synthetic backend, experiment controllers and offline analysis. Readable summaries accompany compressed archives containing client traces, execution ledgers and packet captures. The [evidence manifest](https://github.com/erjosito/net-lab-builder/blob/main/labs/appgw-backend-tcp/show-output/publication-manifest.json) records file sizes, SHA256 hashes and archive membership; the lab report explains extraction.
 
 Key private evidence directories are `idle`, `failures_corrected`, `faults`, `stalls`, `syn_deadline_confirmed`, `concurrency_corrected`, and `health`.
 
